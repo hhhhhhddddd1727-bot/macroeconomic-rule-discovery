@@ -1,0 +1,14 @@
+/data/raw/
+/data/processed/
+/build/
+/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+.env
+.env.*
+*.log
+*.aux
+*.toc
+*.out
+.DS_Store
