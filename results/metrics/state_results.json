@@ -1,0 +1,1220 @@
+{
+  "primary": {
+    "n_train": 12689,
+    "n_test": 1200,
+    "states_train": 40,
+    "states_test": [
+      "AL",
+      "CA",
+      "CO",
+      "IL",
+      "MA",
+      "MI",
+      "NC",
+      "NY",
+      "TX",
+      "WA"
+    ],
+    "coefs": {
+      "a": -0.002849189468328529,
+      "b_m": 0.5631618800374186,
+      "c_x": 0.6644302201714268,
+      "d_p": 0.27069950763494305,
+      "e_xp": 0.02816564818680698
+    },
+    "metrics": {
+      "Persistence": {
+        "mae": 0.98775,
+        "rmse": 2.3732730563506594,
+        "bias_actual_minus_forecast": -0.05741666666666665
+      },
+      "Momentum": {
+        "mae": 1.0737702942916962,
+        "rmse": 3.1698860878609088,
+        "bias_actual_minus_forecast": -0.027994718083303193
+      },
+      "Initial only": {
+        "mae": 1.0329193832872512,
+        "rmse": 2.958136732444943,
+        "bias_actual_minus_forecast": 0.001839565388865115
+      },
+      "Matched additive": {
+        "mae": 1.021907069673999,
+        "rmse": 2.9245771836147254,
+        "bias_actual_minus_forecast": 0.003725578227813476
+      },
+      "Recent initial and continued": {
+        "mae": 1.0218828498969696,
+        "rmse": 2.8566418827413056,
+        "bias_actual_minus_forecast": 0.009850844515156847
+      },
+      "Claims-pressure interaction": {
+        "mae": 1.0217749561336251,
+        "rmse": 2.9239506205812313,
+        "bias_actual_minus_forecast": 0.003369384767913487
+      }
+    },
+    "relative_MAE_gain_vs_match": 0.012928136451388987,
+    "paired_month_mean_gain": 0.00013211354037384525,
+    "ci95_month_block": [
+      -0.0001507391432945807,
+      0.0003962137084806976
+    ],
+    "wins_vs_additive": 7,
+    "state_mae": {
+      "AL": {
+        "Persistence": 0.8108333333333333,
+        "Momentum": 0.8186412630804986,
+        "Initial only": 0.8175813699191019,
+        "Matched additive": 0.8005655547676712,
+        "Recent initial and continued": 0.8153403024996049,
+        "Claims-pressure interaction": 0.7989560189791537
+      },
+      "CA": {
+        "Persistence": 1.1508333333333336,
+        "Momentum": 1.1798979231001292,
+        "Initial only": 1.1307713020288963,
+        "Matched additive": 1.1221507131477144,
+        "Recent initial and continued": 1.1234211358352388,
+        "Claims-pressure interaction": 1.1220740817065689
+      },
+      "CO": {
+        "Persistence": 0.8366666666666667,
+        "Momentum": 1.008440117549486,
+        "Initial only": 0.9614379338679323,
+        "Matched additive": 0.9399908548861761,
+        "Recent initial and continued": 0.9266167230611436,
+        "Claims-pressure interaction": 0.9399609261792301
+      },
+      "IL": {
+        "Persistence": 1.0916666666666666,
+        "Momentum": 1.169238546930729,
+        "Initial only": 1.134186281538894,
+        "Matched additive": 1.1237413011348913,
+        "Recent initial and continued": 1.1446838549972478,
+        "Claims-pressure interaction": 1.123888713142701
+      },
+      "MA": {
+        "Persistence": 1.1583333333333334,
+        "Momentum": 1.1742103859604278,
+        "Initial only": 1.1946642903716655,
+        "Matched additive": 1.166597370211697,
+        "Recent initial and continued": 1.1583593261371692,
+        "Claims-pressure interaction": 1.167273517862216
+      },
+      "MI": {
+        "Persistence": 1.3058333333333332,
+        "Momentum": 1.5295252830781731,
+        "Initial only": 1.40553587307219,
+        "Matched additive": 1.3914502223863445,
+        "Recent initial and continued": 1.3558079556797333,
+        "Claims-pressure interaction": 1.3913075173182774
+      },
+      "NC": {
+        "Persistence": 0.7483333333333333,
+        "Momentum": 0.8528043731898798,
+        "Initial only": 0.8044666132812816,
+        "Matched additive": 0.797204468291197,
+        "Recent initial and continued": 0.7948199850248988,
+        "Claims-pressure interaction": 0.7970701736708309
+      },
+      "NY": {
+        "Persistence": 1.0683333333333336,
+        "Momentum": 1.1636095609639174,
+        "Initial only": 1.092168976402385,
+        "Matched additive": 1.0906079653221226,
+        "Recent initial and continued": 1.089884652410851,
+        "Claims-pressure interaction": 1.0905236882194234
+      },
+      "TX": {
+        "Persistence": 0.7458333333333333,
+        "Momentum": 0.8077512653162449,
+        "Initial only": 0.7784704787597281,
+        "Matched additive": 0.777030288684557,
+        "Recent initial and continued": 0.7835168424172143,
+        "Claims-pressure interaction": 0.7768637826219708
+      },
+      "WA": {
+        "Persistence": 0.9608333333333333,
+        "Momentum": 1.0335842237474762,
+        "Initial only": 1.009910713630437,
+        "Matched additive": 1.009731957907618,
+        "Recent initial and continued": 1.0263777209065967,
+        "Claims-pressure interaction": 1.009831141635879
+      }
+    },
+    "time_mae": {
+      "2015-01 to 2019-08": {
+        "n": 560,
+        "Persistence": 0.275,
+        "Momentum": 0.24917641262411,
+        "Initial only": 0.2463714833466286,
+        "Matched additive": 0.2422968493858556,
+        "Recent initial and continued": 0.23448329876421273,
+        "Claims-pressure interaction": 0.24225897574752808
+      },
+      "2019-09 to 2021-12": {
+        "n": 280,
+        "Persistence": 3.378214285714286,
+        "Momentum": 3.8069524721884056,
+        "Initial only": 3.561760087261677,
+        "Matched additive": 3.535668378398872,
+        "Recent initial and continued": 3.530464701278077,
+        "Claims-pressure interaction": 3.5353008814639546
+      },
+      "2022-01 to 2024-12": {
+        "n": 360,
+        "Persistence": 0.23722222222222225,
+        "Momentum": 0.23066352741050156,
+        "Initial only": 0.2895622356592213,
+        "Matched additive": 0.2794863944473204,
+        "Recent initial and continued": 0.2956073783626196,
+        "Claims-pressure interaction": 0.27939076147729786
+      }
+    },
+    "training_diagnostic_large_intake_rise_split_by_high_load": {
+      "False": {
+        "n": 888,
+        "mean_change_pp": 0.12533783783783783
+      },
+      "True": {
+        "n": 867,
+        "mean_change_pp": 0.2783160322952711
+      }
+    }
+  },
+  "leave_region_out": {
+    "Northeast": {
+      "n_train": 13001,
+      "n_test": 1080,
+      "states_train": 41,
+      "states_test": [
+        "CT",
+        "MA",
+        "ME",
+        "NH",
+        "NJ",
+        "NY",
+        "PA",
+        "RI",
+        "VT"
+      ],
+      "coefs": {
+        "a": -0.007747577886688302,
+        "b_m": 0.5688888828546685,
+        "c_x": 0.6982831556717752,
+        "d_p": 0.26212237484505113,
+        "e_xp": -0.04714236132924943
+      },
+      "metrics": {
+        "Persistence": {
+          "mae": 0.9637962962962964,
+          "rmse": 2.2898427084910504,
+          "bias_actual_minus_forecast": -0.06157407407407407
+        },
+        "Momentum": {
+          "mae": 1.0647928577294041,
+          "rmse": 3.0486633639650234,
+          "bias_actual_minus_forecast": -0.020455844815740188
+        },
+        "Initial only": {
+          "mae": 1.0091378204212933,
+          "rmse": 2.8413198232957466,
+          "bias_actual_minus_forecast": 0.008241344452412602
+        },
+        "Matched additive": {
+          "mae": 1.003339925046547,
+          "rmse": 2.8166150298287334,
+          "bias_actual_minus_forecast": 0.01046954460736038
+        },
+        "Recent initial and continued": {
+          "mae": 0.988078561029393,
+          "rmse": 2.7508594192177553,
+          "bias_actual_minus_forecast": 0.02163713426288005
+        },
+        "Claims-pressure interaction": {
+          "mae": 1.0036290740591958,
+          "rmse": 2.8172187893413403,
+          "bias_actual_minus_forecast": 0.011437598399404112
+        }
+      },
+      "relative_MAE_gain_vs_match": -0.028818649136816192,
+      "paired_month_mean_gain": -0.00028914901264875893,
+      "ci95_month_block": [
+        -0.0008945790956160925,
+        0.00021931071188333948
+      ],
+      "wins_vs_additive": 3,
+      "state_mae": {
+        "CT": {
+          "Persistence": 0.8466666666666666,
+          "Momentum": 0.8704848252519637,
+          "Initial only": 0.8345327682227084,
+          "Matched additive": 0.8254659338693972,
+          "Recent initial and continued": 0.7962572138821997,
+          "Claims-pressure interaction": 0.8262874672435782
+        },
+        "MA": {
+          "Persistence": 1.1583333333333334,
+          "Momentum": 1.1758747041503146,
+          "Initial only": 1.1968667980914727,
+          "Matched additive": 1.1712130942025307,
+          "Recent initial and continued": 1.1610089176151683,
+          "Claims-pressure interaction": 1.1707343892877433
+        },
+        "ME": {
+          "Persistence": 0.6375,
+          "Momentum": 0.7632112297935209,
+          "Initial only": 0.6747293855595146,
+          "Matched additive": 0.6592021738644025,
+          "Recent initial and continued": 0.6558649064513992,
+          "Claims-pressure interaction": 0.6592718686261321
+        },
+        "NH": {
+          "Persistence": 0.8650000000000001,
+          "Momentum": 0.9775633152204147,
+          "Initial only": 0.900239601917148,
+          "Matched additive": 0.9246907434213338,
+          "Recent initial and continued": 0.9158139408556247,
+          "Claims-pressure interaction": 0.9258959334799274
+        },
+        "NJ": {
+          "Persistence": 1.2433333333333332,
+          "Momentum": 1.488676796277493,
+          "Initial only": 1.3914399967323527,
+          "Matched additive": 1.382509412666431,
+          "Recent initial and continued": 1.3501464582931062,
+          "Claims-pressure interaction": 1.3825465760958593
+        },
+        "NY": {
+          "Persistence": 1.0683333333333336,
+          "Momentum": 1.168511154798322,
+          "Initial only": 1.09392792572983,
+          "Matched additive": 1.0912431759731784,
+          "Recent initial and continued": 1.0906745551646029,
+          "Claims-pressure interaction": 1.0913754365772426
+        },
+        "PA": {
+          "Persistence": 0.8633333333333335,
+          "Momentum": 0.9082012045631646,
+          "Initial only": 0.8724424366490026,
+          "Matched additive": 0.8847815606370765,
+          "Recent initial and continued": 0.8858271097350674,
+          "Claims-pressure interaction": 0.8844861832516367
+        },
+        "RI": {
+          "Persistence": 1.26,
+          "Momentum": 1.3461523805162974,
+          "Initial only": 1.3107711781297882,
+          "Matched additive": 1.2910252131697002,
+          "Recent initial and continued": 1.2607057639404826,
+          "Claims-pressure interaction": 1.2904429752864617
+        },
+        "VT": {
+          "Persistence": 0.7316666666666667,
+          "Momentum": 0.8844601089931456,
+          "Initial only": 0.8072902927598237,
+          "Matched additive": 0.799928017614874,
+          "Recent initial and continued": 0.7764081833268869,
+          "Claims-pressure interaction": 0.8016208366841814
+        }
+      },
+      "time_mae": {
+        "2015-01 to 2019-08": {
+          "n": 504,
+          "Persistence": 0.2476190476190476,
+          "Momentum": 0.20780058719026415,
+          "Initial only": 0.19760354489829207,
+          "Matched additive": 0.19593271621146066,
+          "Recent initial and continued": 0.18832417243946512,
+          "Claims-pressure interaction": 0.19594798122152524
+        },
+        "2019-09 to 2021-12": {
+          "n": 252,
+          "Persistence": 3.286111111111111,
+          "Momentum": 3.8293708248289304,
+          "Initial only": 3.5631602004461644,
+          "Matched additive": 3.5484995348237054,
+          "Recent initial and continued": 3.4985583318225895,
+          "Claims-pressure interaction": 3.548570906567873
+        },
+        "2022-01 to 2024-12": {
+          "n": 324,
+          "Persistence": 0.2716049382716049,
+          "Momentum": 0.24766463749065692,
+          "Initial only": 0.28506262010439554,
+          "Matched additive": 0.2797381089633365,
+          "Recent initial and continued": 0.2795455659967951,
+          "Claims-pressure interaction": 0.28062268207771274
+        }
+      },
+      "training_diagnostic_large_intake_rise_split_by_high_load": {
+        "False": {
+          "n": 927,
+          "mean_change_pp": 0.11639697950377563
+        },
+        "True": {
+          "n": 840,
+          "mean_change_pp": 0.27976190476190477
+        }
+      }
+    },
+    "Midwest": {
+      "n_train": 12043,
+      "n_test": 1440,
+      "states_train": 38,
+      "states_test": [
+        "IA",
+        "IL",
+        "IN",
+        "KS",
+        "MI",
+        "MN",
+        "MO",
+        "ND",
+        "NE",
+        "OH",
+        "SD",
+        "WI"
+      ],
+      "coefs": {
+        "a": -0.0023341076890099916,
+        "b_m": 0.5866480349804903,
+        "c_x": 0.7911878317794373,
+        "d_p": 0.3103616345477159,
+        "e_xp": 0.003328985215242443
+      },
+      "metrics": {
+        "Persistence": {
+          "mae": 0.7509722222222223,
+          "rmse": 1.885503911425272,
+          "bias_actual_minus_forecast": -0.03666666666666667
+        },
+        "Momentum": {
+          "mae": 0.854340322316915,
+          "rmse": 2.6455950332748777,
+          "bias_actual_minus_forecast": -0.01635305623925717
+        },
+        "Initial only": {
+          "mae": 0.8287242589894529,
+          "rmse": 2.446962453471989,
+          "bias_actual_minus_forecast": 0.02775253220805024
+        },
+        "Matched additive": {
+          "mae": 0.831095234860869,
+          "rmse": 2.412748970619073,
+          "bias_actual_minus_forecast": 0.033805803525443094
+        },
+        "Recent initial and continued": {
+          "mae": 0.8343572062003143,
+          "rmse": 2.356184956731487,
+          "bias_actual_minus_forecast": 0.04367090031156968
+        },
+        "Claims-pressure interaction": {
+          "mae": 0.831056111678723,
+          "rmse": 2.412653717408076,
+          "bias_actual_minus_forecast": 0.033718900790345105
+        }
+      },
+      "relative_MAE_gain_vs_match": 0.004707424673471572,
+      "paired_month_mean_gain": 3.912318214588707e-05,
+      "ci95_month_block": [
+        -2.5954085540287997e-05,
+        0.00012039527252806419
+      ],
+      "wins_vs_additive": 10,
+      "state_mae": {
+        "IA": {
+          "Persistence": 0.5850000000000001,
+          "Momentum": 0.7547224373799396,
+          "Initial only": 0.6761943260653452,
+          "Matched additive": 0.6665553264272986,
+          "Recent initial and continued": 0.6526969660686669,
+          "Claims-pressure interaction": 0.6664913124882597
+        },
+        "IL": {
+          "Persistence": 1.0916666666666666,
+          "Momentum": 1.1986772661218612,
+          "Initial only": 1.1513126393593172,
+          "Matched additive": 1.1392442152788358,
+          "Recent initial and continued": 1.1625405914609965,
+          "Claims-pressure interaction": 1.1392570551317007
+        },
+        "IN": {
+          "Persistence": 0.9191666666666668,
+          "Momentum": 1.0534843221711019,
+          "Initial only": 1.0064654448982229,
+          "Matched additive": 1.0121612923354324,
+          "Recent initial and continued": 1.02841200694263,
+          "Claims-pressure interaction": 1.0121199054665646
+        },
+        "KS": {
+          "Persistence": 0.6525,
+          "Momentum": 0.7223458224101014,
+          "Initial only": 0.7435295635022556,
+          "Matched additive": 0.7415049617219185,
+          "Recent initial and continued": 0.7383859090294944,
+          "Claims-pressure interaction": 0.7414445559766297
+        },
+        "MI": {
+          "Persistence": 1.3058333333333332,
+          "Momentum": 1.5742672141646836,
+          "Initial only": 1.430856095261467,
+          "Matched additive": 1.4126900230284207,
+          "Recent initial and continued": 1.373353230986922,
+          "Claims-pressure interaction": 1.412669657268288
+        },
+        "MN": {
+          "Persistence": 0.7033333333333334,
+          "Momentum": 0.7236932319643581,
+          "Initial only": 0.7221916508637657,
+          "Matched additive": 0.732163252075272,
+          "Recent initial and continued": 0.7525375007494098,
+          "Claims-pressure interaction": 0.732137869053639
+        },
+        "MO": {
+          "Persistence": 0.75,
+          "Momentum": 0.7851399775722787,
+          "Initial only": 0.7805038879785141,
+          "Matched additive": 0.7802174699665806,
+          "Recent initial and continued": 0.7721804575426354,
+          "Claims-pressure interaction": 0.7802140776171921
+        },
+        "ND": {
+          "Persistence": 0.5733333333333334,
+          "Momentum": 0.5838997983708587,
+          "Initial only": 0.6699481030214183,
+          "Matched additive": 0.6921824854853327,
+          "Recent initial and continued": 0.7146034459219283,
+          "Claims-pressure interaction": 0.6921031424267916
+        },
+        "NE": {
+          "Persistence": 0.3925,
+          "Momentum": 0.48873327714756254,
+          "Initial only": 0.5062319826150361,
+          "Matched additive": 0.5297620145820044,
+          "Recent initial and continued": 0.5396112129274009,
+          "Claims-pressure interaction": 0.5297032087110912
+        },
+        "OH": {
+          "Persistence": 0.8958333333333334,
+          "Momentum": 1.0239366360284012,
+          "Initial only": 0.9673504652896502,
+          "Matched additive": 0.9485556852077243,
+          "Recent initial and continued": 0.9406579289872478,
+          "Claims-pressure interaction": 0.9486266466083744
+        },
+        "SD": {
+          "Persistence": 0.41833333333333333,
+          "Momentum": 0.5143040142751619,
+          "Initial only": 0.5078638408747562,
+          "Matched additive": 0.5253119328164573,
+          "Recent initial and continued": 0.5413089983889979,
+          "Claims-pressure interaction": 0.5252047345224186
+        },
+        "WI": {
+          "Persistence": 0.7241666666666665,
+          "Momentum": 0.8288798701966708,
+          "Initial only": 0.7822431081436885,
+          "Matched additive": 0.7927941594051496,
+          "Recent initial and continued": 0.7959982253974403,
+          "Claims-pressure interaction": 0.7927011748737266
+        }
+      },
+      "time_mae": {
+        "2015-01 to 2019-08": {
+          "n": 672,
+          "Persistence": 0.21949404761904762,
+          "Momentum": 0.21566682645848115,
+          "Initial only": 0.22488823453202553,
+          "Matched additive": 0.2260829537120776,
+          "Recent initial and continued": 0.22431650847426257,
+          "Claims-pressure interaction": 0.2260685527629096
+        },
+        "2019-09 to 2021-12": {
+          "n": 336,
+          "Persistence": 2.486904761904762,
+          "Momentum": 2.9388037905968747,
+          "Initial only": 2.6592297211497358,
+          "Matched additive": 2.666435542086492,
+          "Recent initial and continued": 2.661264551875472,
+          "Claims-pressure interaction": 2.66633175961713
+        },
+        "2022-01 to 2024-12": {
+          "n": 432,
+          "Persistence": 0.22754629629629625,
+          "Momentum": 0.22658306276784326,
+          "Initial only": 0.344298270909676,
+          "Matched additive": 0.3447385443612816,
+          "Recent initial and continued": 0.3623814671379389,
+          "Claims-pressure interaction": 0.344711254929005
+        }
+      },
+      "training_diagnostic_large_intake_rise_split_by_high_load": {
+        "False": {
+          "n": 773,
+          "mean_change_pp": 0.14915912031047868
+        },
+        "True": {
+          "n": 879,
+          "mean_change_pp": 0.3614334470989762
+        }
+      }
+    },
+    "South": {
+      "n_train": 10781,
+      "n_test": 1920,
+      "states_train": 34,
+      "states_test": [
+        "AL",
+        "AR",
+        "DE",
+        "FL",
+        "GA",
+        "KY",
+        "LA",
+        "MD",
+        "MS",
+        "NC",
+        "OK",
+        "SC",
+        "TN",
+        "TX",
+        "VA",
+        "WV"
+      ],
+      "coefs": {
+        "a": -0.00012115575650178282,
+        "b_m": 0.9012718862010761,
+        "c_x": 0.6190040004439441,
+        "d_p": 0.10954187975286576,
+        "e_xp": -0.46842024713891045
+      },
+      "metrics": {
+        "Persistence": {
+          "mae": 0.7707812500000001,
+          "rmse": 1.7696648105408739,
+          "bias_actual_minus_forecast": -0.09026041666666668
+        },
+        "Momentum": {
+          "mae": 0.924088747543689,
+          "rmse": 2.7481083360757514,
+          "bias_actual_minus_forecast": -0.03197692656512211
+        },
+        "Initial only": {
+          "mae": 0.8821431327277912,
+          "rmse": 2.556505029792795,
+          "bias_actual_minus_forecast": 0.0001493467582889189
+        },
+        "Matched additive": {
+          "mae": 0.8767148000017744,
+          "rmse": 2.541253966307549,
+          "bias_actual_minus_forecast": 0.0011568495080240076
+        },
+        "Recent initial and continued": {
+          "mae": 0.8619219131754378,
+          "rmse": 2.470022611863645,
+          "bias_actual_minus_forecast": 0.009633597135384338
+        },
+        "Claims-pressure interaction": {
+          "mae": 0.8881049774986461,
+          "rmse": 2.5592194930892,
+          "bias_actual_minus_forecast": 0.003616757329782379
+        }
+      },
+      "relative_MAE_gain_vs_match": -1.2991884586468376,
+      "paired_month_mean_gain": -0.01139017749687176,
+      "ci95_month_block": [
+        -0.02419300860770562,
+        -0.00107728889764675
+      ],
+      "wins_vs_additive": 4,
+      "state_mae": {
+        "AL": {
+          "Persistence": 0.8108333333333333,
+          "Momentum": 0.9411989229947836,
+          "Initial only": 0.8703003952151157,
+          "Matched additive": 0.8642061422738518,
+          "Recent initial and continued": 0.8459705745548637,
+          "Claims-pressure interaction": 0.8871479464753904
+        },
+        "AR": {
+          "Persistence": 0.6208333333333333,
+          "Momentum": 0.7154889193847669,
+          "Initial only": 0.6905655794589798,
+          "Matched additive": 0.6876797725248143,
+          "Recent initial and continued": 0.6969093090016212,
+          "Claims-pressure interaction": 0.681449172400948
+        },
+        "DE": {
+          "Persistence": 0.8041666666666667,
+          "Momentum": 1.158093336273659,
+          "Initial only": 1.1004605926288673,
+          "Matched additive": 1.088266325035561,
+          "Recent initial and continued": 1.0461924827291182,
+          "Claims-pressure interaction": 1.085111980239039
+        },
+        "FL": {
+          "Persistence": 1.0016666666666665,
+          "Momentum": 1.1036311810716901,
+          "Initial only": 1.0421115638497391,
+          "Matched additive": 1.0364226604000917,
+          "Recent initial and continued": 1.0244928913043645,
+          "Claims-pressure interaction": 1.0498200951541052
+        },
+        "GA": {
+          "Persistence": 0.705,
+          "Momentum": 0.7568637426193067,
+          "Initial only": 0.7423311496104366,
+          "Matched additive": 0.7380116851398041,
+          "Recent initial and continued": 0.737500836240346,
+          "Claims-pressure interaction": 0.7371928148798066
+        },
+        "KY": {
+          "Persistence": 0.5691666666666667,
+          "Momentum": 0.9209941309590745,
+          "Initial only": 0.9197636780032923,
+          "Matched additive": 0.913446573521961,
+          "Recent initial and continued": 0.8883658639109775,
+          "Claims-pressure interaction": 0.9310933747255158
+        },
+        "LA": {
+          "Persistence": 0.8608333333333333,
+          "Momentum": 0.913299133843181,
+          "Initial only": 0.8996345759301327,
+          "Matched additive": 0.8995285562192489,
+          "Recent initial and continued": 0.9081722699347806,
+          "Claims-pressure interaction": 0.9070070932123244
+        },
+        "MD": {
+          "Persistence": 0.7308333333333332,
+          "Momentum": 0.7287529441874054,
+          "Initial only": 0.7004120055410046,
+          "Matched additive": 0.6948067713000315,
+          "Recent initial and continued": 0.6876466497932906,
+          "Claims-pressure interaction": 0.6933603418753773
+        },
+        "MS": {
+          "Persistence": 0.7391666666666665,
+          "Momentum": 0.8788665952634976,
+          "Initial only": 0.8198070469161245,
+          "Matched additive": 0.8198981098894399,
+          "Recent initial and continued": 0.8098787656834254,
+          "Claims-pressure interaction": 0.8418079487956095
+        },
+        "NC": {
+          "Persistence": 0.7483333333333333,
+          "Momentum": 0.9782040185694377,
+          "Initial only": 0.9047805941687165,
+          "Matched additive": 0.8964488865016499,
+          "Recent initial and continued": 0.8608084647313559,
+          "Claims-pressure interaction": 0.9085061449927594
+        },
+        "OK": {
+          "Persistence": 0.6983333333333334,
+          "Momentum": 0.9021623640286387,
+          "Initial only": 0.8758100850911615,
+          "Matched additive": 0.8674452224024951,
+          "Recent initial and continued": 0.8464051626181257,
+          "Claims-pressure interaction": 0.8796706238825353
+        },
+        "SC": {
+          "Persistence": 0.8108333333333333,
+          "Momentum": 0.9042703583880538,
+          "Initial only": 0.8869566474991534,
+          "Matched additive": 0.879395070373041,
+          "Recent initial and continued": 0.8559316065608065,
+          "Claims-pressure interaction": 0.9019735227151827
+        },
+        "TN": {
+          "Persistence": 0.8758333333333331,
+          "Momentum": 1.0956864401386037,
+          "Initial only": 1.0137395664841269,
+          "Matched additive": 1.0097124498904686,
+          "Recent initial and continued": 0.9788173798774648,
+          "Claims-pressure interaction": 1.028218822020522
+        },
+        "TX": {
+          "Persistence": 0.7458333333333333,
+          "Momentum": 0.8961348746783354,
+          "Initial only": 0.8495633149198721,
+          "Matched additive": 0.8442504163351372,
+          "Recent initial and continued": 0.8330870536210109,
+          "Claims-pressure interaction": 0.8589177886464495
+        },
+        "VA": {
+          "Persistence": 0.8016666666666666,
+          "Momentum": 0.9081932666192792,
+          "Initial only": 0.8632013714264762,
+          "Matched additive": 0.8600204336262247,
+          "Recent initial and continued": 0.858669166864391,
+          "Claims-pressure interaction": 0.8681865793551725
+        },
+        "WV": {
+          "Persistence": 0.8091666666666666,
+          "Momentum": 0.9835797316793097,
+          "Initial only": 0.9348519569014606,
+          "Matched additive": 0.9278977245945694,
+          "Recent initial and continued": 0.9119021333810603,
+          "Claims-pressure interaction": 0.9502153906076009
+        }
+      },
+      "time_mae": {
+        "2015-01 to 2019-08": {
+          "n": 896,
+          "Persistence": 0.26640625,
+          "Momentum": 0.22992087832194194,
+          "Initial only": 0.22571589477673185,
+          "Matched additive": 0.22415315589780196,
+          "Recent initial and continued": 0.21594172844097642,
+          "Claims-pressure interaction": 0.22554088413820975
+        },
+        "2019-09 to 2021-12": {
+          "n": 448,
+          "Persistence": 2.4957589285714286,
+          "Momentum": 3.205580264532974,
+          "Initial only": 2.950567955076597,
+          "Matched additive": 2.935907821836274,
+          "Recent initial and continued": 2.874039766093016,
+          "Claims-pressure interaction": 2.9828888811296994
+        },
+        "2022-01 to 2024-12": {
+          "n": 576,
+          "Persistence": 0.2137152777777778,
+          "Momentum": 0.22941203089696208,
+          "Initial only": 0.2944773077137015,
+          "Matched additive": 0.29021611829223143,
+          "Recent initial and continued": 0.30179942604870524,
+          "Claims-pressure interaction": 0.2894838643462839
+        }
+      },
+      "training_diagnostic_large_intake_rise_split_by_high_load": {
+        "False": {
+          "n": 734,
+          "mean_change_pp": 0.17629427792915528
+        },
+        "True": {
+          "n": 754,
+          "mean_change_pp": 0.3555702917771883
+        }
+      }
+    },
+    "West": {
+      "n_train": 11740,
+      "n_test": 1560,
+      "states_train": 37,
+      "states_test": [
+        "AK",
+        "AZ",
+        "CA",
+        "CO",
+        "HI",
+        "ID",
+        "MT",
+        "NM",
+        "NV",
+        "OR",
+        "UT",
+        "WA",
+        "WY"
+      ],
+      "coefs": {
+        "a": 0.001344989565012397,
+        "b_m": 0.5504041425195612,
+        "c_x": 0.661425118271391,
+        "d_p": 0.2770444514397628,
+        "e_xp": 0.04750969627761151
+      },
+      "metrics": {
+        "Persistence": {
+          "mae": 0.8849999999999999,
+          "rmse": 2.2782443758072652,
+          "bias_actual_minus_forecast": -0.054615384615384614
+        },
+        "Momentum": {
+          "mae": 0.9488643899782164,
+          "rmse": 2.989116868012598,
+          "bias_actual_minus_forecast": -0.029935966727932223
+        },
+        "Initial only": {
+          "mae": 0.9238139106113843,
+          "rmse": 2.798218076271097,
+          "bias_actual_minus_forecast": -0.0015649294429214305
+        },
+        "Matched additive": {
+          "mae": 0.9260319614023175,
+          "rmse": 2.7743381987033686,
+          "bias_actual_minus_forecast": 0.001425517015196717
+        },
+        "Recent initial and continued": {
+          "mae": 0.9335552160751998,
+          "rmse": 2.7125664327439045,
+          "bias_actual_minus_forecast": 0.011667771264650158
+        },
+        "Claims-pressure interaction": {
+          "mae": 0.9258230953655564,
+          "rmse": 2.773594644563038,
+          "bias_actual_minus_forecast": 0.00042503785773105216
+        }
+      },
+      "relative_MAE_gain_vs_match": 0.022554949015430054,
+      "paired_month_mean_gain": 0.00020886603676087962,
+      "ci95_month_block": [
+        -0.0004952804275711525,
+        0.001088294637342909
+      ],
+      "wins_vs_additive": 10,
+      "state_mae": {
+        "AK": {
+          "Persistence": 0.6883333333333332,
+          "Momentum": 0.7973784270219914,
+          "Initial only": 0.7592980293458532,
+          "Matched additive": 0.7398490237695389,
+          "Recent initial and continued": 0.7469679111224672,
+          "Claims-pressure interaction": 0.7397714607276832
+        },
+        "AZ": {
+          "Persistence": 0.7291666666666666,
+          "Momentum": 0.762399579255009,
+          "Initial only": 0.7564963637629191,
+          "Matched additive": 0.78718199666142,
+          "Recent initial and continued": 0.7882600393460957,
+          "Claims-pressure interaction": 0.7857905717929756
+        },
+        "CA": {
+          "Persistence": 1.1508333333333336,
+          "Momentum": 1.1772879118795183,
+          "Initial only": 1.129810016924184,
+          "Matched additive": 1.1213650173829852,
+          "Recent initial and continued": 1.123706418944374,
+          "Claims-pressure interaction": 1.1214201648664084
+        },
+        "CO": {
+          "Persistence": 0.8366666666666667,
+          "Momentum": 1.0034252368115923,
+          "Initial only": 0.9576039171892526,
+          "Matched additive": 0.9362933258072773,
+          "Recent initial and continued": 0.9227731877367055,
+          "Claims-pressure interaction": 0.9362304657772247
+        },
+        "HI": {
+          "Persistence": 1.6216666666666668,
+          "Momentum": 1.7246147449240086,
+          "Initial only": 1.700269680542134,
+          "Matched additive": 1.7258250750479331,
+          "Recent initial and continued": 1.7482485656777405,
+          "Claims-pressure interaction": 1.7251149971637352
+        },
+        "ID": {
+          "Persistence": 0.5966666666666666,
+          "Momentum": 0.699553830057416,
+          "Initial only": 0.6476675545164574,
+          "Matched additive": 0.6353368232547805,
+          "Recent initial and continued": 0.6495778052217839,
+          "Claims-pressure interaction": 0.6352017999941835
+        },
+        "MT": {
+          "Persistence": 0.5641666666666667,
+          "Momentum": 0.6394181849730594,
+          "Initial only": 0.6151481453839367,
+          "Matched additive": 0.6262796679025548,
+          "Recent initial and continued": 0.6278728154135345,
+          "Claims-pressure interaction": 0.6253925867592244
+        },
+        "NM": {
+          "Persistence": 0.6824999999999999,
+          "Momentum": 0.664698531310598,
+          "Initial only": 0.6820584184577176,
+          "Matched additive": 0.6622863665562497,
+          "Recent initial and continued": 0.6648786382188419,
+          "Claims-pressure interaction": 0.6638898007007614
+        },
+        "NV": {
+          "Persistence": 1.6950000000000003,
+          "Momentum": 1.7653112687182788,
+          "Initial only": 1.6980464751892006,
+          "Matched additive": 1.7120641431500436,
+          "Recent initial and continued": 1.717620416031886,
+          "Claims-pressure interaction": 1.7120097679127388
+        },
+        "OR": {
+          "Persistence": 0.8966666666666666,
+          "Momentum": 0.9689063379885934,
+          "Initial only": 0.9307298793779927,
+          "Matched additive": 0.9334207728441335,
+          "Recent initial and continued": 0.9327078647138414,
+          "Claims-pressure interaction": 0.9333562167876425
+        },
+        "UT": {
+          "Persistence": 0.5291666666666667,
+          "Momentum": 0.5574492176099479,
+          "Initial only": 0.5826339261214861,
+          "Matched additive": 0.5974080587959502,
+          "Recent initial and continued": 0.6107581400284301,
+          "Claims-pressure interaction": 0.5964340413180963
+        },
+        "WA": {
+          "Persistence": 0.9608333333333333,
+          "Momentum": 1.0270414110071204,
+          "Initial only": 1.0090393052931155,
+          "Matched additive": 1.0095588792914658,
+          "Recent initial and continued": 1.027684265556568,
+          "Claims-pressure interaction": 1.0097496031497324
+        },
+        "WY": {
+          "Persistence": 0.5533333333333333,
+          "Momentum": 0.5477523881596785,
+          "Initial only": 0.5407791258437448,
+          "Matched additive": 0.5515463477657934,
+          "Recent initial and continued": 0.5751617409653278,
+          "Claims-pressure interaction": 0.5513387628018285
+        }
+      },
+      "time_mae": {
+        "2015-01 to 2019-08": {
+          "n": 728,
+          "Persistence": 0.2630494505494505,
+          "Momentum": 0.23233544582310625,
+          "Initial only": 0.22891056937461027,
+          "Matched additive": 0.22800150321228438,
+          "Recent initial and continued": 0.22817026961569795,
+          "Claims-pressure interaction": 0.22798066309852616
+        },
+        "2019-09 to 2021-12": {
+          "n": 364,
+          "Persistence": 2.970879120879121,
+          "Momentum": 3.312134829402318,
+          "Initial only": 3.1457975957726356,
+          "Matched additive": 3.1586161659724996,
+          "Recent initial and continued": 3.1534642308043637,
+          "Claims-pressure interaction": 3.1578771163389536
+        },
+        "2022-01 to 2024-12": {
+          "n": 468,
+          "Persistence": 0.23012820512820517,
+          "Momentum": 0.22536573911186417,
+          "Initial only": 0.27656513074316946,
+          "Matched additive": 0.27540273725444925,
+          "Recent initial and continued": 0.3042247880006307,
+          "Claims-pressure interaction": 0.2753137514682947
+        }
+      },
+      "training_diagnostic_large_intake_rise_split_by_high_load": {
+        "False": {
+          "n": 791,
+          "mean_change_pp": 0.14399494310998737
+        },
+        "True": {
+          "n": 764,
+          "mean_change_pp": 0.3325916230366492
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "ar539.csv": "33e0bd18161072681a32bbd3789089d9295e9b3c090d3a866516b7721bb7c77e",
+    "laus_sa.tsv": "b8c6981778c38781d1b5a238c09b36c37dc186ab2995180d1b3afafb6ac4c2b6"
+  },
+  "coverage": {
+    "AL": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "AK": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 461
+    },
+    "AZ": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "AR": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "CA": {
+      "weekly_matched_at_least_one": 2129,
+      "monthly_rows": 457
+    },
+    "CO": {
+      "weekly_matched_at_least_one": 2148,
+      "monthly_rows": 467
+    },
+    "CT": {
+      "weekly_matched_at_least_one": 2139,
+      "monthly_rows": 465
+    },
+    "DE": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 461
+    },
+    "FL": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "GA": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "HI": {
+      "weekly_matched_at_least_one": 2130,
+      "monthly_rows": 460
+    },
+    "ID": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "IL": {
+      "weekly_matched_at_least_one": 2135,
+      "monthly_rows": 466
+    },
+    "IN": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "IA": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "KS": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "KY": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "LA": {
+      "weekly_matched_at_least_one": 2130,
+      "monthly_rows": 463
+    },
+    "ME": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "MD": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "MA": {
+      "weekly_matched_at_least_one": 2133,
+      "monthly_rows": 466
+    },
+    "MI": {
+      "weekly_matched_at_least_one": 2134,
+      "monthly_rows": 466
+    },
+    "MN": {
+      "weekly_matched_at_least_one": 2133,
+      "monthly_rows": 466
+    },
+    "MS": {
+      "weekly_matched_at_least_one": 2132,
+      "monthly_rows": 467
+    },
+    "MO": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 460
+    },
+    "MT": {
+      "weekly_matched_at_least_one": 2150,
+      "monthly_rows": 470
+    },
+    "NE": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "NV": {
+      "weekly_matched_at_least_one": 2129,
+      "monthly_rows": 461
+    },
+    "NH": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "NJ": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 462
+    },
+    "NM": {
+      "weekly_matched_at_least_one": 2130,
+      "monthly_rows": 454
+    },
+    "NY": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "NC": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 461
+    },
+    "ND": {
+      "weekly_matched_at_least_one": 2144,
+      "monthly_rows": 466
+    },
+    "OH": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 465
+    },
+    "OK": {
+      "weekly_matched_at_least_one": 2128,
+      "monthly_rows": 463
+    },
+    "OR": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "PA": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "RI": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 464
+    },
+    "SC": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "SD": {
+      "weekly_matched_at_least_one": 2151,
+      "monthly_rows": 471
+    },
+    "TN": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 462
+    },
+    "TX": {
+      "weekly_matched_at_least_one": 2133,
+      "monthly_rows": 461
+    },
+    "UT": {
+      "weekly_matched_at_least_one": 2151,
+      "monthly_rows": 471
+    },
+    "VT": {
+      "weekly_matched_at_least_one": 2129,
+      "monthly_rows": 459
+    },
+    "VA": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "WA": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "WV": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 466
+    },
+    "WI": {
+      "weekly_matched_at_least_one": 2131,
+      "monthly_rows": 463
+    },
+    "WY": {
+      "weekly_matched_at_least_one": 2151,
+      "monthly_rows": 467
+    }
+  }
+}

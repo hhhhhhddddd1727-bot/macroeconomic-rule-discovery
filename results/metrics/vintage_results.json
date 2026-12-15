@@ -1,0 +1,134 @@
+{
+  "forecast_origins": 175,
+  "excluded_origins": [
+    [
+      "2013-03",
+      "target not reported by cutoff"
+    ],
+    [
+      "2013-09",
+      "predictors unavailable"
+    ],
+    [
+      "2017-12",
+      "predictors unavailable"
+    ]
+  ],
+  "start": "2010-03",
+  "end": "2024-12",
+  "base_training_n": 501,
+  "metrics": {
+    "No change": {
+      "mae": 0.7502857142857142,
+      "rmse": 1.7674679225216101,
+      "bias_actual_minus_forecast": -0.18342857142857144
+    },
+    "Unemployment AR": {
+      "mae": 0.8524446019030979,
+      "rmse": 2.3812162987508207,
+      "bias_actual_minus_forecast": -0.1581858317035409
+    },
+    "Initial only": {
+      "mae": 0.8155337630681255,
+      "rmse": 2.220272184375007,
+      "bias_actual_minus_forecast": -0.0934900220454084
+    },
+    "Additive distinct windows": {
+      "mae": 0.7780247118427397,
+      "rmse": 2.156208843685163,
+      "bias_actual_minus_forecast": -0.050302885425722234
+    },
+    "Additive recent claims": {
+      "mae": 0.7717467220657732,
+      "rmse": 2.123708827401119,
+      "bias_actual_minus_forecast": -0.02939375913488664
+    },
+    "Signed pressure interaction": {
+      "mae": 0.759699490612918,
+      "rmse": 1.9664222986263609,
+      "bias_actual_minus_forecast": 0.08696375175691205
+    }
+  },
+  "gain_vs": {
+    "No change": {
+      "mae_gain": -0.009413776327203612,
+      "ci95_12m": [
+        -0.10305246265759853,
+        0.09129454051215695
+      ],
+      "relative_pct": -1.254692198979918
+    },
+    "Unemployment AR": {
+      "mae_gain": 0.09274511129018002,
+      "ci95_12m": [
+        -0.04761278108278602,
+        0.29816476506184136
+      ],
+      "relative_pct": 10.879898949811507
+    },
+    "Initial only": {
+      "mae_gain": 0.05583427245520765,
+      "ci95_12m": [
+        -0.013454731757972646,
+        0.15714167471981638
+      ],
+      "relative_pct": 6.846347138977193
+    },
+    "Additive distinct windows": {
+      "mae_gain": 0.018325221229821807,
+      "ci95_12m": [
+        -0.06915688505154312,
+        0.10387235815865048
+      ],
+      "relative_pct": 2.355352079552692
+    },
+    "Additive recent claims": {
+      "mae_gain": 0.012047231452855219,
+      "ci95_12m": [
+        -0.058780802448050735,
+        0.09127745502589822
+      ],
+      "relative_pct": 1.5610343534220383
+    }
+  },
+  "subperiods": {
+    "2010-03\u20132019-08": {
+      "n": 111,
+      "mae": {
+        "No change": 0.3378378378378379,
+        "Unemployment AR": 0.2957976566554392,
+        "Initial only": 0.31154972465751096,
+        "Additive distinct windows": 0.31435420584144874,
+        "Additive recent claims": 0.3018161026688945,
+        "Signed pressure interaction": 0.3158772041518784
+      }
+    },
+    "2019-09\u20132021-12": {
+      "n": 28,
+      "mae": {
+        "No change": 3.1357142857142852,
+        "Unemployment AR": 3.927287068389579,
+        "Initial only": 3.3759888484536305,
+        "Additive distinct windows": 3.133614012990852,
+        "Additive recent claims": 3.1983990912266838,
+        "Signed pressure interaction": 3.114360380773729
+      }
+    },
+    "2022-01\u20132024-12": {
+      "n": 36,
+      "mae": {
+        "No change": 0.16666666666666669,
+        "Unemployment AR": 0.17722854248278241,
+        "Initial only": 0.37801948175657174,
+        "Additive distinct windows": 0.37555042667596555,
+        "Additive recent claims": 0.33330317808099585,
+        "Signed pressure interaction": 0.2967486259649367
+      }
+    }
+  },
+  "source_sha256": {
+    "ICSA": "daf35841066ee03a73433f3b8a51352c3303428e27aca65918b61ab10d1a39cd",
+    "CCSA": "1df31d3a77689fc2e4f461c05ca0076f4a5f027455b8346a04338636aab3162c",
+    "UNRATE": "321892252c8af4aa8b2419321b7522e4458b0e050052b2e0f510dc0b4f8e211b"
+  }
+}

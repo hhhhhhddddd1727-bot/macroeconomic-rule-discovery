@@ -1,0 +1,527 @@
+{
+  "primary": {
+    "n_test": 360,
+    "n_train": 1886,
+    "held": [
+      81,
+      83,
+      88
+    ],
+    "metrics": {
+      "No change": {
+        "mae": 0.9002777777777778,
+        "rmse": 2.1928102213065923,
+        "bias_actual_minus_forecast": -0.05250000000000002
+      },
+      "Momentum": {
+        "mae": 1.1253316321642248,
+        "rmse": 3.5365442724995755,
+        "bias_actual_minus_forecast": -0.009024488296843498
+      },
+      "Initial only": {
+        "mae": 1.0374445188495331,
+        "rmse": 3.228733421415128,
+        "bias_actual_minus_forecast": 0.02205539471674155
+      },
+      "Matched additive": {
+        "mae": 1.0327375675485402,
+        "rmse": 3.216103132984331,
+        "bias_actual_minus_forecast": 0.022883695839569604
+      },
+      "Recent initial and continuing claims": {
+        "mae": 1.0136270400183707,
+        "rmse": 3.157285371283463,
+        "bias_actual_minus_forecast": 0.024618981992272332
+      },
+      "Claims-pressure": {
+        "mae": 1.0486343629011357,
+        "rmse": 3.2388147377297614,
+        "bias_actual_minus_forecast": 0.04179170178586085
+      }
+    },
+    "gain": -0.015896795352595625,
+    "ci95_month": [
+      -0.037188416958777365,
+      0.0004753914960046269
+    ],
+    "beta": {
+      "intercept": -0.0007823121838506534,
+      "mom": 0.9653792703877635,
+      "i": 0.6449807833420981,
+      "p": 0.07184200512589585,
+      "ip": -0.7070814616367727
+    }
+  },
+  "leave_one_division_out": {
+    "81": {
+      "n_test": 120,
+      "n_train": 2516,
+      "held": [
+        81
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 0.9808333333333332,
+          "rmse": 2.264747962430551,
+          "bias_actual_minus_forecast": -0.05583333333333331
+        },
+        "Momentum": {
+          "mae": 1.1241934584709579,
+          "rmse": 3.5334546479145312,
+          "bias_actual_minus_forecast": -0.0006428734466059478
+        },
+        "Initial only": {
+          "mae": 1.0205409519219328,
+          "rmse": 3.1825480437321563,
+          "bias_actual_minus_forecast": 0.028350543635459503
+        },
+        "Matched additive": {
+          "mae": 1.016028464669417,
+          "rmse": 3.1735595368740173,
+          "bias_actual_minus_forecast": 0.02900901593634059
+        },
+        "Recent initial and continuing claims": {
+          "mae": 0.9964340831832733,
+          "rmse": 3.1098991063709227,
+          "bias_actual_minus_forecast": 0.031346804652346835
+        },
+        "Claims-pressure": {
+          "mae": 1.0218655248111128,
+          "rmse": 3.1868606382518587,
+          "bias_actual_minus_forecast": 0.03564989625187606
+        }
+      },
+      "gain": -0.0058370601416956715,
+      "ci95_month": [
+        -0.025621067835291094,
+        0.012591560142231964
+      ],
+      "beta": {
+        "intercept": -0.002724631328288024,
+        "mom": 0.925317016759517,
+        "i": 0.769210953446461,
+        "p": 0.0650091060075824,
+        "ip": -0.7294801944805304
+      }
+    },
+    "82": {
+      "n_test": 120,
+      "n_train": 2509,
+      "held": [
+        82
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 1.0108333333333333,
+          "rmse": 2.355260070565457,
+          "bias_actual_minus_forecast": -0.06416666666666664
+        },
+        "Momentum": {
+          "mae": 1.2495073471443776,
+          "rmse": 3.7095273117721903,
+          "bias_actual_minus_forecast": -0.008617135399418973
+        },
+        "Initial only": {
+          "mae": 1.1385351494074096,
+          "rmse": 3.3150305607107318,
+          "bias_actual_minus_forecast": 0.012319491173902023
+        },
+        "Matched additive": {
+          "mae": 1.1353567950649028,
+          "rmse": 3.306234236223942,
+          "bias_actual_minus_forecast": 0.012441542820709816
+        },
+        "Recent initial and continuing claims": {
+          "mae": 1.1198249373352303,
+          "rmse": 3.240646974715661,
+          "bias_actual_minus_forecast": 0.01733103339830254
+        },
+        "Claims-pressure": {
+          "mae": 1.140191351134926,
+          "rmse": 3.3181968651484883,
+          "bias_actual_minus_forecast": 0.03329524388878829
+        }
+      },
+      "gain": -0.0048345560700230805,
+      "ci95_month": [
+        -0.016493151760696222,
+        0.005294676016983792
+      ],
+      "beta": {
+        "intercept": -0.0029396467331908433,
+        "mom": 0.9427512764480976,
+        "i": 0.7837906905914653,
+        "p": 0.06505966511585325,
+        "ip": -0.7298507623853513
+      }
+    },
+    "83": {
+      "n_test": 120,
+      "n_train": 2509,
+      "held": [
+        83
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 0.9558333333333334,
+          "rmse": 2.4516491048543902,
+          "bias_actual_minus_forecast": -0.047499999999999994
+        },
+        "Momentum": {
+          "mae": 1.329824877635313,
+          "rmse": 4.178484122015364,
+          "bias_actual_minus_forecast": -0.006237963140549348
+        },
+        "Initial only": {
+          "mae": 1.193638021813331,
+          "rmse": 3.7271275631196596,
+          "bias_actual_minus_forecast": 0.04845502321244584
+        },
+        "Matched additive": {
+          "mae": 1.1902651173666523,
+          "rmse": 3.717769531541451,
+          "bias_actual_minus_forecast": 0.048838609745440326
+        },
+        "Recent initial and continuing claims": {
+          "mae": 1.1627255489299837,
+          "rmse": 3.6358870587384606,
+          "bias_actual_minus_forecast": 0.04963995647952505
+        },
+        "Claims-pressure": {
+          "mae": 1.2270326597392076,
+          "rmse": 3.7544917021148465,
+          "bias_actual_minus_forecast": 0.07390703617598048
+        }
+      },
+      "gain": -0.03676754237255532,
+      "ci95_month": [
+        -0.08572012170567908,
+        -7.308145250663775e-05
+      ],
+      "beta": {
+        "intercept": -0.00044505545041492164,
+        "mom": 0.9827151348494613,
+        "i": 0.7593192927366061,
+        "p": 0.06760787878024717,
+        "ip": -0.9751261212055392
+      }
+    },
+    "84": {
+      "n_test": 120,
+      "n_train": 2513,
+      "held": [
+        84
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 0.62,
+          "rmse": 1.3567731325956205,
+          "bias_actual_minus_forecast": -0.030000000000000006
+        },
+        "Momentum": {
+          "mae": 0.7839715038017734,
+          "rmse": 2.246795863105059,
+          "bias_actual_minus_forecast": 0.0016133042311346232
+        },
+        "Initial only": {
+          "mae": 0.7151182201200342,
+          "rmse": 2.026773234623064,
+          "bias_actual_minus_forecast": 0.042829543616643664
+        },
+        "Matched additive": {
+          "mae": 0.7122205751868463,
+          "rmse": 2.017058598120129,
+          "bias_actual_minus_forecast": 0.04385424604780098
+        },
+        "Recent initial and continuing claims": {
+          "mae": 0.7044876308633646,
+          "rmse": 1.9808109281047515,
+          "bias_actual_minus_forecast": 0.04750569220030932
+        },
+        "Claims-pressure": {
+          "mae": 0.7394505973691856,
+          "rmse": 2.04314742293376,
+          "bias_actual_minus_forecast": 0.06181782490673515
+        }
+      },
+      "gain": -0.02723002218233929,
+      "ci95_month": [
+        -0.058844709462274734,
+        -0.0029878704181975644
+      ],
+      "beta": {
+        "intercept": -0.0010550482198439244,
+        "mom": 0.942290789946457,
+        "i": 0.8396845804944995,
+        "p": 0.08171731768128769,
+        "ip": -0.6525392185452654
+      }
+    },
+    "85": {
+      "n_test": 120,
+      "n_train": 2512,
+      "held": [
+        85
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 0.815,
+          "rmse": 1.8257418583505538,
+          "bias_actual_minus_forecast": -0.10000000000000003
+        },
+        "Momentum": {
+          "mae": 0.933723099827155,
+          "rmse": 2.892164217949072,
+          "bias_actual_minus_forecast": -0.0245907162051457
+        },
+        "Initial only": {
+          "mae": 0.8636497154513109,
+          "rmse": 2.624361475721262,
+          "bias_actual_minus_forecast": 0.022382822016295156
+        },
+        "Matched additive": {
+          "mae": 0.8641182620690538,
+          "rmse": 2.626806063501634,
+          "bias_actual_minus_forecast": 0.02211834938395718
+        },
+        "Recent initial and continuing claims": {
+          "mae": 0.8530901545843823,
+          "rmse": 2.5757205574459525,
+          "bias_actual_minus_forecast": 0.029495545186954075
+        },
+        "Claims-pressure": {
+          "mae": 0.8799686493883773,
+          "rmse": 2.655100961905331,
+          "bias_actual_minus_forecast": 0.026269239005964805
+        }
+      },
+      "gain": -0.015850387319323492,
+      "ci95_month": [
+        -0.037483266554713825,
+        0.0010665913053911845
+      ],
+      "beta": {
+        "intercept": -0.0013863171952238655,
+        "mom": 0.9495321588309699,
+        "i": 0.7762184531364396,
+        "p": 0.015972527474222606,
+        "ip": -0.6145290651481642
+      }
+    },
+    "86": {
+      "n_test": 120,
+      "n_train": 2511,
+      "held": [
+        86
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 0.7408333333333333,
+          "rmse": 1.8755665810629065,
+          "bias_actual_minus_forecast": -0.11083333333333331
+        },
+        "Momentum": {
+          "mae": 0.9965362448172906,
+          "rmse": 3.235957848889409,
+          "bias_actual_minus_forecast": -0.031149798404942104
+        },
+        "Initial only": {
+          "mae": 0.9243376990276909,
+          "rmse": 2.8444411731731107,
+          "bias_actual_minus_forecast": 0.039182254532390756
+        },
+        "Matched additive": {
+          "mae": 0.9223002010927748,
+          "rmse": 2.8349614924069835,
+          "bias_actual_minus_forecast": 0.0405118793599535
+        },
+        "Recent initial and continuing claims": {
+          "mae": 0.8997582177074146,
+          "rmse": 2.7742608895830285,
+          "bias_actual_minus_forecast": 0.03692748629889115
+        },
+        "Claims-pressure": {
+          "mae": 0.9678119235902819,
+          "rmse": 2.878859915951159,
+          "bias_actual_minus_forecast": 0.06518075783368339
+        }
+      },
+      "gain": -0.04551172249750722,
+      "ci95_month": [
+        -0.1034792013711333,
+        -0.0005523390186076054
+      ],
+      "beta": {
+        "intercept": -0.0012216521733279574,
+        "mom": 0.9168758604740131,
+        "i": 0.8749606214767724,
+        "p": 0.07733004628859684,
+        "ip": -0.8394796310672773
+      }
+    },
+    "87": {
+      "n_test": 120,
+      "n_train": 2515,
+      "held": [
+        87
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 0.7200000000000001,
+          "rmse": 1.6776968339562028,
+          "bias_actual_minus_forecast": -0.03666666666666665
+        },
+        "Momentum": {
+          "mae": 0.9200427884233274,
+          "rmse": 2.7414073399738106,
+          "bias_actual_minus_forecast": -0.0049738656258268826
+        },
+        "Initial only": {
+          "mae": 0.8602158938634087,
+          "rmse": 2.4835261881914015,
+          "bias_actual_minus_forecast": 0.021387577548867102
+        },
+        "Matched additive": {
+          "mae": 0.8624910283087589,
+          "rmse": 2.4939812947781084,
+          "bias_actual_minus_forecast": 0.020975150750106083
+        },
+        "Recent initial and continuing claims": {
+          "mae": 0.847143304318706,
+          "rmse": 2.4241919810830317,
+          "bias_actual_minus_forecast": 0.021415309072715397
+        },
+        "Claims-pressure": {
+          "mae": 0.9137301443980896,
+          "rmse": 2.5612962308616893,
+          "bias_actual_minus_forecast": 0.04177177855157021
+        }
+      },
+      "gain": -0.05123911608933075,
+      "ci95_month": [
+        -0.11496005512421707,
+        -0.0017463778682578184
+      ],
+      "beta": {
+        "intercept": 0.001581335079180508,
+        "mom": 1.0366802156555646,
+        "i": 0.7599201735070411,
+        "p": -0.004626664074966606,
+        "ip": -1.2279141226732846
+      }
+    },
+    "88": {
+      "n_test": 120,
+      "n_train": 2515,
+      "held": [
+        88
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 0.7641666666666667,
+          "rmse": 1.8126178122630634,
+          "bias_actual_minus_forecast": -0.05416666666666671
+        },
+        "Momentum": {
+          "mae": 0.9714617366963708,
+          "rmse": 2.9744410584008745,
+          "bias_actual_minus_forecast": -0.014072031651379498
+        },
+        "Initial only": {
+          "mae": 0.9018883469531053,
+          "rmse": 2.6883849469861225,
+          "bias_actual_minus_forecast": 0.0106197989040262
+        },
+        "Matched additive": {
+          "mae": 0.9003956521531193,
+          "rmse": 2.681089720879544,
+          "bias_actual_minus_forecast": 0.011227590158809904
+        },
+        "Recent initial and continuing claims": {
+          "mae": 0.886277480407651,
+          "rmse": 2.626583534026524,
+          "bias_actual_minus_forecast": 0.01429636198729162
+        },
+        "Claims-pressure": {
+          "mae": 0.9191925507020215,
+          "rmse": 2.70003350130345,
+          "bias_actual_minus_forecast": 0.03448061183583827
+        }
+      },
+      "gain": -0.018796898548901975,
+      "ci95_month": [
+        -0.041315904136460926,
+        -0.0012486302822802004
+      ],
+      "beta": {
+        "intercept": 3.6854548385369785e-05,
+        "mom": 0.9596546557492517,
+        "i": 0.7087054581513481,
+        "p": 0.054643072598703706,
+        "ip": -0.5270545761208385
+      }
+    },
+    "89": {
+      "n_test": 120,
+      "n_train": 2516,
+      "held": [
+        89
+      ],
+      "metrics": {
+        "No change": {
+          "mae": 1.0858333333333334,
+          "rmse": 2.411828490309099,
+          "bias_actual_minus_forecast": -0.05416666666666668
+        },
+        "Momentum": {
+          "mae": 1.2400724033737254,
+          "rmse": 3.693160703129806,
+          "bias_actual_minus_forecast": -0.002773225578883665
+        },
+        "Initial only": {
+          "mae": 1.139657834708415,
+          "rmse": 3.3061750824794207,
+          "bias_actual_minus_forecast": 0.031840431004145756
+        },
+        "Matched additive": {
+          "mae": 1.1344933092867353,
+          "rmse": 3.2890718777843806,
+          "bias_actual_minus_forecast": 0.031396663348489715
+        },
+        "Recent initial and continuing claims": {
+          "mae": 1.1202456702619379,
+          "rmse": 3.22017838917633,
+          "bias_actual_minus_forecast": 0.03318067351035038
+        },
+        "Claims-pressure": {
+          "mae": 1.1451983380127033,
+          "rmse": 3.30569153356455,
+          "bias_actual_minus_forecast": 0.04234258987935767
+        }
+      },
+      "gain": -0.010705028725967874,
+      "ci95_month": [
+        -0.023562215797838883,
+        -0.0004400497262614978
+      ],
+      "beta": {
+        "intercept": -0.0027884688572987156,
+        "mom": 0.8939965539990568,
+        "i": 0.7705261818203446,
+        "p": 0.09532635373146073,
+        "ip": -0.6462347122923453
+      }
+    }
+  },
+  "coverage": {
+    "81": 456,
+    "82": 464,
+    "83": 462,
+    "84": 460,
+    "85": 461,
+    "86": 462,
+    "87": 457,
+    "88": 451,
+    "89": 452
+  }
+}
