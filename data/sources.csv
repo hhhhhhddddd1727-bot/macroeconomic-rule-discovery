@@ -1,0 +1,10 @@
+dataset,provider,series,origin_url,units,snapshot_utc,scope
+national claims,US DOL ETA via FRED,ICSA CCSA,"https://fred.stlouisfed.org/graph/fredgraph.csv?id=ICSA,CCSA",claims/week SA,2026-12-15,US
+national unemployment,BLS via FRED,UNRATE,https://fred.stlouisfed.org/series/UNRATE,percent SA monthly,2026-12-15,US
+real-time claims and unemployment,DOL/BLS via ALFRED,ICSA CCSA UNRATE,https://alfred.stlouisfed.org/help/downloaddata,native series and inclusive real-time bounds,2026-12-15,US
+housing starts,Census/HUD via FRED,HOUST1F,https://fred.stlouisfed.org/series/HOUST1F,thousands SAAR,2026-12-15,US
+housing completions,Census/HUD via FRED,COMPU1USA,https://fred.stlouisfed.org/series/COMPU1USA,thousands SAAR,2026-12-15,US
+housing in progress,Census/HUD via FRED,UNDCON1USA,https://fred.stlouisfed.org/series/UNDCON1USA,thousands SA stock,2026-12-15,US
+state continuing and initial claims,US DOL ETA,ETA-539 AR539 fields rptdate c2 c3 c8,https://oui.doleta.gov/unemploy/csv/ar539.csv,claims/week NSA,2026-12-15,50 states and DC
+state unemployment,BLS,LAUS LASST,https://download.bls.gov/pub/time.series/la/la.data.3.AllStatesS,percent SA monthly,2026-12-15,50 states
+division unemployment,BLS,LAUS LASRD81–89,https://download.bls.gov/pub/time.series/la/la.data.5.RegionDivisionS,percent SA monthly,2026-12-15,9 Census divisions
