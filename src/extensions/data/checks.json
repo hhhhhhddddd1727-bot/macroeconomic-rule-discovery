@@ -1,0 +1,209 @@
+{
+  "BIS": {
+    "quarters_with_gap": 6610,
+    "worst_abs_rounding_error": 9.881486400686867e-05
+  },
+  "IMF_metadata": {
+    "LUR": {
+      "last-modified": "2026-10-08 14:43:39",
+      "projection-year": 2026,
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Percent"
+    },
+    "NGDP_RPCH": {
+      "last-modified": "2026-10-08 14:43:32",
+      "projection-year": 2026,
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Annual percent change"
+    },
+    "PCPIPCH": {
+      "last-modified": "2026-10-08 14:43:36",
+      "projection-year": 2026,
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Annual percent change"
+    }
+  },
+  "OECD": {
+    "complete_years": 494,
+    "monthly_values": 5937
+  },
+  "PWT": {
+    "raw_country_year_keys": 13690,
+    "source_country_codes": 185,
+    "unmatched_codes_by_design": [
+      "AIA",
+      "BMU",
+      "CUW",
+      "CYM",
+      "MSR",
+      "PSE",
+      "SXM",
+      "TCA",
+      "VGB"
+    ]
+  },
+  "joint_rows": {
+    "gdp_growth+credit_gap_q4+private_dsr_q4": 809,
+    "gdp_growth+inflation+unemployment": 4173,
+    "gdp_growth+pwt_rgdpna": 7119,
+    "unemployment+oecd_u_mean": 494
+  },
+  "products": {
+    "annual.csv": {
+      "coverage": {
+        "company_dsr_q4": {
+          "economies": 17,
+          "values": 442
+        },
+        "credit_gap_q4": {
+          "economies": 43,
+          "values": 1662
+        },
+        "credit_ratio_q4": {
+          "economies": 43,
+          "values": 1807
+        },
+        "credit_trend_q4": {
+          "economies": 43,
+          "values": 1662
+        },
+        "gdp_growth": {
+          "economies": 197,
+          "values": 7979
+        },
+        "household_dsr_q4": {
+          "economies": 17,
+          "values": 442
+        },
+        "inflation": {
+          "economies": 197,
+          "values": 7917
+        },
+        "oecd_u_m06": {
+          "economies": 12,
+          "values": 495
+        },
+        "oecd_u_m12": {
+          "economies": 12,
+          "values": 495
+        },
+        "oecd_u_mean": {
+          "economies": 12,
+          "values": 494
+        },
+        "private_dsr_q4": {
+          "economies": 32,
+          "values": 829
+        },
+        "pwt_avh": {
+          "economies": 130,
+          "values": 3928
+        },
+        "pwt_emp": {
+          "economies": 176,
+          "values": 7367
+        },
+        "pwt_hc": {
+          "economies": 145,
+          "values": 6221
+        },
+        "pwt_pop": {
+          "economies": 176,
+          "values": 7477
+        },
+        "pwt_rgdpna": {
+          "economies": 176,
+          "values": 7477
+        },
+        "pwt_rnna": {
+          "economies": 173,
+          "values": 7373
+        },
+        "pwt_rtfpna": {
+          "economies": 120,
+          "values": 5070
+        },
+        "unemployment": {
+          "economies": 118,
+          "values": 4244
+        }
+      },
+      "economies": 197,
+      "rows": 8865,
+      "sha256": "3217fd56277565fd7666eadbe6a88c919917fbdfcad187cd305cf3a8348c7930"
+    },
+    "bis_quarterly.csv": {
+      "coverage": {
+        "company_dsr": {
+          "economies": 17,
+          "values": 1768
+        },
+        "credit_gap": {
+          "economies": 43,
+          "values": 6610
+        },
+        "credit_ratio": {
+          "economies": 43,
+          "values": 7212
+        },
+        "credit_trend": {
+          "economies": 43,
+          "values": 6610
+        },
+        "household_dsr": {
+          "economies": 17,
+          "values": 1768
+        },
+        "private_dsr": {
+          "economies": 32,
+          "values": 3316
+        }
+      },
+      "economies": 43,
+      "rows": 7212,
+      "sha256": "24aed95d2a2ca703b0239549960144dd0b24f929055a9bdb3a11599c8f6973a7"
+    }
+  },
+  "raw": {
+    "imf_sources/LUR.json": {
+      "bytes": 58282,
+      "sha256": "14b62711a3e4e89f735663e8521e9d85428ae813f0ae189eb676bd39b5a0ca64",
+      "url": "https://www.imf.org/external/datamapper/api/v2/LUR"
+    },
+    "imf_sources/NGDP_RPCH.json": {
+      "bytes": 122271,
+      "sha256": "428f3e58534ac017d58e43bbda87d613f94c673171c102d5b64ee97f86f3cc61",
+      "url": "https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH"
+    },
+    "imf_sources/PCPIPCH.json": {
+      "bytes": 121838,
+      "sha256": "3183be640193b22c1c81f4875e33c66b7a0390aec06de6377be90d52e59223d1",
+      "url": "https://www.imf.org/external/datamapper/api/v2/PCPIPCH"
+    },
+    "imf_sources/countries.json": {
+      "bytes": 7095,
+      "sha256": "bad3e64c79654be5c3ef470b3ab1e2da96253c810f5250a80d212bb8e7189ed6",
+      "url": "https://www.imf.org/external/datamapper/api/v2/countries"
+    },
+    "intl_sources/BIS_DSR.zip": {
+      "bytes": 40238,
+      "sha256": "617300c095e2f510a5b4357ec0c19f8a3c17e59a798b976d81b31fd3e8dc0e2a",
+      "url": "https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip"
+    },
+    "intl_sources/BIS_GAP.zip": {
+      "bytes": 255277,
+      "sha256": "3c46cd659a72c50e208f90c92819614e6ea2b2a5218101996c5ef47ff8d415b7",
+      "url": "https://data.bis.org/static/bulk/WS_CREDIT_GAP_csv_flat.zip"
+    },
+    "intl_sources/OECD_FRED.csv": {
+      "bytes": 45268,
+      "sha256": "cc2b2b183e84862a6c1ce7408e5a27d08f280b6fd1d1a3c9b72f17dd4052cb31",
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LRHUTTTTCAM156S,LRHUTTTTDEM156S,LRHUTTTTFRM156S,LRHUTTTTGBM156S,LRHUTTTTITM156S,LRHUTTTTJPM156S,LRHUTTTTUSM156S,LRHUTTTTAUM156S,LRHUTTTTATM156S,LRHUTTTTESM156S,LRHUTTTTNLM156S,LRHUTTTTSEM156S"
+    },
+    "intl_sources/PWT110.xlsx": {
+      "bytes": 5839841,
+      "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+      "url": "https://dataverse.nl/api/access/datafile/554105"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+--- evaluate_frozen.py	2026-12-15 14:59:15.886879202 +0900
++++ evaluate.py	2026-12-15 14:59:15.888240278 +0900
+@@ -105,8 +105,8 @@
+     test['saved_vs_additive']=(test.change-test.additive).abs()-(test.change-test.candidate).abs()
+     sections={'all':test,'past_2005_14':test[test.target_year<=2014],'recent_2015_24':test[test.target_year>=2015],
+               'withheld_countries':test[test.withheld],'seen_training_countries':test[fitcomp],
+-              'never_seen_any_reason':test[~fitcomp],'binding_diagnostic':test[test.squeeze>0],
+-              'nonbinding_diagnostic':test[test.squeeze==0]}
++              'never_seen_any_reason':test[~fitcomp],'binding_diagnostic':test[test['squeeze']>0],
++              'nonbinding_diagnostic':test[test['squeeze']==0]}
+     scores={name:loss(t) for name,t in sections.items()}
+     gp={key:grouped(test,key) for key in ['iso3','target_year','region']}
+     cluster={key:{'n':len(d),'share_improved':float((d.saved_vs_additive>0).mean()),

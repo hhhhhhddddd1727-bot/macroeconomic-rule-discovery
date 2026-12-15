@@ -1,0 +1,179 @@
+{
+  "training_n": 151,
+  "training_countries": 26,
+  "models": {
+    "Matched additive": {
+      "intercept": 0.8634918882583903,
+      "predtrend": 0.7761537808940112,
+      "g": 0.1573206762634792,
+      "credit": 0.047688369056764185,
+      "burden": -1.1547806475445572
+    },
+    "Signed dynamics": {
+      "intercept": 0.11796103199939147,
+      "predtrend": 0.9153038314516028,
+      "g": 0.21575249122116175,
+      "gprev": -0.1441253538283535,
+      "b0": 0.054477842048797256,
+      "stress": -0.916852739640466
+    },
+    "Debt-service interaction": {
+      "intercept": 1.068884908241066,
+      "predtrend": 0.7903286687817672,
+      "g": 0.15945061577698516,
+      "credit": 0.007046372837894225,
+      "burden": -1.5700290146097233,
+      "product": 0.02655171994645109
+    }
+  },
+  "all": {
+    "n": 448,
+    "countries": 32,
+    "metrics": {
+      "Matched additive": {
+        "mae": 2.1521697210463713,
+        "rmse": 3.2335981572679553
+      },
+      "Signed dynamics": {
+        "mae": 2.162821751322891,
+        "rmse": 3.1966973611413643
+      },
+      "Debt-service interaction": {
+        "mae": 2.250286856957362,
+        "rmse": 3.459720330388615
+      },
+      "No change in growth": {
+        "mae": 2.4462053571428575,
+        "rmse": 3.9527990760617073
+      },
+      "Country trend": {
+        "mae": 2.003794642857143,
+        "rmse": 2.9294951722584757
+      }
+    },
+    "relative_mae_gain": {
+      "Matched additive": -0.04558986912207219,
+      "Signed dynamics": -0.04044027464629152,
+      "Debt-service interaction": 0.0,
+      "No change in growth": 0.08009078208148734,
+      "Country trend": -0.12301271239489586
+    }
+  },
+  "country_holdout": {
+    "n": 84,
+    "countries": 6,
+    "metrics": {
+      "Matched additive": {
+        "mae": 2.2478404848441857,
+        "rmse": 3.3271722946582916
+      },
+      "Signed dynamics": {
+        "mae": 2.2765570986954726,
+        "rmse": 3.2948921133080726
+      },
+      "Debt-service interaction": {
+        "mae": 2.3053097624634216,
+        "rmse": 3.429606990676028
+      },
+      "No change in growth": {
+        "mae": 2.4976190476190476,
+        "rmse": 4.258520869973517
+      },
+      "Country trend": {
+        "mae": 2.239285714285714,
+        "rmse": 3.2454180154855394
+      }
+    },
+    "relative_mae_gain": {
+      "Matched additive": -0.025566439436746524,
+      "Signed dynamics": -0.012629889135846728,
+      "Debt-service interaction": 0.0,
+      "No change in growth": 0.07699704458089895,
+      "Country trend": -0.029484423428641326
+    }
+  },
+  "holdout_iso3": [
+    "AUS",
+    "ESP",
+    "KOR",
+    "MEX",
+    "PRT",
+    "RUS"
+  ],
+  "pre2020": {
+    "n": 288,
+    "countries": 32,
+    "metrics": {
+      "Matched additive": {
+        "mae": 1.4388149732481585,
+        "rmse": 1.9633369772840623
+      },
+      "Signed dynamics": {
+        "mae": 1.4639656834490935,
+        "rmse": 1.9502311567121215
+      },
+      "Debt-service interaction": {
+        "mae": 1.469085940785603,
+        "rmse": 2.108653327547116
+      },
+      "No change in growth": {
+        "mae": 1.228125,
+        "rmse": 1.702581781360949
+      },
+      "Country trend": {
+        "mae": 1.4569444444444444,
+        "rmse": 1.9561867668161612
+      }
+    },
+    "relative_mae_gain": {
+      "Matched additive": -0.021038818819842486,
+      "Signed dynamics": -0.003497525518799227,
+      "Debt-service interaction": 0.0,
+      "No change in growth": -0.19620229275163603,
+      "Country trend": -0.008333534190309022
+    }
+  },
+  "2020_24": {
+    "n": 160,
+    "countries": 32,
+    "metrics": {
+      "Matched additive": {
+        "mae": 3.436208267083155,
+        "rmse": 4.726393335732349
+      },
+      "Signed dynamics": {
+        "mae": 3.4207626734957275,
+        "rmse": 4.665482229752847
+      },
+      "Debt-service interaction": {
+        "mae": 3.6564485060665275,
+        "rmse": 5.050891743070338
+      },
+      "No change in growth": {
+        "mae": 4.63875,
+        "rmse": 6.207344440257847
+      },
+      "Country trend": {
+        "mae": 2.988125,
+        "rmse": 4.140221914342273
+      }
+    },
+    "relative_mae_gain": {
+      "Matched additive": -0.06409397273533846,
+      "Signed dynamics": -0.06889862146734349,
+      "Debt-service interaction": 0.0,
+      "No change in growth": 0.2117599555771431,
+      "Country trend": -0.22365982215152558
+    }
+  },
+  "country_cluster_ci95": [
+    -0.1817704867798836,
+    -0.02664508748999587
+  ],
+  "calendar_block_ci95": [
+    -0.21014074091074025,
+    -0.002722238607167786
+  ],
+  "source_sha256": "3217fd56277565fd7666eadbe6a88c919917fbdfcad187cd305cf3a8348c7930",
+  "meets_gate": false
+}

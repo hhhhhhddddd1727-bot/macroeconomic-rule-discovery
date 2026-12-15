@@ -1,0 +1,77 @@
+{
+  "account": {
+    "series": "BN.CAB.XOKA.GD.ZS",
+    "url": "https://api.worldbank.org/v2/en/indicator/BN.CAB.XOKA.GD.ZS?downloadformat=csv",
+    "source_preamble": [
+      [
+        "Data Source",
+        "World Development Indicators"
+      ],
+      [
+        "Last Updated Date",
+        "2026-11-11"
+      ]
+    ],
+    "downloaded_utc": "2026-12-15T05:58:18.948080+00:00",
+    "archive_sha256": "0fa97c6dc8f64971edf1b023bb2de6076652219343fb12c260e62bdd93dba202",
+    "archive_files": [
+      "Metadata_Indicator_API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv",
+      "API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv",
+      "Metadata_Country_API_BN.CAB.XOKA.GD.ZS_DS2_en_csv_v2_262105.csv"
+    ],
+    "metadata": [
+      [
+        "INDICATOR_CODE",
+        "INDICATOR_NAME",
+        "SOURCE_NOTE",
+        "SOURCE_ORGANIZATION",
+        ""
+      ],
+      [
+        "BN.CAB.XOKA.GD.ZS",
+        "Current account balance (% of GDP)",
+        "Balance of current transactions (transactions in goods and services, earned income and transfer income) between residents and non-residents. The term current account balance is used in the external accounts and is expressed from the perspective of resident units. The term current external balance is used in the national accounts and is expressed from the perspective of the non-resident units, and therefore with the opposite sign. This indicator is expressed as a percentage of Gross Domestic Product (GDP) which is the total income earned through the production of goods and services in an economic territory during an accounting period.",
+        "Balance of Payments Statistics Yearbook and data files, International Monetary Fund (IMF);\nWorld Development Indicators Database, World Bank (WB);\nNational Accounts data files, Organisation for Economic Co-operation and Development (OECD)",
+        ""
+      ]
+    ]
+  },
+  "cover": {
+    "series": "FI.RES.TOTL.MO",
+    "url": "https://api.worldbank.org/v2/en/indicator/FI.RES.TOTL.MO?downloadformat=csv",
+    "source_preamble": [
+      [
+        "Data Source",
+        "World Development Indicators"
+      ],
+      [
+        "Last Updated Date",
+        "2026-11-11"
+      ]
+    ],
+    "downloaded_utc": "2026-12-15T05:58:23.142025+00:00",
+    "archive_sha256": "3c0e67678de1ddaf8e1478a21ed43f73ab1ec65eb0f616d8875deb58e8c2f149",
+    "archive_files": [
+      "Metadata_Indicator_API_FI.RES.TOTL.MO_DS2_en_csv_v2_261012.csv",
+      "API_FI.RES.TOTL.MO_DS2_en_csv_v2_261012.csv",
+      "Metadata_Country_API_FI.RES.TOTL.MO_DS2_en_csv_v2_261012.csv"
+    ],
+    "metadata": [
+      [
+        "INDICATOR_CODE",
+        "INDICATOR_NAME",
+        "SOURCE_NOTE",
+        "SOURCE_ORGANIZATION",
+        ""
+      ],
+      [
+        "FI.RES.TOTL.MO",
+        "Total reserves in months of imports",
+        "Reserve assets are external assets, including monetary gold, that are readily available to and controlled by monetary authorities for meeting balance of payments financing needs, for intervention in exchange markets to affect the currency exchange rate, and for other related purposes (such as maintaining confidence in the currency and the economy, and serving as a basis for foreign borrowing). Reserve assets must be denominated and settled in foreign currency. This item is expressed in terms of the number of months of imports of goods and services they could pay for [X/(Imports/12)].",
+        "International Financial Statistics database, International Monetary Fund (IMF)",
+        ""
+      ]
+    ]
+  },
+  "wdi.csv_SHA256": "468b00f7e6909b8a1199c03a64c99116832d260596c7f7fc7a01f71490a776ea"
+}

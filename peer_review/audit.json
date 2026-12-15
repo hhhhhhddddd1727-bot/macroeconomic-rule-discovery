@@ -1,0 +1,172 @@
+{
+  "runtime": [
+    "3.12.16",
+    "2.3.5",
+    "2.2.3"
+  ],
+  "housing": {
+    "n": 103,
+    "mae": {
+      "Mature pipeline": 8.52047152677272,
+      "Total pipeline": 8.394711748220617,
+      "Persistence": 10.639158576051779
+    },
+    "rmse": {
+      "Mature pipeline": 10.467926996972505,
+      "Total pipeline": 10.435055918512125,
+      "Persistence": 14.159740358969906
+    },
+    "gain_vs_match": -0.12575977855210554,
+    "ci95_vs_match": [
+      -0.40850524070368577,
+      0.16769662660592538
+    ],
+    "max_prediction_diff": 1.0658141036401503e-13
+  },
+  "latest": {
+    "n": 300,
+    "mae": {
+      "Signed pressure interaction": 0.56065569063147,
+      "Additive distinct windows": 0.5684203784440973,
+      "No change": 0.6276666666666667
+    },
+    "rmse": {
+      "Signed pressure interaction": 1.5028660852118552,
+      "Additive distinct windows": 1.6566810843006654,
+      "No change": 1.418579101307596
+    },
+    "gain_vs_match": 0.007764687812627308,
+    "ci95_vs_match": [
+      -0.03775317170940018,
+      0.052569051995619065
+    ],
+    "max_prediction_or_coefficient_diff": 3.1530333899354446e-14,
+    "omitted": [],
+    "six_offset_gain_Jan_to_Jun": [
+      -0.10728020265877554,
+      -0.04451261918000998,
+      -0.02067743563738089,
+      0.0892965904832474,
+      0.026620359716751238,
+      0.1031414341519316
+    ],
+    "sum_gain": 2.3294063437881922,
+    "largest_gain": [
+      "2020-04",
+      5.422946997047584
+    ],
+    "largest_loss": [
+      "2020-07",
+      -5.469450208657032
+    ],
+    "months_beating_matched": 144
+  },
+  "sha256_members": {
+    "ICSA": "87863e96a746a419b905f22d7e9cfa2a9c42701eb4af123b2619dc5efced48c7",
+    "CCSA": "96afd48e95c529a887feb9d1578845e94794ab5ae8f211eddd487b3a214a9d4c",
+    "UNRATE": "59dfaf876ee75a8b421ebf28b9c3e476c620965e5f0a9cbb67da711961715bc9"
+  },
+  "vintages": {
+    "n": 175,
+    "mae": {
+      "Signed pressure interaction": 0.759699490612918,
+      "Additive distinct windows": 0.7780247118427397,
+      "No change": 0.7502857142857142
+    },
+    "rmse": {
+      "Signed pressure interaction": 1.9664222986263609,
+      "Additive distinct windows": 2.156208843685163,
+      "No change": 1.7674679225216101
+    },
+    "gain_vs_match": 0.018325221229821793,
+    "ci95_vs_match": [
+      -0.0691568850515431,
+      0.10387235815865058
+    ],
+    "max_prediction_or_coefficient_diff": 7.460698725481052e-14,
+    "omitted": [
+      "2013-03",
+      "2013-09",
+      "2017-12"
+    ],
+    "six_offset_gain_Jan_to_Jun": [
+      -0.1939048513884349,
+      -0.10213277859709341,
+      -0.022064398054642158,
+      0.14756371074895897,
+      0.03438529361022075,
+      0.23970131032943884
+    ],
+    "sum_gain": 3.2069137152188136,
+    "largest_gain": [
+      "2020-04",
+      5.880317281912117
+    ],
+    "largest_loss": [
+      "2020-07",
+      -6.402409649622172
+    ],
+    "months_beating_matched": 89
+  },
+  "latest_same_175": {
+    "n": 175,
+    "mae": {
+      "Signed pressure interaction": 0.7235939643768922,
+      "Additive distinct windows": 0.7363714457236967,
+      "No change": 0.7382857142857142
+    },
+    "rmse": {
+      "Signed pressure interaction": 1.9202423873452303,
+      "Additive distinct windows": 2.125491774210628,
+      "No change": 1.752614373687818
+    },
+    "gain_vs_match": 0.012777481346804771,
+    "ci95_vs_match": [
+      -0.0592952698028572,
+      0.0871342633957533
+    ]
+  },
+  "claims_date_pairs_checked": 101819,
+  "state": {
+    "n": 1200,
+    "mae": {
+      "Claims-pressure interaction": 1.0217749561336253,
+      "Matched additive": 1.021907069673999,
+      "Persistence": 0.98775
+    },
+    "rmse": {
+      "Claims-pressure interaction": 2.923950620581231,
+      "Matched additive": 2.924577183614725,
+      "Persistence": 2.3732730563506594
+    },
+    "gain_vs_match": 0.00013211354037384815,
+    "ci95_vs_match": [
+      -0.00015073914329457618,
+      0.00039621370848069937
+    ],
+    "n_train": 12689,
+    "max_prediction_diff": 3.375077994860476e-14,
+    "max_input_diff": 3.552713678800501e-15
+  },
+  "division": {
+    "n": 360,
+    "mae": {
+      "Claims-pressure": 1.0486343629011357,
+      "Matched additive": 1.0327375675485402,
+      "No change": 0.9002777777777777
+    },
+    "rmse": {
+      "Claims-pressure": 3.2388147377297614,
+      "Matched additive": 3.216103132984331,
+      "No change": 2.1928102213065923
+    },
+    "gain_vs_match": -0.015896795352595628,
+    "ci95_vs_match": [
+      -0.037188416958777386,
+      0.00047539149600462754
+    ],
+    "n_train": 1886,
+    "max_prediction_diff": 2.3092638912203256e-14,
+    "max_input_diff": 1.7763568394002505e-15
+  }
+}

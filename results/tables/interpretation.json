@@ -1,0 +1,167 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "scipy": "1.17.0",
+  "statsmodels": "0.14.6",
+  "first_fit_coefficients_reproduced": true,
+  "data_sha256": {
+    "HOUST1F.txt": "4103b1fdb4026eb5b599a5dd9a5588544ccb2f3c4053ebbc3088dc38847c3086",
+    "COMPU1USA.txt": "8049ea5c10d4bbdd8ed576c7d040774ffcc3382b2c361ee4a1ed97213bd6c508",
+    "UNDCON1USA.txt": "b63d8b4f76d0c6daab91d08f8e0311b221d109dc521e46d80378dda8eb2868c8",
+    "claims.csv": "5a53728e711b699ba0592e234c6294f0ce880b3edff0e22fdcaaea5f0a4cd1de",
+    "UNRATE.txt": "361ab576de8d95c2af90f63df87fb658660b950532236bec0bda647e34477f29"
+  },
+  "samples": {
+    "housing_initial": {
+      "sample": "initial",
+      "series": "housing",
+      "n": 100,
+      "first": "1975Q1",
+      "last": "1999Q4",
+      "mature_gap_plus_10k_in_thousands": {
+        "coef": 0.597890318823359,
+        "se": 0.4635787764263133,
+        "lo": -0.31070738696936095,
+        "hi": 1.506488024616079,
+        "z": 1.2897275484275643,
+        "p_two_sided": 0.1971452711341748
+      },
+      "starts_plus_10k_fixed_U_C_at_observed_median_pace_thousands": {
+        "coef": 3.3971613838151793,
+        "se": 0.6846419138655284,
+        "lo": 2.0552878903321696,
+        "hi": 4.739034877298189,
+        "z": 4.961953562899191,
+        "p_two_sided": 6.978768253152209e-07
+      },
+      "mature_pace_median": 0.8968480680954819,
+      "mature_pace_gt_1": 18,
+      "mature_pace_min": 0.6308240756093516,
+      "mature_pace_max": 1.0975269616957979,
+      "mature_zero": 0,
+      "stock_identity_gap_abs_mean_in_thousands": 6.945833333333334,
+      "stock_identity_gap_abs_max_in_thousands": 35.166666666666686
+    },
+    "housing_strict": {
+      "sample": "strict",
+      "series": "housing",
+      "n": 99,
+      "first": "1975Q1",
+      "last": "1999Q3",
+      "mature_gap_plus_10k_in_thousands": {
+        "coef": 0.6010859217006392,
+        "se": 0.46640003112202205,
+        "lo": -0.31304134168688436,
+        "hi": 1.5152131850881627,
+        "z": 1.288777619192268,
+        "p_two_sided": 0.19747540890427162
+      },
+      "starts_plus_10k_fixed_U_C_at_observed_median_pace_thousands": {
+        "coef": 3.394729066884947,
+        "se": 0.6870466359110489,
+        "lo": 2.0481424047998877,
+        "hi": 4.741315728970006,
+        "z": 4.941046050510694,
+        "p_two_sided": 7.770455130148907e-07
+      },
+      "mature_pace_median": 0.8936100776711702,
+      "mature_pace_gt_1": 18,
+      "mature_pace_min": 0.6308240756093516,
+      "mature_pace_max": 1.0975269616957979,
+      "mature_zero": 0,
+      "stock_identity_gap_abs_mean_in_thousands": 6.943602693602695,
+      "stock_identity_gap_abs_max_in_thousands": 35.166666666666686
+    },
+    "labor_initial": {
+      "sample": "initial",
+      "series": "labor",
+      "n": 379,
+      "first": "1968-01",
+      "last": "1999-07",
+      "both_ratios_10pct_higher_vs_neutral_fixed_mom_pp": {
+        "coef": 0.6673831289202892,
+        "se": 0.19440513339141607,
+        "lo": 0.2863560690634086,
+        "hi": 1.0484101887771697,
+        "z": 3.4329501349976046,
+        "p_two_sided": 0.0005970518940083045
+      },
+      "interaction_difference_in_differences_10pct_pp": {
+        "coef": 0.10045928686360016,
+        "se": 0.10883018424408779,
+        "lo": -0.11284395468567036,
+        "hi": 0.31376252841287067,
+        "z": 0.9230829439586988,
+        "p_two_sided": 0.35596398230343296
+      },
+      "initial_10pct_at_p0_pp": {
+        "coef": 0.37851753867409865,
+        "se": 0.07140384110256014,
+        "lo": 0.23856858175526,
+        "hi": 0.5184664955929373,
+        "z": 5.30108090586358,
+        "p_two_sided": 1.1511905498765088e-07
+      },
+      "initial_10pct_at_p_log1p1_pp": {
+        "coef": 0.4789768255376988,
+        "se": 0.10221940814354225,
+        "lo": 0.2786304670553557,
+        "hi": 0.679323184020042,
+        "z": 4.6857718532775365,
+        "p_two_sided": 2.78906816775051e-06
+      },
+      "x_capped": 0,
+      "p_capped": 0,
+      "both_ge_10pct": 0,
+      "both_gt_zero": 66,
+      "interaction_max": 0.02168193736444681,
+      "interaction_min": -0.0426324513315268
+    },
+    "labor_strict": {
+      "sample": "strict",
+      "series": "labor",
+      "n": 378,
+      "first": "1968-01",
+      "last": "1999-06",
+      "both_ratios_10pct_higher_vs_neutral_fixed_mom_pp": {
+        "coef": 0.6719330311565539,
+        "se": 0.19466421719810006,
+        "lo": 0.2903981763695952,
+        "hi": 1.0534678859435127,
+        "z": 3.4517542095204954,
+        "p_two_sided": 0.0005569548303512359
+      },
+      "interaction_difference_in_differences_10pct_pp": {
+        "coef": 0.10152565208410158,
+        "se": 0.1087767465606815,
+        "lo": -0.11167285353027534,
+        "hi": 0.3147241576984785,
+        "z": 0.9333396639829188,
+        "p_two_sided": 0.3506446221135493
+      },
+      "initial_10pct_at_p0_pp": {
+        "coef": 0.3795115241682317,
+        "se": 0.07141571154707899,
+        "lo": 0.23953930160565562,
+        "hi": 0.5194837467308078,
+        "z": 5.314118083358287,
+        "p_two_sided": 1.0717510600813921e-07
+      },
+      "initial_10pct_at_p_log1p1_pp": {
+        "coef": 0.4810371762523333,
+        "se": 0.1021813363551149,
+        "lo": 0.2807654371041348,
+        "hi": 0.6813089154005317,
+        "z": 4.707681396733406,
+        "p_two_sided": 2.505502936274557e-06
+      },
+      "x_capped": 0,
+      "p_capped": 0,
+      "both_ge_10pct": 0,
+      "both_gt_zero": 65,
+      "interaction_max": 0.02168193736444681,
+      "interaction_min": -0.0426324513315268
+    }
+  }
+}

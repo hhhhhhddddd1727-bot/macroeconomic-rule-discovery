@@ -1,0 +1,95 @@
+{
+  "Mature pipeline": {
+    "largest_absolute_HAC_covariance_matrix_difference": 9.992007221626409e-16,
+    "maximum_hat_diagonal": 0.20534636561082395,
+    "maximum_leverage_origin": "1978Q1",
+    "focal_predictor": "mature_gap",
+    "largest_share_partial_sum_of_squares": 0.194921799226187,
+    "largest_partial_SS_origin": "1978Q1",
+    "top_5_share_partial_SS": 0.40297245714909524
+  },
+  "Total pipeline": {
+    "largest_absolute_HAC_covariance_matrix_difference": 1.6653345369377348e-15,
+    "maximum_hat_diagonal": 0.15948497264153128,
+    "maximum_leverage_origin": "1980Q1",
+    "focal_predictor": "total_gap",
+    "largest_share_partial_sum_of_squares": 0.13781191425458353,
+    "largest_partial_SS_origin": "1978Q1",
+    "top_5_share_partial_SS": 0.34914299487692263
+  },
+  "Signed pressure interaction": {
+    "largest_absolute_HAC_covariance_matrix_difference": 1.0231815394945443e-12,
+    "maximum_hat_diagonal": 0.3332735109541176,
+    "maximum_leverage_origin": "1980-05",
+    "focal_predictor": "ip",
+    "largest_share_partial_sum_of_squares": 0.2609838980471809,
+    "largest_partial_SS_origin": "1980-05",
+    "top_5_share_partial_SS": 0.4737729768333056,
+    "joint_support_descriptive": [
+      {
+        "percent": 1,
+        "n_both_at_least": 39,
+        "intake_only_p_neutral_pp": 0.03951702484736292,
+        "intake_effect_at_prior_ratio_pp": 0.04061195535404124,
+        "difference_pp": 0.001094930506678315,
+        "lower95": -0.0012299140511252721,
+        "upper95": 0.0034197750644819024
+      },
+      {
+        "percent": 2,
+        "n_both_at_least": 24,
+        "intake_only_p_neutral_pp": 0.07864471307072647,
+        "intake_effect_at_prior_ratio_pp": 0.08298139070935028,
+        "difference_pp": 0.0043366776386237985,
+        "lower95": -0.004871305284136356,
+        "upper95": 0.013544660561383953
+      },
+      {
+        "percent": 3,
+        "n_both_at_least": 10,
+        "intake_only_p_neutral_pp": 0.11739066166483234,
+        "intake_effect_at_prior_ratio_pp": 0.12705306533130784,
+        "difference_pp": 0.009662403666475491,
+        "lower95": -0.010853589305037043,
+        "upper95": 0.030178396637988027
+      },
+      {
+        "percent": 4,
+        "n_both_at_least": 6,
+        "intake_only_p_neutral_pp": 0.1557622474147222,
+        "intake_effect_at_prior_ratio_pp": 0.17277374256186065,
+        "difference_pp": 0.017011495147138445,
+        "lower95": -0.019108680217147265,
+        "upper95": 0.05313167051142416
+      },
+      {
+        "percent": 5,
+        "n_both_at_least": 4,
+        "intake_only_p_neutral_pp": 0.19376663532514518,
+        "intake_effect_at_prior_ratio_pp": 0.22009210159524328,
+        "difference_pp": 0.026325466270098116,
+        "lower95": -0.029570882051905945,
+        "upper95": 0.08222181459210218
+      },
+      {
+        "percent": 10,
+        "n_both_at_least": 0,
+        "intake_only_p_neutral_pp": 0.37851753867409926,
+        "intake_effect_at_prior_ratio_pp": 0.47897682553769944,
+        "difference_pp": 0.10045928686360019,
+        "lower95": -0.11284395468567075,
+        "upper95": 0.3137625284128711
+      }
+    ],
+    "maximum_weekly_identity_discrepancy": 2.706168622523819e-16
+  },
+  "Additive distinct windows": {
+    "largest_absolute_HAC_covariance_matrix_difference": 5.88418203051333e-15,
+    "maximum_hat_diagonal": 0.08837681089930294,
+    "maximum_leverage_origin": "1977-03",
+    "focal_predictor": "p",
+    "largest_share_partial_sum_of_squares": 0.07564516663663401,
+    "largest_partial_SS_origin": "1977-03",
+    "top_5_share_partial_SS": 0.19962826073184683
+  }
+}

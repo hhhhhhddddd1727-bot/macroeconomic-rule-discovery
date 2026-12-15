@@ -1,0 +1,375 @@
+{
+  "training": {
+    "n": 2037,
+    "economies": 113,
+    "years": [
+      1976,
+      2004
+    ]
+  },
+  "counts": {
+    "source_economies": 217,
+    "possible_target_rows": 10633,
+    "dropped_for_missing_data": 4832,
+    "eligible_rows": 5801
+  },
+  "held_out_iso3": [
+    "AFG",
+    "AGO",
+    "AUS",
+    "AUT",
+    "BDI",
+    "BGR",
+    "BHR",
+    "BIH",
+    "BOL",
+    "BRB",
+    "CMR",
+    "DMA",
+    "ESP",
+    "GEO",
+    "GMB",
+    "GRC",
+    "GRD",
+    "GTM",
+    "ISL",
+    "ISR",
+    "KOR",
+    "KWT",
+    "LCA",
+    "LKA",
+    "MEX",
+    "MUS",
+    "MWI",
+    "NAM",
+    "PAK",
+    "PHL",
+    "PRT",
+    "PRY",
+    "RUS",
+    "SMR",
+    "SSD",
+    "SVN",
+    "TLS",
+    "TUN",
+    "TZA",
+    "URY",
+    "UZB",
+    "VNM",
+    "VUT",
+    "XKX"
+  ],
+  "coefficients": {
+    "additive": {
+      "intercept": -0.6092603084401284,
+      "gap": 0.08782333682922555,
+      "deficit": 0.2351491706163861,
+      "shortfall": 0.32145759884701636
+    },
+    "candidate": {
+      "intercept": -0.5607343709155981,
+      "gap": 0.08857831162136895,
+      "deficit": 0.21926050105441394,
+      "shortfall": 0.1412766680793751,
+      "squeeze": 0.04930489986006212
+    },
+    "dynamic": {
+      "intercept": -0.21869927935965414,
+      "gap": 0.07620563582907398,
+      "deficit": 0.056278036841057165,
+      "shortfall": 0.07931080854616497,
+      "account": -0.16491508497564478,
+      "lag_change": 0.02001810673201025,
+      "log_cover": -0.08822818879759785
+    }
+  },
+  "scores": {
+    "all": {
+      "n": 3100,
+      "economies": 172,
+      "years": 20,
+      "mae": {
+        "no_change": 3.6663430047459853,
+        "additive": 3.564932090662682,
+        "dynamic": 3.5689667206832216,
+        "candidate": 3.5576595758829375
+      },
+      "rmse": {
+        "no_change": 6.453348596991879,
+        "additive": 6.284168976716853,
+        "dynamic": 6.053421183107982,
+        "candidate": 6.274017496947026
+      },
+      "mae_savings_pp": {
+        "no_change": 0.10868342886304783,
+        "additive": 0.007272514779744554,
+        "dynamic": 0.011307144800284163,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": 2.9643551823263614,
+        "additive": 0.20400149553458924,
+        "dynamic": 0.3168184431296517,
+        "candidate": 0.0
+      }
+    },
+    "past_2005_14": {
+      "n": 1494,
+      "economies": 165,
+      "years": 10,
+      "mae": {
+        "no_change": 3.652629342826103,
+        "additive": 3.6109889867965412,
+        "dynamic": 3.6375843817085975,
+        "candidate": 3.601748020340769
+      },
+      "rmse": {
+        "no_change": 6.430676658447766,
+        "additive": 6.324972373391904,
+        "dynamic": 6.044909231993723,
+        "candidate": 6.311602650654926
+      },
+      "mae_savings_pp": {
+        "no_change": 0.05088132248533439,
+        "additive": 0.009240966455772437,
+        "dynamic": 0.03583636136782875,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": 1.3930053588729785,
+        "additive": 0.25591234117748884,
+        "dynamic": 0.9851692114148602,
+        "candidate": 0.0
+      }
+    },
+    "recent_2015_24": {
+      "n": 1606,
+      "economies": 171,
+      "years": 10,
+      "mae": {
+        "no_change": 3.6791002967187776,
+        "additive": 3.5220871324908347,
+        "dynamic": 3.505134351086764,
+        "candidate": 3.5166457925579064
+      },
+      "rmse": {
+        "no_change": 6.474368148814707,
+        "additive": 6.245971828854599,
+        "dynamic": 6.06132879166982,
+        "candidate": 6.23885018652175
+      },
+      "mae_savings_pp": {
+        "no_change": 0.16245450416087115,
+        "additive": 0.00544133993292828,
+        "dynamic": -0.011511441471142358,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": 4.4156041167390025,
+        "additive": 0.15449191710030785,
+        "dynamic": -0.3284165546342921,
+        "candidate": 0.0
+      }
+    },
+    "withheld_countries": {
+      "n": 780,
+      "economies": 44,
+      "years": 20,
+      "mae": {
+        "no_change": 3.487403885828405,
+        "additive": 3.5138828182930073,
+        "dynamic": 3.4613292293093494,
+        "candidate": 3.5070140399851804
+      },
+      "rmse": {
+        "no_change": 7.3342039418195135,
+        "additive": 7.5218687352569145,
+        "dynamic": 6.748269414216226,
+        "candidate": 7.516495127876974
+      },
+      "mae_savings_pp": {
+        "no_change": -0.019610154156775472,
+        "additive": 0.00686877830782695,
+        "dynamic": -0.04568481067583097,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": -0.5623138242307979,
+        "additive": 0.19547545160210067,
+        "dynamic": -1.3198631984784326,
+        "candidate": 0.0
+      }
+    },
+    "seen_training_countries": {
+      "n": 2045,
+      "economies": 108,
+      "years": 20,
+      "mae": {
+        "no_change": 3.610507066984864,
+        "additive": 3.456168532848563,
+        "dynamic": 3.469882929038835,
+        "candidate": 3.451139159096746
+      },
+      "rmse": {
+        "no_change": 6.057938779303281,
+        "additive": 5.72219608607718,
+        "dynamic": 5.701597938794901,
+        "candidate": 5.713949361535756
+      },
+      "mae_savings_pp": {
+        "no_change": 0.15936790788811805,
+        "additive": 0.005029373751817001,
+        "dynamic": 0.018743769942088928,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": 4.414003488468621,
+        "additive": 0.14551876460930924,
+        "dynamic": 0.5401845055124421,
+        "candidate": 0.0
+      }
+    },
+    "never_seen_any_reason": {
+      "n": 1055,
+      "economies": 64,
+      "years": 20,
+      "mae": {
+        "no_change": 3.774574751401429,
+        "additive": 3.775758134008533,
+        "dynamic": 3.761029615387271,
+        "candidate": 3.7641375401746546
+      },
+      "rmse": {
+        "no_change": 7.157868612662555,
+        "additive": 7.250487958699985,
+        "dynamic": 6.682849726556776,
+        "candidate": 7.237250061660064
+      },
+      "mae_savings_pp": {
+        "no_change": 0.010437211226774323,
+        "additive": 0.011620593833878257,
+        "dynamic": -0.0031079247873835314,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": 0.27651356547910844,
+        "additive": 0.30776849102729376,
+        "dynamic": -0.08263494588471865,
+        "candidate": 0.0
+      }
+    },
+    "binding_diagnostic": {
+      "n": 739,
+      "economies": 105,
+      "years": 20,
+      "mae": {
+        "no_change": 3.9653870809270795,
+        "additive": 3.7531994493004697,
+        "dynamic": 3.7544448128377677,
+        "candidate": 3.7521872637214746
+      },
+      "rmse": {
+        "no_change": 6.918027068866248,
+        "additive": 6.231181562989918,
+        "dynamic": 6.257447006893336,
+        "candidate": 6.2158858655928615
+      },
+      "mae_savings_pp": {
+        "no_change": 0.21319981720560488,
+        "additive": 0.0010121855789950729,
+        "dynamic": 0.002257549116293056,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": 5.376519690374348,
+        "additive": 0.02696860618968122,
+        "dynamic": 0.060130038629779836,
+        "candidate": 0.0
+      }
+    },
+    "nonbinding_diagnostic": {
+      "n": 2361,
+      "economies": 165,
+      "years": 20,
+      "mae": {
+        "no_change": 3.5727413222818485,
+        "additive": 3.506003849225441,
+        "dynamic": 3.51091152792498,
+        "candidate": 3.4967718328449533
+      },
+      "rmse": {
+        "no_change": 6.300864900458335,
+        "additive": 6.300662627051385,
+        "dynamic": 5.988132222211639,
+        "candidate": 6.292102510447329
+      },
+      "mae_savings_pp": {
+        "no_change": 0.07596948943689519,
+        "additive": 0.00923201638048754,
+        "dynamic": 0.014139695080026549,
+        "candidate": 0.0
+      },
+      "mae_reduction_pct": {
+        "no_change": 2.1263641160668922,
+        "additive": 0.2633202009326707,
+        "dynamic": 0.4027357273905241,
+        "candidate": 0.0
+      }
+    }
+  },
+  "clusters": {
+    "iso3": {
+      "n": 172,
+      "share_improved": 0.5174418604651163,
+      "mean_savings_pp": 0.008055729837052956,
+      "median_savings_pp": 0.00082315792731813
+    },
+    "target_year": {
+      "n": 20,
+      "share_improved": 0.75,
+      "mean_savings_pp": 0.007484039263668985,
+      "median_savings_pp": 0.008492397845870414
+    },
+    "region": {
+      "n": 7,
+      "share_improved": 0.8571428571428571,
+      "mean_savings_pp": 0.006624863514429448,
+      "median_savings_pp": 0.0063462600841459604
+    }
+  },
+  "MAE_saved_vs_additive_pp": {
+    "iso3_percentile95": [
+      0.0020657653639101245,
+      0.013123861074121416
+    ],
+    "target_year_percentile95": [
+      0.00336220835333022,
+      0.01099314286615114
+    ]
+  },
+  "checks": {
+    "squeeze_coefficient_positive": true,
+    "overall_MAE_gain_at_least_1pct_vs_no_change": true,
+    "overall_MAE_gain_at_least_1pct_vs_additive": false,
+    "overall_MAE_gain_at_least_1pct_vs_dynamic": false,
+    "lower_bound_positive_iso3_percentile95": true,
+    "lower_bound_positive_target_year_percentile95": true,
+    "positive_gain_past_2005_14": true,
+    "positive_gain_recent_2015_24": true,
+    "positive_gain_withheld_countries": true
+  },
+  "accepted": false,
+  "software": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0"
+  },
+  "hashes": {
+    "protocol.md": "460f5d15483dd71ba00b50782b6dd3ca4ca39e881fdaea9b990f4533fe1d40f0",
+    "evaluate.py": "f81e7e0a539988b2d27d01ead265241b7beef2438466fafac72aaf0874011cd3",
+    "wdi.csv": "468b00f7e6909b8a1199c03a64c99116832d260596c7f7fc7a01f71490a776ea",
+    "sources.json": "ab809e0b663665139acfbafe4476c5d4be1175ebb8e82831a8a0b7ec3ff985c6",
+    "fetch.py": "dc0a5122f4fb3e724adbd7f5f8e89258acfed81b5acc40c0b59d33e1dad9cb50"
+  }
+}

@@ -4,3 +4,6 @@ H2,U.S. unemployment six-month change,300 monthly latest-vintage forecast origin
 H3,U.S. unemployment six-month change,175 monthly ALFRED forecast origins,rejected_vs_no_change,vintage_protocol.md
 H4,State unemployment six-month change,50 states with blocked time/geography,rejected_vs_no_change,state_protocol.md
 H5,Census division unemployment six-month change,9 divisions with blocked time/geography,rejected_vs_no_change,division_protocol.md
+H6,Total nonfarm payroll six-month change,175 ALFRED forecasts with frozen preperiod fit,rejected_vs_historical_mean_drift,src/extensions/validation/protocol.md
+H7,Annual current-account adjustment,3100 forecasts across 172 economies,rejected_practical_gate_and_reserved_economies,src/extensions/alt/protocol.md
+H8,Next annual real GDP growth,448 held-out economy-years across 32 economies,wrong_product_sign_and_worse_than_additive,src/extensions/credit/protocol.md

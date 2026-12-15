@@ -1,0 +1,23 @@
+sample,series,n,first,last,model,term,VIF,standardized_condition
+initial,housing,100,1975Q1,1999Q4,Mature pipeline,mature_gap,1.015130607915,1.130543437583
+initial,housing,100,1975Q1,1999Q4,Mature pipeline,start_gap,1.015130607915,1.130543437583
+initial,housing,100,1975Q1,1999Q4,Total pipeline,total_gap,2.89058837629,3.075159725265
+initial,housing,100,1975Q1,1999Q4,Total pipeline,start_gap,2.89058837629,3.075159725265
+strict,housing,99,1975Q1,1999Q3,Mature pipeline,mature_gap,1.015448479316,1.131986547657
+strict,housing,99,1975Q1,1999Q3,Mature pipeline,start_gap,1.015448479316,1.131986547657
+strict,housing,99,1975Q1,1999Q3,Total pipeline,total_gap,2.909236846656,3.087399881383
+strict,housing,99,1975Q1,1999Q3,Total pipeline,start_gap,2.909236846656,3.087399881383
+initial,labor,379,1968-01,1999-07,Signed pressure interaction,mom,1.517451612436,2.179621441053
+initial,labor,379,1968-01,1999-07,Signed pressure interaction,i,1.728957259417,2.179621441053
+initial,labor,379,1968-01,1999-07,Signed pressure interaction,p,1.434361985283,2.179621441053
+initial,labor,379,1968-01,1999-07,Signed pressure interaction,ip,1.100280868742,2.179621441053
+initial,labor,379,1968-01,1999-07,Additive distinct windows,mom,1.463016514804,2.175822374399
+initial,labor,379,1968-01,1999-07,Additive distinct windows,i,1.728656972163,2.175822374399
+initial,labor,379,1968-01,1999-07,Additive distinct windows,p,1.398709874341,2.175822374399
+strict,labor,378,1968-01,1999-06,Signed pressure interaction,mom,1.517733729175,2.180598900249
+strict,labor,378,1968-01,1999-06,Signed pressure interaction,i,1.730071509572,2.180598900249
+strict,labor,378,1968-01,1999-06,Signed pressure interaction,p,1.435781283865,2.180598900249
+strict,labor,378,1968-01,1999-06,Signed pressure interaction,ip,1.100625032665,2.180598900249
+strict,labor,378,1968-01,1999-06,Additive distinct windows,mom,1.463516682275,2.176935136407
+strict,labor,378,1968-01,1999-06,Additive distinct windows,i,1.729798423499,2.176935136407
+strict,labor,378,1968-01,1999-06,Additive distinct windows,p,1.399667830481,2.176935136407

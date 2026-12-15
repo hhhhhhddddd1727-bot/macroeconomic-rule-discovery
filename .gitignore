@@ -12,3 +12,12 @@ __pycache__/
 *.toc
 *.out
 .DS_Store
+/src/extensions/data/annual.csv
+/src/extensions/data/bis_quarterly.csv
+/src/extensions/data/imf_sources/
+/src/extensions/data/intl_sources/
+/src/extensions/alt/wdi.csv
+/src/extensions/alt/predictions.csv
+/src/extensions/credit/predictions.csv
+/src/extensions/validation/data/
+/src/extensions/validation/new_data/
