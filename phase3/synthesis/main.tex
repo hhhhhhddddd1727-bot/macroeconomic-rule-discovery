@@ -324,9 +324,9 @@ liability for your use.
 \subsection{Same-sign fiscal stock-flow
 adjustments}\label{same-sign-fiscal-stock-flow-adjustments}
 
-For IMF WEO nominal fiscal-year GDP \(G_t\), gross debt as a percent of
-GDP \(d_t\), and overall balance \(b_t\) with net lending positive,
-define \[
+For IMF WEO nominal fiscal-year GDP in domestic currency \(G_t\), gross
+debt as a percent of GDP \(d_t\), and overall balance \(b_t\) with net
+lending positive, define \[
  S_t=d_t-d_{t-1}\frac{G_{t-1}}{G_t}+b_t,\qquad
  m_t=\operatorname{median}(0,S_t,S_{t-1}),\qquad
  \widehat S_{t+1}=\gamma m_t .
@@ -420,13 +420,14 @@ For the time panel, the two-year synchronized block interval for
 LAD-minus-B3 MAE was \([-0.2434,0.0091]\) and the three-year interval
 was \([-0.2190,-0.0028]\). For the joint panel the corresponding
 intervals were \([-0.2891,0.0213]\) and \([-0.2863,0.0123]\). These are
-individual stress intervals, not simultaneous confidence statements. The
-robustness overlay could not certify the result even if point estimates
-had favored B3: eleven years provide only three complete nonoverlapping
-three-year blocks, short of the frozen minimum of six. We report a
-reproducible rejection, not a claim that LAD dominates in every future
-population. Calendar release history, cross-country dependence and
-outlier-driven fit remain material limitations.
+paired circular-block bootstrap quantiles at 0.05/3 and 1−0.05/3, not
+simultaneous confidence statements. The robustness overlay could not
+certify the result even if point estimates had favored B3: eleven years
+provide only three complete nonoverlapping three-year blocks, short of
+the frozen minimum of six. We report a reproducible rejection, not a
+claim that LAD dominates in every future population. Calendar release
+history, cross-country dependence and outlier-driven fit remain material
+limitations.
 
 \begin{figure}
 \centering

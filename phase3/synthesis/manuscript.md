@@ -74,7 +74,7 @@ Reference-rate notice: The SOFR, EFFR, TGCR and BGCR reference-rate data are sub
 
 ## Same-sign fiscal stock-flow adjustments
 
-For IMF WEO nominal fiscal-year GDP \(G_t\), gross debt as a percent of GDP \(d_t\), and overall balance \(b_t\) with net lending positive, define
+For IMF WEO nominal fiscal-year GDP in domestic currency \(G_t\), gross debt as a percent of GDP \(d_t\), and overall balance \(b_t\) with net lending positive, define
 \[
  S_t=d_t-d_{t-1}\frac{G_{t-1}}{G_t}+b_t,\qquad
  m_t=\operatorname{median}(0,S_t,S_{t-1}),\qquad
@@ -95,7 +95,7 @@ Only B3 advanced to reserved testing. Before scoring, the coefficient was refit 
 
 B3 failed both original confirmation gates. Its MAE was 2.61% and 3.80% higher than LAD. It did beat zero in every holdout year in both panels, but the unscaled filter already captured about 98% and 97% of that gain. The fitted shrinkage added only 0.0180 and 0.0183 GDP pp versus the unscaled version. B3 lost to LAD even on active rows; dropping any single country or any single year did not reverse the aggregate comparison. Under the IMF's last-actual coverage flag, excluding 34 and 3 rows respectively, B3 still lost to LAD. The flag does not imply that the values were available at the historical forecast dates. In a separate development-only audit, 444 of 2,214 residuals changed by more than 0.02 GDP pp between the October 2025 and October 2026 WEO snapshots. April 2026 versus October 2026 changed 118 of those residuals by that amount. All compared snapshots postdate the audited 1980–2012 observations; this is a revision check, not a real-time forecast experiment.
 
-For the time panel, the two-year synchronized block interval for LAD-minus-B3 MAE was \([-0.2434,0.0091]\) and the three-year interval was \([-0.2190,-0.0028]\). For the joint panel the corresponding intervals were \([-0.2891,0.0213]\) and \([-0.2863,0.0123]\). These are individual stress intervals, not simultaneous confidence statements. The robustness overlay could not certify the result even if point estimates had favored B3: eleven years provide only three complete nonoverlapping three-year blocks, short of the frozen minimum of six. We report a reproducible rejection, not a claim that LAD dominates in every future population. Calendar release history, cross-country dependence and outlier-driven fit remain material limitations.
+For the time panel, the two-year synchronized block interval for LAD-minus-B3 MAE was \([-0.2434,0.0091]\) and the three-year interval was \([-0.2190,-0.0028]\). For the joint panel the corresponding intervals were \([-0.2891,0.0213]\) and \([-0.2863,0.0123]\). These are paired circular-block bootstrap quantiles at 0.05/3 and 1−0.05/3, not simultaneous confidence statements. The robustness overlay could not certify the result even if point estimates had favored B3: eleven years provide only three complete nonoverlapping three-year blocks, short of the frozen minimum of six. We report a reproducible rejection, not a claim that LAD dominates in every future population. Calendar release history, cross-country dependence and outlier-driven fit remain material limitations.
 
 ![Reserved fiscal performance on common rows. Lower mean absolute error is better. B3 improves substantially on zero but not on fitted LAD.](synthesis/figures/fiscal_holdouts.png){width=95%}
 

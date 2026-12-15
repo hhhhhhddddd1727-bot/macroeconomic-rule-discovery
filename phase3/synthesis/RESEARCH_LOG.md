@@ -8,9 +8,9 @@ This is a local dated log of delegated and executed scientific work, not an exte
 | Data engineering | Independent GPT-6.3 Astra Max | Fetch, verify and document authoritative WDI/PWT and financial/fiscal inputs; distinguish decoded payload and outer container hashes; supply development-only slices. |
 | Monetary discovery A | Independent GPT-6.3 Astra Max | Lock and execute rent/affordability A1/A2; preserve failure; lock and execute daily overnight funding A3/A4. |
 | Structural discovery B | Independent GPT-6.3 Astra Max | Lock and execute international productivity B1/B2; preserve failure; independently screen fiscal stock-flow hypothesis B3. |
-| Econometrics and validation | Independent GPT-6.3 Astra Max | Lock final multiplicity, minimum-support and dependent-resampling rules; independently execute R checks on original development files; no terminal scores for failed candidates. |
+| Econometrics and validation | Independent GPT-6.3 Astra Max | Lock final multiplicity, minimum-support and dependent-resampling rules; independently execute R checks on original development files; no reserve scores for candidates that failed development; independently execute B3 final validation in R against the frozen Python reference. |
 | Adversarial review | Independent GPT-6.3 Astra Max | Derive observational equivalences; quantify regional and coverage concentration, inactive gains, held-slope versus refit diagnostics, reference-rate timing and rounding warnings. |
-| Coordinator | AI lead | Read earlier study and audit; execute C01 and C02 on official data; independently verify five Lean identities; integrate results, documents, and publication. |
+| Coordinator | AI lead | Read earlier study and audit; execute C01 and C02 on official data; compile nine Lean declarations on accounting, reparameterization and shape restrictions; integrate results, documents, and publication. |
 
 ## Evidence and workflow
 
