@@ -1,12 +1,12 @@
 # A Benchmark Test of Four Simple Macroeconomic Forecasting Rules
 
-**Private review version. No result constitutes an established new rule or policy prescription.**
+**Research release v0.1.0. No result constitutes an established new rule or policy prescription.**
 
 We test unemployment-insurance claims pressure, age-adjusted housing construction inventory, a reserve-cover squeeze, and private credit-service crowding against interpretable alternatives. See the [paper](paper/research-paper.pdf), [editable manuscript](paper/manuscript/manuscript.md), and [hypothesis registry](experiments/hypotheses.csv).
 
 | Test | Main validation comparison | Decision |
 | --- | --- | --- |
-| National unemployment, ALFRED | 175 origins: 0.760 pp intervention vs 0.778 matched additive, 0.750 no change | No-change benchmark wins |
+| National unemployment, ALFRED | 175 origins: 0.760 pp interaction vs 0.778 matched additive, 0.750 no change | No-change benchmark wins |
 | State unemployment | 1,200 state-month holdouts: 1.022 pp vs 0.988 no change | Failed |
 | Census division unemployment | 360 division-month holdouts: 1.049 pp vs 0.900 no change | Failed |
 | Payroll outcome | 175 ALFRED origins: 1.198 log-points vs 0.846 historical mean/drift | Failed |
@@ -41,4 +41,4 @@ On Windows, pass the local DejaVu font path via --fontdir and put Pandoc on PATH
 
 [Data registry](data/sources.csv) · [provider terms](data/README.md) · [literature search](paper/manuscript/search_log.md) · [independent AI review](peer_review/PEER_REVIEW.md) · [results](results/metrics/) · [CI workflow](.github/workflows/verify.yml)
 
-ALFRED results account for observed data availability and can differ from revised-data comparisons. BLS state LAUS estimates use claims; divisions do not use claims directly, but geographic revisions share information and economic shocks. International historical series do not reconstruct first-release data. The number of observations is not the number of independent business cycles. No candidate met the acceptance conditions, and no main result was rewritten to fit a used holdout. Licensing and attribution proposals require explicit approval before public release.
+ALFRED results account for observed data availability and can differ from revised-data comparisons. BLS state LAUS estimates use claims; divisions do not use claims directly, but geographic revisions share information and economic shocks. International historical series do not reconstruct first-release data. The number of observations is not the number of independent business cycles. No candidate met the acceptance conditions, and no main result was rewritten to fit a used holdout. Project credit: Macroeconomic Rule Discovery research project. The manuscript discloses the AI-assisted work; this study has not undergone human peer review. See [publication rights](paper/RIGHTS.md).

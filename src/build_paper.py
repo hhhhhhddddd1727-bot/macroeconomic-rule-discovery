@@ -121,10 +121,10 @@ def layout(canv,doc):
  canv.saveState();w,h=letter
  canv.setStrokeColor(line);canv.line(63,48,w-63,48)
  canv.setFont('Sans',7.3);canv.setFillColor(muted)
- canv.drawString(63,33,'MACROECONOMIC RULE DISCOVERY   /   RESEARCH DRAFT')
+ canv.drawString(63,33,'MACROECONOMIC RULE DISCOVERY   /   RESEARCH RELEASE V0.1.0')
  canv.drawRightString(w-63,33,str(doc.page))
  canv.restoreState()
 target=args.output.resolve();target.parent.mkdir(parents=True,exist_ok=True)
-doc=SimpleDocTemplate(str(target),pagesize=letter,leftMargin=63,rightMargin=63,topMargin=52,bottomMargin=64,title='A Benchmark Test of Four Simple Macroeconomic Forecasting Rules',author='Research project — attribution pending')
+doc=SimpleDocTemplate(str(target),pagesize=letter,leftMargin=63,rightMargin=63,topMargin=52,bottomMargin=64,title='A Benchmark Test of Four Simple Macroeconomic Forecasting Rules',author='Macroeconomic Rule Discovery research project')
 doc.build(story,onFirstPage=layout,onLaterPages=layout)
 print(target)

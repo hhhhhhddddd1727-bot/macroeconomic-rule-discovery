@@ -1,7 +1,7 @@
 ---
 title: "A Benchmark Test of Four Simple Macroeconomic Forecasting Rules"
 subtitle: "A multi-sample search across labor markets, housing, and external adjustment"
-author: "Research draft · authorship pending approval"
+author: "Macroeconomic Rule Discovery research project"
 date: "December 15, 2026"
 abstract: |
   We test four economically motivated ways to improve simple macroeconomic forecasts: an interaction between unemployment-insurance intake and lagged claims load, an age proxy for the housing construction backlog, an interaction between current-account deficits and reserve coverage, and an interaction between credit imbalances and debt-service burdens. We compare each candidate against close nested or matched alternatives and simple baselines, with chronologically separated forecasting, an ALFRED real-time replay, and holdouts by geography. Small improvements relative to some matched alternatives do not survive stronger comparisons, and none of the candidates meets the study's acceptance standard. The result is a reproducible negative finding, not a new macroeconomic law.
@@ -187,4 +187,4 @@ Data retrieval records source and checksums. Complete observations are required;
 
 ## Implementation and disclosure
 
-Six independent GPT-6.3 Astra agents, each at **Max** reasoning effort, worked on literature, data, theory and diagnostics, independent candidate generation and modeling, validation, and adversarial review. The coordinator combined the analyses, ran the U.S. comparisons, verified the files and drafted the paper. This disclosure describes the tools used, not authorship. Public attribution and rights remain subject to explicit approval. No GitHub Actions run or remote publication is claimed at the draft stage.
+Six independent GPT-6.3 Astra agents, each at **Max** reasoning effort, worked on literature, data, theory and diagnostics, independent candidate generation and modeling, validation, and adversarial review. The coordinator combined the analyses, ran the U.S. comparisons, verified the files and drafted the paper. This disclosure describes the tools used, not authorship. Credit is assigned to the research project rather than to an individual author. This release has not undergone human peer review.
