@@ -1,0 +1,120 @@
+{
+  "common_dates": 1437,
+  "excluded_origin_dates_IQR_missing": [
+    "2019-05-31",
+    "2021-08-05"
+  ],
+  "scored": 996,
+  "largest_abs_term_reconstruction_error": 3.552713678800501e-15,
+  "clock_to_target_effective_days": [
+    1,
+    4
+  ],
+  "weekend_only_target_proxy_disagrees": 86,
+  "volume_deviation_rounding_ambiguous": 86,
+  "volume_ambiguous_nonzero_rate_gap_deviation": 26,
+  "A3": {
+    "matched_mae": 1.1013442513813303,
+    "own_mae": 1.0997876496520138,
+    "matched_minus_own": 0.0015566017293163644,
+    "neutral_minus_own": 0.05880111605681516,
+    "by_current_EFFR": {
+      "change": {
+        "n": 94,
+        "active": 54,
+        "conditional_gain": -0.04711690515715102,
+        "gain_contribution": -0.004446776189530317
+      },
+      "stable": {
+        "n": 902,
+        "active": 305,
+        "conditional_gain": 0.006629007103294118,
+        "gain_contribution": 0.006003377918846681
+      }
+    },
+    "active": {
+      "n": 359,
+      "active": 359,
+      "conditional_gain": -0.014221040360625964,
+      "gain_contribution": -0.005125856917133255
+    },
+    "inactive": {
+      "n": 637,
+      "active": 0,
+      "conditional_gain": 0.010448553864778368,
+      "gain_contribution": 0.006682458646449619
+    },
+    "by_common_origin_parity": [
+      {
+        "n": 499,
+        "active": 183,
+        "conditional_gain": -0.0007956420103744456,
+        "gain_contribution": -0.0003986198425470365
+      },
+      {
+        "n": 497,
+        "active": 176,
+        "conditional_gain": 0.003918311238583396,
+        "gain_contribution": 0.0019552215718634013
+      }
+    ],
+    "stale_contribution": {
+      "n": 993,
+      "own_mae": 1.0993332755892848,
+      "stale_mae": 1.2195330413330763,
+      "matched_mae": 1.1008315130107695
+    }
+  },
+  "A4": {
+    "matched_mae": 1.1013442513813303,
+    "own_mae": 1.1020217892422046,
+    "matched_minus_own": -0.0006775378608744954,
+    "neutral_minus_own": 0.0001523244413930118,
+    "by_current_EFFR": {
+      "change": {
+        "n": 94,
+        "active": 32,
+        "conditional_gain": 0.00158183639085083,
+        "gain_contribution": 0.0001492897798594157
+      },
+      "stable": {
+        "n": 902,
+        "active": 367,
+        "conditional_gain": -0.0009129937141585095,
+        "gain_contribution": -0.0008268276407339113
+      }
+    },
+    "active": {
+      "n": 399,
+      "active": 399,
+      "conditional_gain": -0.0019555017324009065,
+      "gain_contribution": -0.0007833787060521703
+    },
+    "inactive": {
+      "n": 597,
+      "active": 0,
+      "conditional_gain": 0.00017657869647732678,
+      "gain_contribution": 0.00010584084517767478
+    },
+    "by_common_origin_parity": [
+      {
+        "n": 499,
+        "active": 201,
+        "conditional_gain": -0.0005539474580571944,
+        "gain_contribution": -0.000277529901175241
+      },
+      {
+        "n": 497,
+        "active": 198,
+        "conditional_gain": -0.0008016256093771782,
+        "gain_contribution": -0.0004000079596992546
+      }
+    ],
+    "stale_contribution": {
+      "n": 993,
+      "own_mae": 1.1014966307666376,
+      "stale_mae": 1.1032972347469099,
+      "matched_mae": 1.1008315130107695
+    }
+  }
+}

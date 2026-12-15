@@ -1,0 +1,4 @@
+"stream","field","n","max_abs","mean_abs","tolerance","beyond"
+"joint_blocks","gain",4,0,0,1e-08,0
+"joint_blocks","lower",4,0,0,1e-08,0
+"joint_blocks","upper",4,0,0,1e-08,0

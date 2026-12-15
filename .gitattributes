@@ -1,2 +1,3 @@
-*.pdf binary
-*.png binary
+phase3/** text=auto eol=lf
+phase3/**/*.pdf binary
+phase3/**/*.png binary

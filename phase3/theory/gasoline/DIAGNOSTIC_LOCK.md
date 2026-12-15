@@ -1,0 +1,5 @@
+# T2 ineligibility and bounded diagnostic
+
+The prelocked primary screen stopped before fitting, with insufficient opening history. An inspection of date and availability masks found 207 usable initial observations, fewer than the 400 required; there is not a continuous development sequence. Both count and continuity are part of the locked criteria. No price-valued scores have been viewed. **T2 is ineligible**, irrespective of the diagnostic below. Keep the original program and protocol intact; no alternative thresholds, new variables or substitute datasets.
+
+For a diagnostic of direction and loss only, run the identical expanding designs for origins already satisfying the minimum 400 observations and common weekly input restrictions, still within the same 2003–2017 window. Do not fill gaps. Report eligible dates and counts, MAEs and conditional behavior. Never use a block or HAC inferential procedure on gap-compressed dates; suppress even descriptive intervals when discontiguous. No diagnostic results can advance this screen, rescue the proposal or authorize opening the reserve. Chronology claim: local process log only, not an external notarization.

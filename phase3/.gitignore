@@ -1,0 +1,14 @@
+**/raw/
+**/raw_fx/
+**/private/
+**/scratch/
+**/_local/
+**/.cache/
+**/.lake/
+**/build/
+**/__pycache__/
+**/*.zip
+**/*.xlsx
+**/*.xls
+**/*.rds
+**/*.olean

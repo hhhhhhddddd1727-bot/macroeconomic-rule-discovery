@@ -1,0 +1,14 @@
+{
+  "sha256": "58a294ba42a94b64772f9cc99ae21972f1c7fb099495fcc96a3dfe6c3b621c58",
+  "name": "weo_last_actual.csv",
+  "economies": 197,
+  "metadata_labels": {
+    "year_labels": 504,
+    "fiscal_labels": 83
+  },
+  "counts": {
+    "min_before_2024": 20,
+    "all_through_at_least_2024": 173,
+    "missing_one_or_more": 4
+  }
+}

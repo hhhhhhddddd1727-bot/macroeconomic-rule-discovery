@@ -1,0 +1,42 @@
+{
+  "sha256": "ce276fd18248e3fca96e8e7089342a762faf32e89c6439803bfd98cbe3886c9d",
+  "sources": {
+    "tot": {
+      "code": "TT.PRI.MRCH.XD.WD",
+      "label": "Net barter terms of trade index (2015 = 100)",
+      "last_updated": "2026-11-11"
+    },
+    "inv": {
+      "code": "NE.GDI.FTOT.KD.ZG",
+      "label": "Gross fixed capital formation (annual % growth)",
+      "last_updated": "2026-11-11"
+    },
+    "cons": {
+      "code": "NE.CON.PRVT.KD.ZG",
+      "label": "Households and NPISHs Final consumption expenditure (annual % growth)",
+      "last_updated": "2026-11-11"
+    },
+    "inv_share": {
+      "code": "NE.GDI.FTOT.ZS",
+      "label": "Gross fixed capital formation (% of GDP)",
+      "last_updated": "2026-11-11"
+    },
+    "gdp": {
+      "code": "NY.GDP.MKTP.KD.ZG",
+      "label": "GDP growth (annual %)",
+      "last_updated": "2026-11-11"
+    }
+  },
+  "economies": 156,
+  "start": 1980,
+  "end": 2012,
+  "coverage": {
+    "gdp": 4483,
+    "tot": 1153,
+    "inv_share": 3207,
+    "inv": 2549,
+    "cons": 2631
+  },
+  "rows": 5148,
+  "all_present": 794
+}

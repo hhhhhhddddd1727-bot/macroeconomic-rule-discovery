@@ -1,0 +1,94 @@
+{
+  "WEO_2025_OCT_VINTAGE": {
+    "debt": {
+      "common_keys": 2373,
+      "only_earlier": 22,
+      "only_oct2026": 23,
+      "both_missing": 2235,
+      "numerically_changed": 2372,
+      "median_abs_pp": 0.00032,
+      "p95_abs_pp": 4.680524
+    },
+    "balance": {
+      "common_keys": 2823,
+      "only_earlier": 17,
+      "only_oct2026": 1,
+      "both_missing": 1812,
+      "numerically_changed": 2820,
+      "median_abs_pp": 0.000305,
+      "p95_abs_pp": 0.3590961
+    },
+    "ngdp_fy": {
+      "common_keys": 3870,
+      "only_earlier": 0,
+      "only_oct2026": 25,
+      "both_missing": 758,
+      "numerically_changed": 3233
+    },
+    "nominal_growth": {
+      "common_keys": 3729,
+      "only_earlier": 0,
+      "only_oct2026": 25,
+      "both_missing": 899,
+      "numerically_changed": 3183,
+      "median_abs_pp": 0.00037319,
+      "p95_abs_pp": 0.62317675
+    },
+    "residual": {
+      "common_keys": 2214,
+      "only_earlier": 18,
+      "only_oct2026": 22,
+      "both_missing": 2399,
+      "numerically_changed": 2214,
+      "median_abs_pp": 0.00075181,
+      "p95_abs_pp": 0.74451345,
+      "above_0.02pp": 444
+    }
+  },
+  "WEO_2026_APR_VINTAGE": {
+    "debt": {
+      "common_keys": 2373,
+      "only_earlier": 22,
+      "only_oct2026": 23,
+      "both_missing": 2235,
+      "numerically_changed": 348,
+      "median_abs_pp": 0.0,
+      "p95_abs_pp": 0.165819
+    },
+    "balance": {
+      "common_keys": 2824,
+      "only_earlier": 17,
+      "only_oct2026": 0,
+      "both_missing": 1812,
+      "numerically_changed": 313,
+      "median_abs_pp": 0.0,
+      "p95_abs_pp": 0.0093313
+    },
+    "ngdp_fy": {
+      "common_keys": 3895,
+      "only_earlier": 0,
+      "only_oct2026": 0,
+      "both_missing": 758,
+      "numerically_changed": 357
+    },
+    "nominal_growth": {
+      "common_keys": 3754,
+      "only_earlier": 0,
+      "only_oct2026": 0,
+      "both_missing": 899,
+      "numerically_changed": 363,
+      "median_abs_pp": 0.0,
+      "p95_abs_pp": 0.00058082
+    },
+    "residual": {
+      "common_keys": 2214,
+      "only_earlier": 18,
+      "only_oct2026": 22,
+      "both_missing": 2399,
+      "numerically_changed": 388,
+      "median_abs_pp": 0.0,
+      "p95_abs_pp": 0.02595125,
+      "above_0.02pp": 118
+    }
+  }
+}

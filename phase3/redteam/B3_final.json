@@ -1,0 +1,138 @@
+{
+  "time": {
+    "aggregate_only": true,
+    "n_rows": 1519,
+    "n_units": 139,
+    "active": 984,
+    "future_window_omitted": 43,
+    "max_discrepancy_annual_and_activity_reaggregation": 5.329070518200751e-15,
+    "nonoverlapping_three_year_blocks": 3,
+    "fraction_of_gain_vs_zero_from_scaling": 0.020932918890974844,
+    "lad_deletion_range": [
+      -0.156368153030037,
+      -0.0385045319403585
+    ],
+    "comparisons": {
+      "zero": {
+        "gain_all": 0.8591178552219798,
+        "active_contribution": 0.8591178552219803,
+        "inactive_contribution": 0.0,
+        "inactive_share_of_net": 0.0,
+        "candidate_better_years": 11,
+        "worst_best_gain_after_one_year_removed": [
+          0.7937385931122903,
+          0.9113099121920217
+        ],
+        "candidate_better_economies": 83,
+        "gain_after_last_actual_filter": 0.66149653290252
+      },
+      "unscaled": {
+        "gain_all": 0.01798384438114997,
+        "active_contribution": 0.017983844381150103,
+        "inactive_contribution": 0.0,
+        "inactive_share_of_net": 0.0,
+        "candidate_better_years": 6,
+        "worst_best_gain_after_one_year_removed": [
+          0.005141651954456585,
+          0.02828199834971519
+        ],
+        "candidate_better_economies": 98,
+        "gain_after_last_actual_filter": 0.024472707357240164
+      },
+      "ols": {
+        "gain_all": -0.04925898026059983,
+        "active_contribution": -0.0018813741889051742,
+        "inactive_contribution": -0.047377606071698074,
+        "inactive_share_of_net": 0.961806473074584,
+        "candidate_better_years": 4,
+        "worst_best_gain_after_one_year_removed": [
+          -0.09001783032824152,
+          -0.0008966721203428769
+        ],
+        "candidate_better_economies": 76,
+        "gain_after_last_actual_filter": 0.04962034717742014
+      },
+      "lad": {
+        "gain_all": -0.11008165173888962,
+        "active_contribution": -0.024392207471272104,
+        "inactive_contribution": -0.08568944426761936,
+        "inactive_share_of_net": 0.7784171377703539,
+        "candidate_better_years": 3,
+        "worst_best_gain_after_one_year_removed": [
+          -0.15484800924428926,
+          -0.04893846189716049
+        ],
+        "candidate_better_economies": 61,
+        "gain_after_last_actual_filter": -0.032374796148729956
+      }
+    }
+  },
+  "joint": {
+    "aggregate_only": true,
+    "n_rows": 578,
+    "n_units": 53,
+    "active": 400,
+    "future_window_omitted": 27,
+    "max_discrepancy_annual_and_activity_reaggregation": 7.105427357601002e-15,
+    "nonoverlapping_three_year_blocks": 3,
+    "fraction_of_gain_vs_zero_from_scaling": 0.025788847817187738,
+    "lad_deletion_range": [
+      -0.17827034982242,
+      -0.0921395767732345
+    ],
+    "comparisons": {
+      "zero": {
+        "gain_all": 0.7082434617197895,
+        "active_contribution": 0.7082434617197854,
+        "inactive_contribution": 0.0,
+        "inactive_share_of_net": 0.0,
+        "candidate_better_years": 11,
+        "worst_best_gain_after_one_year_removed": [
+          0.6165767120318041,
+          0.7727559197209138
+        ],
+        "candidate_better_economies": 32,
+        "gain_after_last_actual_filter": 0.7178554498835497
+      },
+      "unscaled": {
+        "gain_all": 0.01826478285180988,
+        "active_contribution": 0.018264782851813377,
+        "inactive_contribution": 0.0,
+        "inactive_share_of_net": 0.0,
+        "candidate_better_years": 7,
+        "worst_best_gain_after_one_year_removed": [
+          0.010207862800648568,
+          0.026812695887795494
+        ],
+        "candidate_better_economies": 36,
+        "gain_after_last_actual_filter": 0.016645449697699988
+      },
+      "ols": {
+        "gain_all": -0.06982864833947033,
+        "active_contribution": -0.07016093036187539,
+        "inactive_contribution": 0.00033228202240530275,
+        "inactive_share_of_net": -0.004758534359564308,
+        "candidate_better_years": 5,
+        "worst_best_gain_after_one_year_removed": [
+          -0.12378463576506328,
+          -0.015219048658093651
+        ],
+        "candidate_better_economies": 23,
+        "gain_after_last_actual_filter": -0.06510051795322003
+      },
+      "lad": {
+        "gain_all": -0.13277656660135007,
+        "active_contribution": -0.0853748672285123,
+        "inactive_contribution": -0.047401699372838405,
+        "inactive_share_of_net": 0.35700350284819327,
+        "candidate_better_years": 4,
+        "worst_best_gain_after_one_year_removed": [
+          -0.17043766907586141,
+          -0.09870168698352168
+        ],
+        "candidate_better_economies": 17,
+        "gain_after_last_actual_filter": -0.1265568861580202
+      }
+    }
+  }
+}

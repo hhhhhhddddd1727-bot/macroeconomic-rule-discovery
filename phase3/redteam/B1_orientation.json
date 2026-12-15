@@ -1,0 +1,27 @@
+{
+  "max_W_discrepancy": 5.329070518200751e-15,
+  "max_identity_discrepancy": 7.771561172376096e-16,
+  "max_equivalent_forecast_discrepancy": 1.1235457009206584e-13,
+  "full_mae": 2.427702763304758,
+  "original_neutral_mae": 2.6019292063464303,
+  "mirror_neutral_mae": 2.470555824584201,
+  "W_slope": 1.02877388692718,
+  "mirror_slope": -1.02877388692718,
+  "support_breakdown": {
+    "W_active": {
+      "n": 140,
+      "conditional_gain": 0.7533456289842799,
+      "gain_contribution": 0.09408419987314826
+    },
+    "mirror_active": {
+      "n": 294,
+      "conditional_gain": -0.016392007112703402,
+      "gain_contribution": -0.004299063417604639
+    },
+    "same_sign_or_zero": {
+      "n": 687,
+      "conditional_gain": -0.01720958059592627,
+      "gain_contribution": -0.010546817011062753
+    }
+  }
+}

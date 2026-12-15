@@ -1,0 +1,32 @@
+{
+  "name": "weo_validation.csv",
+  "sha256": "33bb773be28fb28d7838ba61a904041c2bb34b3717982b9f50f52a517432bf12",
+  "rows": 8865,
+  "columns": [
+    "iso3",
+    "imf_code",
+    "year",
+    "ngdp",
+    "ngdp_fy",
+    "gdp",
+    "cpi",
+    "balance",
+    "debt",
+    "primary"
+  ],
+  "end_year_cap": 2024,
+  "economies": 197,
+  "coverage": {
+    "GGXCNL_NGDP": 6374,
+    "GGXONLB_NGDP": 5992,
+    "GGXWDG_NGDP": 5667,
+    "NGDP": 8000,
+    "NGDP_FY": 7809,
+    "NGDP_RPCH": 7974,
+    "PCPIPCH": 7909,
+    "all_present": 5344
+  },
+  "start": 1980,
+  "additional_empty_historical_keys": 33,
+  "development_matched": true
+}

@@ -1,0 +1,26 @@
+{
+  "A3": {
+    "best_control": "persistence",
+    "conjunction_p": 0.9999802470519488,
+    "test_size": false,
+    "test_rmse": false,
+    "test_halves": false,
+    "test_slope": false,
+    "test_active": true,
+    "holm_p": 1.0,
+    "test_significance": false,
+    "advance": false
+  },
+  "A4": {
+    "best_control": "persistence",
+    "conjunction_p": 0.9999639279336175,
+    "test_size": false,
+    "test_rmse": false,
+    "test_halves": false,
+    "test_slope": true,
+    "test_active": true,
+    "holm_p": 1.0,
+    "test_significance": false,
+    "advance": false
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "GGXCNL_NGDP.csv": {
+    "bytes": 869616,
+    "content_type": "text/csv",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:43:07+00:00",
+    "sha256": "d6304fd32be145af903a8c75a23b458f4e6dc90a98a64a91aa23c45159e87606",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.GGXCNL_NGDP.A"
+  },
+  "GGXONLB_NGDP.csv": {
+    "bytes": 817652,
+    "content_type": "text/csv",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:40:56+00:00",
+    "sha256": "36e775824b936204270b47b896f78bb11c44a2b52b8aea4e921551380598f286",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.GGXONLB_NGDP.A"
+  },
+  "GGXWDG_NGDP.csv": {
+    "bytes": 791160,
+    "content_type": "text/csv",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:43:15+00:00",
+    "sha256": "7678e126c6837ee5a0441b3d922954e11c641774cfa42c0bdab8e57ac5ba3822",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.GGXWDG_NGDP.A"
+  },
+  "NGDP.csv": {
+    "bytes": 960440,
+    "content_type": "text/csv",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:41:49+00:00",
+    "sha256": "10e47cbca24c9524f01e47480b429010b07e8a48cbcdfb7db4555347af7e5d27",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.NGDP.A"
+  },
+  "NGDP_FY.csv": {
+    "bytes": 968446,
+    "content_type": "text/csv",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:41:15+00:00",
+    "sha256": "a7c5b99d801f4e100d7d5b664a41491819a16e56c1ec2cf49fb3366971294946",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.NGDP_FY.A"
+  },
+  "NGDP_RPCH.csv": {
+    "bytes": 1018155,
+    "content_type": "text/csv",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:43:20+00:00",
+    "sha256": "3288bcef326757045c1b93d93e2ede36ed1ca00214f9c13f8c09fa80be49c294",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.NGDP_RPCH.A"
+  },
+  "PCPIPCH.csv": {
+    "bytes": 972247,
+    "content_type": "text/csv",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:43:22+00:00",
+    "sha256": "288d045eaed24c1dd83e2e3082a973cf41f61b903e039eceddb721712f271941",
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.PCPIPCH.A"
+  }
+}

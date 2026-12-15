@@ -1,0 +1,6 @@
+"stream","field","n","max_abs","mean_abs","tolerance","beyond"
+"time_scores","mae",8,0,0,1e-08,0
+"time_scores","rmse",8,0,0,1e-08,0
+"time_scores","bias",8,1.99840144432528e-15,2.4980018054066e-16,1e-08,0
+"time_scores","mae_active",8,0,0,1e-08,0
+"time_scores","mae_inactive",8,0,0,1e-08,0

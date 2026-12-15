@@ -1,0 +1,12 @@
+{
+  "retail": {
+    "sha256": "6398d87fd70c15b7f6301309fa553dbaa8d61dd4af718f8b078e20a2d2afe8f5",
+    "n": 1304,
+    "units": "integer thousandths of USD per gallon"
+  },
+  "spot": {
+    "sha256": "ad0e676078d9a36ed366d3e08732ad52429061a840ecef1a0e4e880e3818ed4c",
+    "n": 6052,
+    "units": "integer thousandths of USD per gallon"
+  }
+}

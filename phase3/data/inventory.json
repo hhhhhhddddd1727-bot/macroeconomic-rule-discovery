@@ -1,0 +1,140 @@
+{
+  "bis": {
+    "calendar_month_rows": 25209,
+    "development_decembers": 670,
+    "first_calendar_month": "1945-01",
+    "last_calendar_month": "2026-11",
+    "marked_missing": 53,
+    "reference_areas_including_XM": 49,
+    "source": "BIS:WS_CBPOL(1.0)"
+  },
+  "bs": {
+    "days": 354,
+    "development": {
+      "columns": [
+        "date",
+        "bs_time",
+        "MPS",
+        "MPS_ORTH"
+      ],
+      "end_year_cap": 2012,
+      "missing": {
+        "MPS": 1,
+        "MPS_ORTH": 1
+      },
+      "name": "bs_dev.csv",
+      "rows": 267,
+      "sha256": "40020833bd6af9ebefa7ae591c6c7a885e3812a22a5e7fa24ac265f429e66b24"
+    },
+    "events": 361,
+    "first": "1988-02-04",
+    "last": "2023-12-13",
+    "sheet": "FOMC (update 2023)"
+  },
+  "development": {
+    "columns": [
+      "iso3",
+      "imf_code",
+      "year",
+      "gdp",
+      "cpi",
+      "balance",
+      "debt",
+      "policy_dec"
+    ],
+    "coverage": {
+      "all_imf": 2329,
+      "all_with_policy": 486,
+      "balance": 2825,
+      "cpi": 3926,
+      "debt": 2408,
+      "gdp": 4015,
+      "policy_dec": 670
+    },
+    "economies": 141,
+    "end_year_cap": 2012,
+    "name": "fiscal_dev.csv",
+    "rows": 4653,
+    "sha256": "fce68b17b4e7fd487ce0dc7a6404896fe8531d0c257d27508f49e8b7eaad5af1"
+  },
+  "eampd": {
+    "days": 315,
+    "development": {
+      "columns": [
+        "date",
+        "bs_time",
+        "OIS_1M_bp",
+        "OIS_1Y_bp",
+        "OIS_2Y_bp"
+      ],
+      "end_year_cap": 2012,
+      "missing": {
+        "OIS_2Y": 22
+      },
+      "name": "eampd_dev.csv",
+      "rows": 204,
+      "sha256": "b878ad46658163157fcf9bc85f4f74a01ebd9abc9fd98954dca7cc93f0730839"
+    },
+    "events": 315,
+    "first": "1999-01-07",
+    "last": "2025-10-30",
+    "sheet": "Press Release Window"
+  },
+  "imf": {
+    "GGXCNL_NGDP": {
+      "dataset": "WEO",
+      "label": "General government net lending/borrowing",
+      "last-modified": "2026-10-08 14:43:40",
+      "projection-year": 2026,
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Percent of GDP"
+    },
+    "GGXWDG_NGDP": {
+      "dataset": "WEO",
+      "label": "General government gross debt",
+      "last-modified": "2026-10-08 14:43:40",
+      "projection-year": 2026,
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Percent of GDP"
+    },
+    "NGDP_RPCH": {
+      "dataset": "WEO",
+      "label": "Real GDP growth",
+      "last-modified": "2026-10-08 14:43:32",
+      "projection-year": 2026,
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Annual percent change"
+    },
+    "PCPIPCH": {
+      "dataset": "WEO",
+      "label": "Inflation rate, average consumer prices",
+      "last-modified": "2026-10-08 14:43:36",
+      "projection-year": 2026,
+      "source": "World Economic Outlook (October 2026)",
+      "unit": "Annual percent change"
+    }
+  },
+  "usmpd": {
+    "days": 281,
+    "development": {
+      "columns": [
+        "date",
+        "bs_time",
+        "MP1_bp",
+        "MP2_bp",
+        "ED4_bp",
+        "UST2Y_bp",
+        "UST10Y_bp"
+      ],
+      "end_year_cap": 2012,
+      "missing": {},
+      "name": "usmpd_dev.csv",
+      "rows": 163,
+      "sha256": "e63e4cdc00636ab9555e19aac0363661d9293e895ed186f953e5aae50ce65894"
+    },
+    "events": 281,
+    "first": "1994-02-04",
+    "last": "2026-12-09",
+    "sheet": "Statements"
+  }
+}

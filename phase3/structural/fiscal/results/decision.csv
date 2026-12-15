@@ -1,0 +1,2 @@
+gamma,n_fit,countries_fit,active_fit,n_dev,countries_dev,active_dev,gain_2004_07,gain_2008_12,sign,abs_gain,rel_gain,rmse,early,late,advance
+0.873893433936199,583,90,394,1147,133,728,0.558961868393557,0.385703628022993,True,True,True,True,True,True,True

@@ -1,0 +1,12 @@
+"stream","field","n","max_abs","mean_abs","tolerance","beyond"
+"fiscal_development","actual",1147,0,0,1e-06,0
+"fiscal_development","naive",1147,0,0,1e-06,0
+"fiscal_development","lag1",1147,0,0,1e-06,0
+"fiscal_development","lag2",1147,0,0,1e-06,0
+"fiscal_development","zero",1147,0,0,1e-06,0
+"fiscal_development","unscaled",1147,0,0,1e-06,0
+"fiscal_development","mean3",1147,0,0,1e-06,0
+"fiscal_development","median3",1147,0,0,1e-06,0
+"fiscal_development","candidate",1147,0,0,1e-06,0
+"fiscal_development","ols",1147,2.06057393370429e-13,8.43807573399956e-15,1e-06,0
+"fiscal_development","lad",1147,1.06581410364015e-14,3.42860835503987e-16,1e-06,0

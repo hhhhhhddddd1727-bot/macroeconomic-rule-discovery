@@ -1,0 +1,13 @@
+id,cycle,track,target,forecast_origins,candidate_mae,strongest_benchmark_mae,strongest_benchmark,matched_mae,decision,primary_rejection,reserve_scored
+A1,1,monetary,4-quarter US tenant rent inflation,72,0.604001652,0.488196992,macro with lagged rent and inflation,0.603844396,rejected,Loses to the strong macro benchmark and fails magnitude gate,false
+A2,1,monetary,4-quarter US tenant rent inflation,72,0.587441161,0.488196992,macro with lagged rent and inflation,0.603844396,rejected,Matched improvement does not survive strongest benchmark,false
+B1,1,structural,3-year annualized labor-productivity growth,1121,2.42770276330476,2.50694108274924,matched OLS,2.50694108274924,rejected,Opposite frozen slope,false
+B2,1,structural,3-year annualized labor-productivity growth,1121,2.52321494263874,2.50694108274924,matched OLS,2.50694108274924,rejected,Wrong slope and worse forecast error,false
+T1,1,theory,One-year investment minus household consumption growth,290,12.358512,10.048228,fixed training median,11.970559,rejected,Loses to nested model and fixed median,false
+C01,1,coordinator,3-year annualized labor-productivity growth,789,2.792187695,2.78844836,matched linear capital model,2.78844836,rejected,Wrong slope and worse than matched mean predictions,false
+C02,1,coordinator,One-year CPI minus GDP deflator inflation,1374,3.764941428,3.757239347,controls-only robust model,3.757239347,rejected,Correct slope but worse than controls and no wedge,false
+A3,2,monetary,Two-observation-ahead SOFR minus EFFR basis,996,1.09978765,0.876506024,persistence,1.101344251,rejected,Loses to persistence and signed-agreement slope is negative,false
+A4,2,monetary,Two-observation-ahead SOFR minus EFFR basis,996,1.102021789,0.876506024,persistence,1.101344251,rejected,Positive volume slope is insufficient against persistence,false
+B3,2,structural,One-year fiscal stock-flow adjustment,1147,4.964117126,5.022035610,unscaled common-sign residual,5.022035610,rejected_final,Development pass; final MAE 2.61% and 3.80% worse than LAD; overlay ineligible,true
+T2,2,theory,Weekly US gasoline price change,,,,combined lagged gasoline spot benchmarks,,ineligible,Only 207 of 400 required fit rows; later design rank 32 of 34,false
+T2W,2,theory,Weekly US gasoline price change,781,3.404903,3.375892,simpler regional model,3.398993,rejected_sensitivity,WTI sensitivity loses to simpler regional model and matched design,false

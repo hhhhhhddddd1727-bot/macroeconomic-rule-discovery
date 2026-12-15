@@ -1,0 +1,189 @@
+{
+  "protocol_sha256": "3abec48f6e361ffadf24224480f27b11f27a7fc2cfb5fb21ef41a9a0e0ba0f3a",
+  "fitted": {
+    "controls": {
+      "coefs": {
+        "const": -0.4273052007097458,
+        "Y": 0.038031790127135444,
+        "Ylag": -0.02927806217511754,
+        "C": 0.05549988272887595,
+        "E": 0.017356726805127766,
+        "Elag": -0.05101485337389046,
+        "M": 0.2858485103934752,
+        "X": 0.18296063515919814
+      },
+      "gradient_max": 1.2465889565664877e-11
+    },
+    "gross_import": {
+      "coefs": {
+        "const": -0.3260916094737969,
+        "Y": 0.030363388399870416,
+        "Ylag": -0.02743440385826496,
+        "C": 0.06150281030702838,
+        "E": -0.01222615998271463,
+        "Elag": -0.05008342206378802,
+        "M": -0.20394307968810235,
+        "X": 0.299868643416295,
+        "import_term": 0.08610453277255736
+      },
+      "gradient_max": 9.99065653447578e-12
+    },
+    "unrestricted": {
+      "coefs": {
+        "const": -0.399354513436172,
+        "Y": 0.019652969433806514,
+        "Ylag": -0.026598703244957375,
+        "C": 0.06160858675170838,
+        "E": 0.00995464240628934,
+        "Elag": -0.048332631741053435,
+        "M": -0.5124394868577613,
+        "X": 0.8435779212536277,
+        "import_term": 0.268640134318839,
+        "export_term": -0.31652074721730916
+      },
+      "gradient_max": 2.317004310265629e-09
+    },
+    "net": {
+      "coefs": {
+        "const": -0.35592583948168466,
+        "Y": 0.018900959001013785,
+        "Ylag": -0.026103026364261595,
+        "C": 0.06350974146002725,
+        "E": -0.002790112237596023,
+        "Elag": -0.048305585582017925,
+        "M": -0.629598949053902,
+        "X": 0.8059612257720652,
+        "net_term": 0.26794826780159053
+      },
+      "gradient_max": 9.31669672443815e-09
+    }
+  },
+  "scores": {
+    "no_wedge": {
+      "mae": 3.758107456628712,
+      "rmse": 9.222599207944981
+    },
+    "persistence": {
+      "mae": 4.995105840501592,
+      "rmse": 11.795099575626592
+    },
+    "two_year_mean": {
+      "mae": 4.624764593673272,
+      "rmse": 10.674609053186655
+    },
+    "controls": {
+      "mae": 3.757239347107642,
+      "rmse": 9.222554712876946
+    },
+    "gross_import": {
+      "mae": 3.76317619470989,
+      "rmse": 9.225179032518712
+    },
+    "unrestricted": {
+      "mae": 3.7671366793730905,
+      "rmse": 9.205008841908102
+    },
+    "net": {
+      "mae": 3.7649414282347995,
+      "rmse": 9.207934112304477
+    }
+  },
+  "relative_gain": {
+    "no_wedge": -0.0018184609367764004,
+    "controls": -0.002049930924173493,
+    "unrestricted": 0.0005827373215075982
+  },
+  "rivals": [
+    "no_wedge",
+    "controls"
+  ],
+  "train_n": 909,
+  "dev_n": 1374,
+  "train_countries": 69,
+  "dev_countries": 107,
+  "sources": [
+    {
+      "code": "FP.CPI.TOTL",
+      "source": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL?downloadformat=csv",
+      "archive_sha256": "f0d8ff37299a5d31033451d4fa52cba0db630e739737a94562a27243f9079a4f",
+      "primary_member_sha256": "59db167ce005a7563f6deec87453585fc86f23cfa13beb605c1fbf10ccc14053",
+      "member": "API_FP.CPI.TOTL_DS2_en_csv_v2_261288.csv",
+      "prefix": [
+        "\"Data Source\",\"World Development Indicators\",",
+        "",
+        "\"Last Updated Date\",\"2026-11-11\",",
+        ""
+      ],
+      "public_license_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+      "read_until_year": 2007,
+      "discovery_n": 3804
+    },
+    {
+      "code": "NY.GDP.DEFL.ZS",
+      "source": "https://api.worldbank.org/v2/en/indicator/NY.GDP.DEFL.ZS?downloadformat=csv",
+      "archive_sha256": "4c5bd7c65b61a755158726f2e852aace6a87d1b9bfa382bf76c1bf06c1f4662e",
+      "primary_member_sha256": "ff8f976f9d471b903057e642f35da0efaa527299fa164379887fd2d4d83cfc7d",
+      "member": "API_NY.GDP.DEFL.ZS_DS2_en_csv_v2_260403.csv",
+      "prefix": [
+        "\"Data Source\",\"World Development Indicators\",",
+        "",
+        "\"Last Updated Date\",\"2026-11-11\",",
+        ""
+      ],
+      "public_license_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+      "read_until_year": 2007,
+      "discovery_n": 4923
+    },
+    {
+      "code": "PA.NUS.FCRF",
+      "source": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv",
+      "archive_sha256": "e02ef1f67a3947dd31d6bf18a7002872f828b42e68de09253a1cf0a2bba0170b",
+      "primary_member_sha256": "897cb6de86cf03bdbb69b596508f2775a289b4c04496f24bfbd8035289f1bdc5",
+      "member": "API_PA.NUS.FCRF_DS2_en_csv_v2_256813.csv",
+      "prefix": [
+        "\"Data Source\",\"World Development Indicators\",",
+        "",
+        "\"Last Updated Date\",\"2026-11-11\",",
+        ""
+      ],
+      "public_license_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+      "read_until_year": 2007,
+      "discovery_n": 5306
+    },
+    {
+      "code": "NE.IMP.GNFS.ZS",
+      "source": "https://api.worldbank.org/v2/en/indicator/NE.IMP.GNFS.ZS?downloadformat=csv",
+      "archive_sha256": "b3d8f3ede0ffaa1e9cadc373fd98f5f6349d36862de2c4534ca250b9f2d528af",
+      "primary_member_sha256": "e0188af648a9e99151f01597d048bfd7b3792402acb09114c8cb8968f0fe1b26",
+      "member": "API_NE.IMP.GNFS.ZS_DS2_en_csv_v2_260018.csv",
+      "prefix": [
+        "\"Data Source\",\"World Development Indicators\",",
+        "",
+        "\"Last Updated Date\",\"2026-11-11\",",
+        ""
+      ],
+      "public_license_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+      "read_until_year": 2007,
+      "discovery_n": 3598
+    },
+    {
+      "code": "NE.EXP.GNFS.ZS",
+      "source": "https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.ZS?downloadformat=csv",
+      "archive_sha256": "d23bf6d9d38176c089534f55d3db718c544594fe05e296d2bb9181e8431bef11",
+      "primary_member_sha256": "2744fed580035f7e57641a7750908a455f3467b94b5aeb689c28f29a5903a29b",
+      "member": "API_NE.EXP.GNFS.ZS_DS2_en_csv_v2_256572.csv",
+      "prefix": [
+        "\"Data Source\",\"World Development Indicators\",",
+        "",
+        "\"Last Updated Date\",\"2026-11-11\",",
+        ""
+      ],
+      "public_license_policy": "https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets",
+      "read_until_year": 2007,
+      "discovery_n": 3595
+    }
+  ],
+  "passes_screen": false,
+  "holdout_scored": false,
+  "executed_utc": "2026-12-15T07:35:35.899202+00:00"
+}

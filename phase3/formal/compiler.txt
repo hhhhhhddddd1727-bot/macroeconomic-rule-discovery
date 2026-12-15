@@ -1,0 +1,13 @@
+Lean (version 4.25.2, x86_64-unknown-linux-gnu, commit b86e2e5824bcdbfa0e8d02dd97b4c48792a385d1, Release)
+908e201fae3ce5d371054e5176fa8dca08870b77ae2945298c9fcb9ece93dcac  Identification.lean
+Command: lean -DwarningAsError=true -j2 Identification.lean
+'PhaseThree.opposite_hinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.hinge_offset' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.mirrored_fit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.net_trade_restriction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.stock_services_reparam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.common_signed_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.fiscal_residual_reparam' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.weighted_lad_residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseThree.bounded_shrink' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit code: 0

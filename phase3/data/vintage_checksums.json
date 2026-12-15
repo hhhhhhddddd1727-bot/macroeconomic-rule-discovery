@@ -1,0 +1,18 @@
+{
+  "WEO_2025_OCT_VINTAGE": {
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2025_OCT_VINTAGE/1.0.0/*.GGXWDG_NGDP+GGXCNL_NGDP+NGDP_FY.A",
+    "sha256": "c5e1c04a31ea4e1f9d5b84b3d1dbb341f08f27dbb6b348fd5113507490851244",
+    "bytes": 2936290,
+    "retrieved_utc": "2026-12-15T07:49:05+00:00",
+    "last_modified_header": null,
+    "content_type": "text/csv"
+  },
+  "WEO_2026_APR_VINTAGE": {
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO_2026_APR_VINTAGE/1.0.0/*.GGXWDG_NGDP+GGXCNL_NGDP+NGDP_FY.A",
+    "sha256": "f7e5d12575321fd2475d4523fb35f920694b58bb7f3269e762cc8298e6046873",
+    "bytes": 3048479,
+    "retrieved_utc": "2026-12-15T07:49:00+00:00",
+    "last_modified_header": null,
+    "content_type": "text/csv"
+  }
+}

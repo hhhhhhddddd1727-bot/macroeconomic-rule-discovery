@@ -1,0 +1,10 @@
+{
+  "weo_metadata.csv": {
+    "url": "https://api.imf.org/external/sdmx/3.0/data/dataflow/IMF.RES/WEO/9.0.0/*.GGXWDG_NGDP+GGXCNL_NGDP+NGDP_FY.A?attributes=LATEST_ACTUAL_ANNUAL_DATA&measures=none",
+    "sha256": "b42598e8889dd583ace781421af8d2774d24bd597c23b59112eb0b1cf289fecc",
+    "bytes": 61994,
+    "retrieved_utc": "2026-12-15T07:44:33+00:00",
+    "last_modified_header": null,
+    "content_type": "text/csv"
+  }
+}

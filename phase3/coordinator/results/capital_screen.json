@@ -1,0 +1,82 @@
+{
+  "protocol_sha256": "0e35b9a74521aff7232f8c3b006be0ca58f2b6ead0fb631a49c5d369a6a0063e",
+  "provider_payload_sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+  "time_utc": "2026-12-15T07:33:50.929278+00:00",
+  "fit_n": 1802,
+  "fit_countries": 112,
+  "development_n": 789,
+  "development_countries": 138,
+  "fit_predictor_end": 1994,
+  "development_predictor_end": 2003,
+  "fit": {
+    "controls": {
+      "const": -0.11774463521329864,
+      "M": 0.09294772857947342,
+      "L": 0.2979469052344407,
+      "E": 0.015535551154279787,
+      "G": -0.3000209381426928
+    },
+    "matched_linear": {
+      "const": 0.10008617502415654,
+      "M": 0.0935866134273064,
+      "L": 0.33822658680163975,
+      "E": -0.023846451838743267,
+      "G": -0.289547652047916,
+      "K": -0.0686470438358584
+    },
+    "candidate": {
+      "const": -0.05627303803862938,
+      "M": 0.09266255234661422,
+      "L": 0.34785635695775824,
+      "E": -0.0422182411856435,
+      "G": -0.278523579835761,
+      "K": -0.029592936377236596,
+      "D": 0.20430800651969927
+    }
+  },
+  "scores": {
+    "recent_persistence": {
+      "country_balanced_mae": 2.871974459792596,
+      "pooled_mae": 2.8300513059015637,
+      "country_balanced_rmse": 4.677270289203507,
+      "country_balanced_signed_actual_minus_forecast": 0.3388489733133646
+    },
+    "long_persistence": {
+      "country_balanced_mae": 3.0654696879079277,
+      "pooled_mae": 2.974803409374844,
+      "country_balanced_rmse": 4.791313297242137,
+      "country_balanced_signed_actual_minus_forecast": 0.8759405898323923
+    },
+    "fixed_mean": {
+      "country_balanced_mae": 3.108949106657126,
+      "pooled_mae": 3.0331119863409937,
+      "country_balanced_rmse": 4.380464881907633,
+      "country_balanced_signed_actual_minus_forecast": 1.7544252433613983
+    },
+    "controls": {
+      "country_balanced_mae": 2.7951183631764085,
+      "pooled_mae": 2.7109133046751674,
+      "country_balanced_rmse": 4.0326656529663625,
+      "country_balanced_signed_actual_minus_forecast": 1.3696288033092678
+    },
+    "matched_linear": {
+      "country_balanced_mae": 2.7884483604288812,
+      "pooled_mae": 2.705893230436667,
+      "country_balanced_rmse": 4.0710696641906825,
+      "country_balanced_signed_actual_minus_forecast": 1.3047968672859058
+    },
+    "candidate": {
+      "country_balanced_mae": 2.7921876950600146,
+      "pooled_mae": 2.7114219776939366,
+      "country_balanced_rmse": 4.051418398221006,
+      "country_balanced_signed_actual_minus_forecast": 1.3177045188542553
+    }
+  },
+  "top_nonnested": "controls",
+  "mae_relative_gain": {
+    "controls": 0.0010484951746599913,
+    "matched_linear": -0.0013410091017638237
+  },
+  "passes_screen": false,
+  "holdout_scored": false
+}

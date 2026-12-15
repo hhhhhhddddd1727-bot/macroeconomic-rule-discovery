@@ -1,0 +1,4 @@
+"stream","field","n","max_abs","mean_abs","tolerance","beyond"
+"time_blocks","gain",4,0,0,1e-08,0
+"time_blocks","lower",4,0,0,1e-08,0
+"time_blocks","upper",4,5.98479599211998e-17,2.49366499671666e-17,1e-08,0

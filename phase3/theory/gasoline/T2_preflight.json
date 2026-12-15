@@ -1,0 +1,37 @@
+{
+  "decision": "T2 ineligible; no comparative scores",
+  "initial_n": 207,
+  "dev_rows": 670,
+  "eligible_after_n_floor": 477,
+  "ranks": {
+    "AR": {
+      "rank_at_400": 7,
+      "columns": 7,
+      "rank_all": 7
+    },
+    "cost": {
+      "rank_at_400": 17,
+      "columns": 19,
+      "rank_all": 17
+    },
+    "regional": {
+      "rank_at_400": 28,
+      "columns": 30,
+      "rank_all": 28
+    },
+    "matched": {
+      "rank_at_400": 31,
+      "columns": 33,
+      "rank_all": 31
+    },
+    "T2": {
+      "rank_at_400": 32,
+      "columns": 34,
+      "rank_all": 32
+    }
+  },
+  "spread_abs_redundant": {
+    "RGCgap": true,
+    "Y35NYgap": true
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "bs.xlsx": {
+    "bytes": 301655,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified_header": "Mon, 14 Dec 2026 17:45:31 GMT",
+    "member_sha256": {
+      "[Content_Types].xml": "b7e7b4ee6f92cb26f6f6c1e81656aa81d207814ee3f3b6caa13c5b8db4edfafa",
+      "_rels/.rels": "ad78dfe44ec71f967f96e95bdf6baf2545c39e1a5e4413e7b8e9413eb95fd922",
+      "docProps/app.xml": "3a60366a9ca435d60f99de251bcd17c5207ef6415a0c374f7a567d0a3f8497db",
+      "docProps/core.xml": "035c8eeb62c9ca968304b5563d852a1d05e5660df31ed6ec0923d57d564f0642",
+      "docProps/custom.xml": "a9a2ff9f1e5df7064adbc8d2b3c1f6fddee163d0bc5309313f31af50388b6dd3",
+      "xl/_rels/workbook.xml.rels": "682af5d159d02241e4fb022f7a794da26590aa8abfb19db16541c6997f9e0f86",
+      "xl/comments1.xml": "eb4eab5fac54c27a5aa900277c254b6c4bd2533f5defb63d1e21235c441319fc",
+      "xl/drawings/vmlDrawing1.vml": "9b67f421d12c4ef7fbe37d0022b7f8535d7c4bd75fd8c9e72651e6ebd158d9b2",
+      "xl/printerSettings/printerSettings1.bin": "8b51ff28316325c6059d1a06fef4003ced79b324ba6d358bf56f2c4a5732b5ed",
+      "xl/printerSettings/printerSettings2.bin": "4309cd355d53cd61d04f10e25052e86fb60f1f6a28a55fd9a44857e91c5c981d",
+      "xl/sharedStrings.xml": "25dfb2b68edde36b6c95f93524a31a8cd703e192532a9eb38806927d9173cf6a",
+      "xl/styles.xml": "c4cd1c761e2d369d1279b98224a2464f169220c70f0ae9a0c1c144378c840d33",
+      "xl/theme/theme1.xml": "e6029ab4958414b8bb862b17ffed3a708d1513e61a07d88e966071cca31d1bd4",
+      "xl/workbook.xml": "0a0ecbf539999f4e18422739517db887dad2bc8b221324f5f32e4f0c9481bb61",
+      "xl/worksheets/_rels/sheet1.xml.rels": "0873a8d1e4cbf391c754686d454ce44f4a46f02d80469fc1ca18b3b7ce079f8e",
+      "xl/worksheets/_rels/sheet4.xml.rels": "d7b6d9fd77d567a0857f9b314b5c9602e91d3a04145977173745d2911cd5c16f",
+      "xl/worksheets/sheet1.xml": "ac9f98295de5e0ef7ad144841c3c24c9340ffcc7bf81ca932125409f6c8798e7",
+      "xl/worksheets/sheet2.xml": "6a8f79b933fc641748306f5388b51d1dd6b678aaa9299fb611cda3bcf7d36936",
+      "xl/worksheets/sheet3.xml": "64866db909ffcf6d4d998049d69c8a4fccdb5d863902ac48fc4c2a3d4603e4db",
+      "xl/worksheets/sheet4.xml": "f74403e9c48bdf941dfd8ac65d2faec9c5053fd1717f43258183808caffa2f21",
+      "xl/worksheets/sheet5.xml": "ae31698c2fc585bb7da102c6bf5e1d2b57694c671ad9214f8afbb40ebdd011a4"
+    },
+    "retrieved_utc": "2026-12-15T07:33:22+00:00",
+    "sha256": "708606624de050cdaf6fd850a320b38d45099ab7c2398e01ba12dcece5743668",
+    "url": "https://www.frbsf.org/wp-content/uploads/monetary-policy-surprises-data.xlsx"
+  },
+  "cbpol.zip": {
+    "bytes": 4151231,
+    "content_type": "application/zip",
+    "last_modified_header": "Fri, 11 Dec 2026 15:01:42 GMT",
+    "member_sha256": {
+      "WS_CBPOL_csv_flat.csv": "e7d864400ab07cab1c4026254a8464d13bf934964d75c78f64391f7464f1da08"
+    },
+    "retrieved_utc": "2026-12-15T07:35:41+00:00",
+    "sha256": "cb54734ed52b587b885be8ce61daf03db8a6dd743414b99100c41009d76cf1c6",
+    "url": "https://data.bis.org/static/bulk/WS_CBPOL_csv_flat.zip"
+  },
+  "eampd.xlsx": {
+    "bytes": 377116,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified_header": "Thu, 20 Nov 2025 11:32:39 GMT",
+    "member_sha256": {
+      "[Content_Types].xml": "63de0b9ddc2c104d3f8f0bbcbcd6ef85935d6cfa92a2fe1a28d955c2d6173f3c",
+      "_rels/.rels": "ad78dfe44ec71f967f96e95bdf6baf2545c39e1a5e4413e7b8e9413eb95fd922",
+      "customXml/_rels/item1.xml.rels": "80482f86e196171d66001e0e74d1900408a3aaf2463e54005d251b5f2db9a0b0",
+      "customXml/_rels/item2.xml.rels": "2a6aee4c8a9714223a3568077411a0c82d11b484b1c9ab93a19d50b99c57baa5",
+      "customXml/_rels/item3.xml.rels": "3aa4054f7f463c6d441102c960783aa7f937d6945a0a885b624a66aafaeedb6c",
+      "customXml/item1.xml": "5efcaf9ad70d9c29f406ee438f8f428b021a881d2c5afff0e53b00b1f67ae51e",
+      "customXml/item2.xml": "abcd0631432b7ccbb0b746f53e6fb737a160853f11df5d20fdf54facf0791152",
+      "customXml/item3.xml": "3ecb77ec122979839f9eadc58e35da177503ab347fe99eb375438a6b135e3542",
+      "customXml/itemProps1.xml": "aa96533d381dc02c130b771364787c9c3461d2cba8836e651e12ba140039bef1",
+      "customXml/itemProps2.xml": "f40ab75a4f77a7ddb36a1ddad766f2df2f780814c17922ac971f5bbe2399c012",
+      "customXml/itemProps3.xml": "4b39fb22f03cb85467f1ae24b18f0e6e9994f94a853c8f9b6cc0563781b12a75",
+      "docProps/app.xml": "80c2ca2c36f26db7e4daf09004cecd87a524f9657c4c90f80af48cd82666172c",
+      "docProps/core.xml": "77297de224da3c63fac0488667ffc3b451e878d3ddc78b63da83b972942899ac",
+      "docProps/custom.xml": "fb2f445779347eb7837c830910845e9792cfd26d359ee9b85dd1fa6db1600f67",
+      "xl/_rels/workbook.xml.rels": "b0a841289a32c06ed439e4d45443bf46610d6d97f054016974a285c3617d3042",
+      "xl/sharedStrings.xml": "8564953a2ac8ead8f6c66c727e5d767012303ccd520cac7126d0902b5054e17f",
+      "xl/styles.xml": "b43963f0f1ee3c7c4ce38e381ee623f116574a39294531e4cce005c9771cdedf",
+      "xl/theme/theme1.xml": "60d787e49f89f51c6eb5acd19da581ad85395e6e68433049ecbaebddb34d709c",
+      "xl/workbook.xml": "11b6d5e19bb32ac05361d41ac8a52201a672dbea4d7d8cda69f87acc2324e773",
+      "xl/worksheets/_rels/sheet1.xml.rels": "1ef87f522356f4a412886445ae3708633468d7f8633fc1fb0b9d6bed379a3770",
+      "xl/worksheets/sheet1.xml": "d021c20b5d0fe29d12b63958a5ff0e5b395a62e5436a6e17c394d9b13b68fc87",
+      "xl/worksheets/sheet2.xml": "f4ea1228e7fc47b4ec5716b18412ea64a27317cd204f1f06fcc58266378703a0",
+      "xl/worksheets/sheet3.xml": "70d723a76a3a8bc24419efa20babb9f19ea48446d1144ad08c2d3c3b50052c8e",
+      "xl/worksheets/sheet4.xml": "b2ef6d3c2af5d8fad0e3f5e8a68e667057c5d421afcd97f072f301ad0b0dded0"
+    },
+    "retrieved_utc": "2026-12-15T07:33:23+00:00",
+    "sha256": "f417fb861a305e3cbb871a7571c4899ba6bca003d9e087024d2f3f0744426cef",
+    "url": "https://www.ecb.europa.eu/pub/pdf/annex/Dataset_EA-MPD.xlsx"
+  },
+  "imf_GGXCNL_NGDP.json": {
+    "bytes": 105327,
+    "content_type": "application/json",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:33:21+00:00",
+    "sha256": "9ab1ddb366c857eef29ba98d6d18b5d9dacec454fd0befcbf0b4f670f0b294d4",
+    "url": "https://www.imf.org/external/datamapper/api/v2/GGXCNL_NGDP"
+  },
+  "imf_GGXWDG_NGDP.json": {
+    "bytes": 98602,
+    "content_type": "application/json",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:33:25+00:00",
+    "sha256": "3ac90e0d6c92957fa5943f1cfd9ab19ba54e7b65e70bdeb6fa8b67dcb64aa53a",
+    "url": "https://www.imf.org/external/datamapper/api/v2/GGXWDG_NGDP"
+  },
+  "imf_NGDP_RPCH.json": {
+    "bytes": 122271,
+    "content_type": "application/json",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:33:25+00:00",
+    "sha256": "428f3e58534ac017d58e43bbda87d613f94c673171c102d5b64ee97f86f3cc61",
+    "url": "https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH"
+  },
+  "imf_PCPIPCH.json": {
+    "bytes": 121838,
+    "content_type": "application/json",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:33:28+00:00",
+    "sha256": "3183be640193b22c1c81f4875e33c66b7a0390aec06de6377be90d52e59223d1",
+    "url": "https://www.imf.org/external/datamapper/api/v2/PCPIPCH"
+  },
+  "imf_countries.json": {
+    "bytes": 7095,
+    "content_type": "application/json",
+    "last_modified_header": null,
+    "retrieved_utc": "2026-12-15T07:33:28+00:00",
+    "sha256": "bad3e64c79654be5c3ef470b3ab1e2da96253c810f5250a80d212bb8e7189ed6",
+    "url": "https://www.imf.org/external/datamapper/api/v2/countries"
+  },
+  "pwt110.xlsx": {
+    "bytes": 5839841,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified_header": "Fri, 10 Oct 2025 11:48:43 GMT",
+    "member_sha256": {
+      "[Content_Types].xml": "bfa9bd85a3f327923beac6f796e088640612e93ef8832f0fad6d6041042cb2eb",
+      "_rels/.rels": "944c8be478bd8a0f7bc1d1aecdeccad5699b195a23479cd1536bec5397d89f20",
+      "docProps/app.xml": "d4798fca90ab0003f75a40ba80dbcf3a2199484a1d1049716dfee5ac987d3751",
+      "docProps/core.xml": "3118fc8b217e057e757ab6579f430fe45e5fe9bbdd770526e8fe2cf59124f52b",
+      "docProps/custom.xml": "9b1afafd2d4a7132c3f88bb8c1a6976f0e722be9949d6e72eb441608283c4d01",
+      "xl/_rels/workbook.xml.rels": "52a8b1538183f5de580ec649662a5d069852b3fbe23f85f9bed04a60ca92dacd",
+      "xl/sharedStrings.xml": "71f4d3ab1564fc38d8e7ae508e63e8388ee19ee1239f0fe889731e45df0d9222",
+      "xl/styles.xml": "02af501bc8dcf987247c04ea033f0e049cf96e6f636d5a3e4f8faa57062d0a1b",
+      "xl/theme/theme1.xml": "cecdf4f21275f87c79187622b39191d29095638711bd3fe1b92624c6d5c8c070",
+      "xl/workbook.xml": "d1789c04b77fcf806f0c481c4302d02c414f28ee818731ed1aad4d22769cc826",
+      "xl/worksheets/sheet1.xml": "1dd69d6f0ca2bdb72d894124f41436d8723f892ece5cd2e890a6faf6e5abc1d4",
+      "xl/worksheets/sheet2.xml": "1f660c22f1eadd5df32012caf0d209b6ba6552d1a2f6d8f0ac33ccfd95be553d",
+      "xl/worksheets/sheet3.xml": "a94ba69eeb0c99010ccfd5e6deaea3cd77625190aacb2eadcbdc98e6a6b516e4"
+    },
+    "retrieved_utc": "2026-12-15T07:33:53+00:00",
+    "sha256": "7b337e94f39dfe304bc459e433f8ce0624496c812707ae0c924888f5142b3ab3",
+    "url": "https://dataverse.nl/api/access/datafile/554105"
+  },
+  "usmpd.xlsx": {
+    "bytes": 200339,
+    "content_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "last_modified_header": "Mon, 14 Dec 2026 17:45:31 GMT",
+    "member_sha256": {
+      "[Content_Types].xml": "14a3e0f4a63731687aef23e44e1203f99f33052c5e93fd70b2be83a126212d3d",
+      "_rels/.rels": "ec869ae44fc833c25e58afa6ae766147aa72a99147522f6070e511475222827d",
+      "docProps/app.xml": "209fca6b00afe72a5029754b94be5953d8f16d96f67130325566b9366ad4ccc5",
+      "docProps/core.xml": "38d47c74e0defe0d507d5f65b3dbeb5449d8a0d17beba0dd794cb8c0f963f525",
+      "xl/_rels/workbook.xml.rels": "a72c5ec32b3fe5c96f5cb3e07ec5a1c76b872d595b5b4f4622bcc81b32258341",
+      "xl/styles.xml": "c2b998383eb69d503961c5b02ca7513bb486786831686ea5a2ce8b0d76112a0d",
+      "xl/theme/theme1.xml": "b16106f4229f6ece6d74426b3e73ff6a677df2908d2a06f76ef0329fa27c0282",
+      "xl/workbook.xml": "5b869849b0179a361bfaac04c950448bc20a22d5170a15cb6596771dfde1cf38",
+      "xl/worksheets/_rels/sheet1.xml.rels": "3f7241159b71d9b73f40612d2d1e9dfa14763ce6920ed2ca46523fdf294d3b86",
+      "xl/worksheets/sheet1.xml": "7be2e3708ade22bd7a373645762726d56828faf9d039607adb0b78bb4b591436",
+      "xl/worksheets/sheet2.xml": "19b90ba55ea309b000fd00c785eeb904a756be7e45fb6afa7b7e241b3e5b0b20",
+      "xl/worksheets/sheet3.xml": "f8ba8a8c73a822fb10b3efc21ee4dd021e27d2e3e806f4c56f71998478ea4401",
+      "xl/worksheets/sheet4.xml": "8c5b68692628598f9dfc6a277a9ee5a71ba469b594744abe9a2bd8381e9cc13a",
+      "xl/worksheets/sheet5.xml": "10fe23c46893f0057b8ea2bc7124d235150800700d317d4f1c6cd2d55d0a1303"
+    },
+    "retrieved_utc": "2026-12-15T07:33:27+00:00",
+    "sha256": "5feac163a18b67d403b65007df31ee17d4e99c5d05d823f828908bb74b265bae",
+    "url": "https://www.frbsf.org/wp-content/uploads/USMPD.xlsx"
+  },
+  "wdi_NE.CON.PRVT.KD.ZG.zip": {
+    "bytes": 95294,
+    "content_type": "application/zip",
+    "last_modified_header": "Tue, 15 Dec 2026 04:43:40 GMT",
+    "member_sha256": {
+      "API_NE.CON.PRVT.KD.ZG_DS2_en_csv_v2_267406.csv": "a042848f9b47ea52a5ef60359e08e2a71f6649cf4477f23f7ee327f23b924738",
+      "Metadata_Country_API_NE.CON.PRVT.KD.ZG_DS2_en_csv_v2_267406.csv": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1",
+      "Metadata_Indicator_API_NE.CON.PRVT.KD.ZG_DS2_en_csv_v2_267406.csv": "e0fa16d6e05225476aca34cb8f6fbe0783fa5a8b7fa984b7cc25b642c21357b2"
+    },
+    "retrieved_utc": "2026-12-15T07:33:33+00:00",
+    "sha256": "cc3511d95a46760d9d95b3e9c57cf3c43b82e329da27fbb313694439cf928a1b",
+    "url": "https://api.worldbank.org/v2/en/indicator/NE.CON.PRVT.KD.ZG?downloadformat=csv"
+  },
+  "wdi_NE.GDI.FTOT.KD.ZG.zip": {
+    "bytes": 88456,
+    "content_type": "application/zip",
+    "last_modified_header": "Mon, 14 Dec 2026 13:57:45 GMT",
+    "member_sha256": {
+      "API_NE.GDI.FTOT.KD.ZG_DS2_en_csv_v2_261908.csv": "ac4ef8f740bc5d9fe2ade34ea944656a9dc1a1cedabf8f002123dbc2ac1b0ba6",
+      "Metadata_Country_API_NE.GDI.FTOT.KD.ZG_DS2_en_csv_v2_261908.csv": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1",
+      "Metadata_Indicator_API_NE.GDI.FTOT.KD.ZG_DS2_en_csv_v2_261908.csv": "c7f2458f87e0fb009d3fc85d61bec7cc226adb1e6ed544cb3133fa39d661aed6"
+    },
+    "retrieved_utc": "2026-12-15T07:33:33+00:00",
+    "sha256": "e90120547593ab5ef021fced743177cca307da4c646825fc1269ba0c11ec4bff",
+    "url": "https://api.worldbank.org/v2/en/indicator/NE.GDI.FTOT.KD.ZG?downloadformat=csv"
+  },
+  "wdi_NE.GDI.FTOT.ZS.zip": {
+    "bytes": 103393,
+    "content_type": "application/zip",
+    "last_modified_header": "Mon, 14 Dec 2026 18:10:31 GMT",
+    "member_sha256": {
+      "API_NE.GDI.FTOT.ZS_DS2_en_csv_v2_263377.csv": "ed6be4df2f68bab709d432707ec4d3066d4532d97c61901b8b1c069cb3c3403b",
+      "Metadata_Country_API_NE.GDI.FTOT.ZS_DS2_en_csv_v2_263377.csv": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1",
+      "Metadata_Indicator_API_NE.GDI.FTOT.ZS_DS2_en_csv_v2_263377.csv": "2a9daf01cfedcf69b667f432e421dcd1b2c05ced6a08e0a962142265f307d255"
+    },
+    "retrieved_utc": "2026-12-15T07:33:33+00:00",
+    "sha256": "fb72cc897e895750225e0a51c8e6899d9697c0040c3643447486da39d4669b4a",
+    "url": "https://api.worldbank.org/v2/en/indicator/NE.GDI.FTOT.ZS?downloadformat=csv"
+  },
+  "wdi_NY.GDP.MKTP.KD.ZG.zip": {
+    "bytes": 140776,
+    "content_type": "application/zip",
+    "last_modified_header": "Mon, 14 Dec 2026 15:10:08 GMT",
+    "member_sha256": {
+      "API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv": "ad94dfc94b9ae536e95756b7b4ac4690e7f2c26e95485cb8ddab7542c35632d8",
+      "Metadata_Country_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1",
+      "Metadata_Indicator_API_NY.GDP.MKTP.KD.ZG_DS2_en_csv_v2_258059.csv": "7edff49900f9e10ffd2136d97a7adffc6d156904d6b8dbabf592741b64ea591e"
+    },
+    "retrieved_utc": "2026-12-15T07:33:33+00:00",
+    "sha256": "e17b59fe60f33e1d5b905fb958af728f0373b1e6024be9bb1c018dd074278127",
+    "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv"
+  },
+  "wdi_TT.PRI.MRCH.XD.WD.zip": {
+    "bytes": 22714,
+    "content_type": "application/zip",
+    "last_modified_header": "Tue, 15 Dec 2026 03:08:47 GMT",
+    "member_sha256": {
+      "API_TT.PRI.MRCH.XD.WD_DS2_en_csv_v2_274734.csv": "6611fe5e37ca0fa79992fb2a0a46b7bc7205d8b1837479c2ae8fe56dbdce3b10",
+      "Metadata_Country_API_TT.PRI.MRCH.XD.WD_DS2_en_csv_v2_274734.csv": "eb2b248a5a2dd23d0238b210475ca8a3753d0ae7b1207828c7db377c592880a1",
+      "Metadata_Indicator_API_TT.PRI.MRCH.XD.WD_DS2_en_csv_v2_274734.csv": "91160a281215622fdbd120c7d2e6203302778bf7ad0c00cb948365befbcc762d"
+    },
+    "retrieved_utc": "2026-12-15T07:33:37+00:00",
+    "sha256": "fc70da01549f56b02058b6cff68cb1e6e676f95f0937655d7e3673dca3de5c05",
+    "url": "https://api.worldbank.org/v2/en/indicator/TT.PRI.MRCH.XD.WD?downloadformat=csv"
+  }
+}

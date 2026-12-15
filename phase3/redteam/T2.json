@@ -1,0 +1,10 @@
+{
+  "initial_eligible_history": 207,
+  "eligible_development_weeks": 670,
+  "number_of_nonconsecutive_steps": 23,
+  "absolute_gap_is_negative_of_gap_on_every_eligible_row": {
+    "RGC": true,
+    "Y35NY": true
+  },
+  "diagnosis": "Two exact dependencies in every design including both signed and absolute bases. No primary model score or reserve access."
+}

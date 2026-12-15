@@ -1,0 +1,61 @@
+{
+  "B3_same_year_complete_rows": 2367,
+  "sdmx_single_vs_joint": {
+    "NGDP": {
+      "nonempty_cells": 4049,
+      "differences_including_missingness": 0
+    },
+    "NGDP_FY": {
+      "nonempty_cells": 3895,
+      "differences_including_missingness": 0
+    },
+    "NGDP_RPCH": {
+      "nonempty_cells": 4012,
+      "differences_including_missingness": 0
+    },
+    "PCPIPCH": {
+      "nonempty_cells": 3921,
+      "differences_including_missingness": 0
+    },
+    "GGXCNL_NGDP": {
+      "nonempty_cells": 2824,
+      "differences_including_missingness": 0
+    },
+    "GGXWDG_NGDP": {
+      "nonempty_cells": 2396,
+      "differences_including_missingness": 0
+    },
+    "GGXONLB_NGDP": {
+      "nonempty_cells": 2653,
+      "differences_including_missingness": 0
+    }
+  },
+  "datamapper_vs_sdmx": {
+    "debt": {
+      "overlap": 2396,
+      "one_missing": 12,
+      "max_abs_diff": 0.049975,
+      "within_half_tenth_pp": 2396
+    },
+    "balance": {
+      "overlap": 2824,
+      "one_missing": 1,
+      "max_abs_diff": 0.049985,
+      "within_half_tenth_pp": 2824
+    },
+    "gdp": {
+      "overlap": 4012,
+      "one_missing": 3,
+      "max_abs_diff": 0.05,
+      "within_half_tenth_pp": 4012
+    },
+    "cpi": {
+      "overlap": 3921,
+      "one_missing": 5,
+      "max_abs_diff": 0.05,
+      "within_half_tenth_pp": 3921
+    }
+  },
+  "start": 1980,
+  "end": 2012
+}

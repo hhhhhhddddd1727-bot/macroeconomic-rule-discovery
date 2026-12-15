@@ -1,0 +1,16 @@
+{
+  "n": 290,
+  "active_n": 66,
+  "own_MAE": 12.358512140718354,
+  "matched_MAE": 11.970559393847346,
+  "neutral_MAE": 11.626340918153128,
+  "neutral_minus_candidate": -0.7321712225652259,
+  "active_contribution": -0.5509439728536146,
+  "inactive_contribution": 0.16299122598260726,
+  "wrong_location_MAE_p05_median_p95": [
+    12.165106854372526,
+    12.317025837120894,
+    12.414480450306543
+  ],
+  "wrong_location_count_no_worse_out_of_999": 714
+}

@@ -1,0 +1,3 @@
+panel,gamma,n,economies,m_nonzero,min_advantage,min_percent,sign,abs_gain,rel_gain,rmse,both_eras,all_omissions,bounds,candidate_gate
+time,0.855372299048697,1519,139,984,-0.11008165173889,-2.60605004507999,True,False,False,True,False,False,False,False
+joint,0.855372299048697,578,53,400,-0.132776566601353,-3.80418982078496,True,False,False,True,False,False,False,False

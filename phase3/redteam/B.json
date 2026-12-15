@@ -1,0 +1,152 @@
+{
+  "B1": {
+    "losses": {
+      "rows": 1121,
+      "units": 105,
+      "origins": 12,
+      "complete_units": 85,
+      "active_rows": 140,
+      "matched_mae": 2.506941082749239,
+      "neutral_mae": 2.60192920634643,
+      "candidate_mae": 2.427702763304758,
+      "matched_minus_candidate": 0.07923831944448084,
+      "matched_minus_neutral": -0.09498812359719144,
+      "neutral_minus_candidate": 0.17422644304167229,
+      "active_contribution": 0.09408419987314824,
+      "inactive_contribution": -0.014845880428667394,
+      "pooled_gain": 0.07923831944448083,
+      "equal_unit_gain": 0.1453080921413883,
+      "complete_units_gain": 0.020746065724882155,
+      "phase_gains_by_origin_mod_horizon": [
+        0.0530340757211669,
+        0.07320998908939975,
+        0.11011665304568896
+      ],
+      "matched_gain_delete_horizon_block_by_first_origin": {
+        "1992": 0.08874119477382746,
+        "1993": 0.08746808450987213,
+        "1994": 0.0920830544272615,
+        "1995": 0.10520255732298442,
+        "1996": 0.10471154107669296,
+        "1997": 0.08320814861996159,
+        "1998": 0.05924187437748658,
+        "1999": 0.03369459479726622,
+        "2000": 0.04225091676915283,
+        "2001": 0.06176986930937972
+      },
+      "delete_block_min": 0.03369459479726622,
+      "delete_block_max": 0.10520255732298442
+    },
+    "donor": {
+      "seed": 361025,
+      "draws": 999,
+      "own_mae": 2.427702763304758,
+      "wrong_location_mae_p05_median_p95": [
+        2.619002768223083,
+        2.650985104467965,
+        2.680787437949626
+      ],
+      "unnormalized_count_no_worse": 0,
+      "fraction_no_worse_not_a_p_value": 0.0
+    },
+    "country_influence": {
+      "description": "Pooled MAE gain contributions by evaluation unit, no refitting",
+      "n_positive": 57,
+      "n_negative": 48,
+      "top_five": {
+        "SRB": 0.021745666702890906,
+        "ARM": 0.013019812559446713,
+        "UKR": 0.007657337344117154,
+        "ROU": 0.0059164253713302455,
+        "POL": 0.005165147734656467
+      },
+      "bottom_five": {
+        "RWA": -0.003113465942947259,
+        "MKD": -0.0019883900691548178,
+        "DEU": -0.001583593072535325,
+        "ZAF": -0.0010690080666959406,
+        "SLE": -0.0008760123641775001
+      },
+      "top_five_share_of_net": 0.675233776884048,
+      "loo_unit_gain_range": [
+        0.057750236311220705,
+        0.08324287774509187
+      ]
+    }
+  },
+  "B2": {
+    "losses": {
+      "rows": 1121,
+      "units": 105,
+      "origins": 12,
+      "complete_units": 85,
+      "active_rows": 1121,
+      "matched_mae": 2.506941082749239,
+      "neutral_mae": 2.5060037203073966,
+      "candidate_mae": 2.5232149426387394,
+      "matched_minus_candidate": -0.016273859889500558,
+      "matched_minus_neutral": 0.0009373624418427041,
+      "neutral_minus_candidate": -0.017211222331343264,
+      "active_contribution": -0.016273859889500558,
+      "inactive_contribution": 0.0,
+      "pooled_gain": -0.016273859889500558,
+      "equal_unit_gain": -0.022042003836384473,
+      "complete_units_gain": -0.011305223059570746,
+      "phase_gains_by_origin_mod_horizon": [
+        -0.019490370496739944,
+        -0.01563289697764033,
+        -0.013853668658168559
+      ],
+      "matched_gain_delete_horizon_block_by_first_origin": {
+        "1992": -0.019385511656174782,
+        "1993": -0.0202296117801488,
+        "1994": -0.018914221003609497,
+        "1995": -0.017253468865334215,
+        "1996": -0.018298814884746332,
+        "1997": -0.017860774236003255,
+        "1998": -0.016679818833912185,
+        "1999": -0.014628395440332535,
+        "2000": -0.012915797707002298,
+        "2001": -0.011464645271563637
+      },
+      "delete_block_min": -0.0202296117801488,
+      "delete_block_max": -0.011464645271563637
+    },
+    "donor": {
+      "seed": 361025,
+      "draws": 999,
+      "own_mae": 2.5232149426387394,
+      "wrong_location_mae_p05_median_p95": [
+        2.512239494822247,
+        2.516808571448057,
+        2.5211277814956916
+      ],
+      "unnormalized_count_no_worse": 994,
+      "fraction_no_worse_not_a_p_value": 0.994994994994995
+    },
+    "country_influence": {
+      "description": "Pooled MAE gain contributions by evaluation unit, no refitting",
+      "n_positive": 41,
+      "n_negative": 64,
+      "top_five": {
+        "DNK": 0.0007728724791450488,
+        "MOZ": 0.0007520422951895378,
+        "TJK": 0.0007166297840616987,
+        "PER": 0.0005675743092056634,
+        "GAB": 0.0005141663942608488
+      },
+      "bottom_five": {
+        "DOM": -0.0017209106096761405,
+        "STP": -0.0016074200850761415,
+        "SUR": -0.0015480876050164342,
+        "LSO": -0.0014309456780760572,
+        "CPV": -0.0013218632689394375
+      },
+      "top_five_share_of_net": -0.20421002051313522,
+      "loo_unit_gain_range": [
+        -0.017231187543058364,
+        -0.014710420327036223
+      ]
+    }
+  }
+}

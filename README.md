@@ -1,6 +1,12 @@
 # Simple Macroeconomic Forecasting Rules: A Benchmark Study
 
-**Research release v0.2.0. No result constitutes an established new rule or policy prescription.**
+**Latest research release: v0.3.0. No result constitutes an established new rule or policy prescription.**
+
+[Phase III paper and reproducibility package](phase3/README.md) · [GitHub release](https://github.com/hhhhhhddddd1727-bot/macroeconomic-rule-discovery/releases/tag/v0.3.0)
+
+Phase III tested separate mechanisms in monetary economics, growth, trade, fiscal accounting and energy prices. Only the fiscal stock-flow candidate advanced to final validation. Its error was 2.61% higher than robust autoregression on the time holdout and 3.80% higher on the joint geographic and time holdout. Independent R replication and scoped Lean verification are included. Alex Chen is the project creator and lead; AI assistance is disclosed.
+
+## Original benchmark study (v0.2.0)
 
 We test unemployment-insurance claims pressure, age-adjusted housing construction inventory, a reserve-cover squeeze, and private credit-service crowding against interpretable alternatives. See the [paper](paper/research-paper.pdf), [editable manuscript](paper/manuscript/manuscript.md), and [hypothesis registry](experiments/hypotheses.csv). The paper is typeset as a formal LaTeX article; its [editable LaTeX source](paper/manuscript/main.tex) is also available.
 
