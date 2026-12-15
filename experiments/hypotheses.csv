@@ -1,0 +1,6 @@
+id,target,scope,status,protocol
+H1,U.S. single-family completions next quarter,103 quarterly forecast origins,rejected_vs_matched_pipeline,protocol.md
+H2,U.S. unemployment six-month change,300 monthly latest-vintage forecast origins,weak_increment_but_not_accepted,protocol.md
+H3,U.S. unemployment six-month change,175 monthly ALFRED forecast origins,rejected_vs_no_change,vintage_protocol.md
+H4,State unemployment six-month change,50 states with blocked time/geography,rejected_vs_no_change,state_protocol.md
+H5,Census division unemployment six-month change,9 divisions with blocked time/geography,rejected_vs_no_change,division_protocol.md

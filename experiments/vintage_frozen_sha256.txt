@@ -1,0 +1,2 @@
+a920ce823a814db73c6197eb4d707ea9f31025139117f6da9b7f8c25cd817599  vintage_protocol.md
+71aae92bbbbaa57619dec1c407be62e1ba8a17ff736a5e67c851afddb3b79b00  test_vintages.py
