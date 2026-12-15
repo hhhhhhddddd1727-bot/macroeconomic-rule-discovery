@@ -1,5 +1,5 @@
 """Run archived specifications in an isolated build directory."""
-import argparse, shutil, subprocess, sys
+import argparse, filecmp, shutil, subprocess, sys
 from pathlib import Path
 BASE=Path(__file__).resolve().parents[1]
 a=argparse.ArgumentParser()
@@ -15,8 +15,11 @@ for role in roles:
         original=BASE/'data'/'raw'/directory
         assert original.is_dir(),f'Missing {directory}. Run src/collect_data.py first.'
         target=out/directory
-        if target.exists():assert target.samefile(original),f'Unexpected input at {target}'
-        else:target.symlink_to(original,target_is_directory=True)
+        if target.exists():
+            assert target.samefile(original) or (target.is_dir() and all((target/f.name).is_file() and filecmp.cmp(target/f.name,f,shallow=False) for f in original.iterdir() if f.is_file())),f'Unexpected input at {target}'
+        else:
+            try:target.symlink_to(original,target_is_directory=True)
+            except OSError:shutil.copytree(original,target)
 for f in (BASE/'src'/'experiments').glob('*.py'):
     shutil.copy2(f,out/f.name)
 shutil.copy2(BASE/'experiments'/'protocol.md',out/'protocol.md')
