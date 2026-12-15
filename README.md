@@ -16,6 +16,10 @@ We test unemployment-insurance claims pressure, age-adjusted housing constructio
 
 The labor candidate forecasts the six-month change in unemployment as a constant plus recent unemployment momentum, intake growth, prior claims-load growth, and their interaction. The exact windows, equations, comparison models, estimates, and uncertainty are in the paper. Prior research already studies all four economic mechanisms. The contribution is benchmarking specific forecast forms, not proving priority or causation.
 
+## Independent scientific verification
+
+The [audit of release v0.2.0](verification/v0.2.0/README.md) includes an independently executed Lean proof suite, an R replication, release-date checks, statistical sensitivities, a prior-art search, and an adversarial claim review. The [audit report](verification/v0.2.0/audit.pdf) documents failures and portability defects alongside successful checks. The original paper and release tag are unchanged; no candidate is established as a validated new rule.
+
 ## New: unemployment duration and participation
 
 The follow-up used official BLS labor-force and unemployment-duration data, with a separate historical evaluation using ALFRED release-date vintages. All errors below are mean absolute errors in percentage points.

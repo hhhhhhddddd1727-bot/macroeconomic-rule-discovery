@@ -1,0 +1,11 @@
+**/.cache/
+**/.lake/
+**/_local/
+**/.scratch/
+**/raw/
+**/inputs/
+**/periods/
+**/build/
+**/__pycache__/
+**/*.zip
+**/*.olean

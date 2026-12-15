@@ -1,0 +1,118 @@
+{
+  "BIS_DSR.zip": {
+    "hash_expected": "617300c095e2f510a5b4357ec0c19f8a3c17e59a798b976d81b31fd3e8dc0e2a",
+    "hash_observed": "617300c095e2f510a5b4357ec0c19f8a3c17e59a798b976d81b31fd3e8dc0e2a",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:15:24.130033+00:00",
+    "scope": "file",
+    "url": "https://data.bis.org/static/bulk/WS_DSR_csv_flat.zip"
+  },
+  "BIS_GAP.zip": {
+    "hash_expected": "3c46cd659a72c50e208f90c92819614e6ea2b2a5218101996c5ef47ff8d415b7",
+    "hash_observed": "3c46cd659a72c50e208f90c92819614e6ea2b2a5218101996c5ef47ff8d415b7",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:15:24.123857+00:00",
+    "scope": "file",
+    "url": "https://data.bis.org/static/bulk/WS_CREDIT_GAP_csv_flat.zip"
+  },
+  "CLF16OV.csv": {
+    "hash_expected": "c265873eed404372d15fdf6b2d7e9121898f2baca45c767f450633c90de4e1f7",
+    "hash_observed": "c265873eed404372d15fdf6b2d7e9121898f2baca45c767f450633c90de4e1f7",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:13:02.545385+00:00",
+    "scope": "file",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLF16OV&cosd=1994-01-01&coed=2019-12-01"
+  },
+  "CLF16OV.zip": {
+    "archive_hash_matched": false,
+    "hash_expected": "cd6046ae709da46ad174ae9a9d2622771bf52156ff0d42c415bcd090a6908768",
+    "hash_observed": "cd6046ae709da46ad174ae9a9d2622771bf52156ff0d42c415bcd090a6908768",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:12:55.813072+00:00",
+    "scope": "member",
+    "url": "https://alfred.stlouisfed.org/series/downloaddata?seid=CLF16OV",
+    "zip_hash_expected": "4e4a2f157a6057ed049f057c7ff1f4f4bd422672d22d6d0f0f59046daa003db0",
+    "zip_hash_observed": "c1cbcd51cfe2d45d4c945c28a2effa91d85d2417c1ffd11a19f3c3426a9d272f"
+  },
+  "NGDP_RPCH.json": {
+    "hash_expected": "428f3e58534ac017d58e43bbda87d613f94c673171c102d5b64ee97f86f3cc61",
+    "hash_observed": "428f3e58534ac017d58e43bbda87d613f94c673171c102d5b64ee97f86f3cc61",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:12:28.719091+00:00",
+    "scope": "file",
+    "url": "https://www.imf.org/external/datamapper/api/v2/NGDP_RPCH"
+  },
+  "UEMP15OV.csv": {
+    "hash_expected": "a79e34cf4f2bd870f2ff9146210404519638d12f5a8207114c488be7c51af28f",
+    "hash_observed": "a79e34cf4f2bd870f2ff9146210404519638d12f5a8207114c488be7c51af28f",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:13:06.660420+00:00",
+    "scope": "file",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UEMP15OV&cosd=1994-01-01&coed=2019-12-01"
+  },
+  "UEMP15OV.zip": {
+    "archive_hash_matched": false,
+    "hash_expected": "bd4ef75b73a379156b81d94325e02c0843e2e32afb85dadac64813982e2ee457",
+    "hash_observed": "bd4ef75b73a379156b81d94325e02c0843e2e32afb85dadac64813982e2ee457",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:12:50.153232+00:00",
+    "scope": "member",
+    "url": "https://alfred.stlouisfed.org/series/downloaddata?seid=UEMP15OV",
+    "zip_hash_expected": "f453533809cfcc00d33548f2ed9765ec3f283cef942e5bbb62f40a0473f38501",
+    "zip_hash_observed": "95136f6de40160c0c055665ce6f8abfdfdf242ccc11b73f50ef21f0959d875a4"
+  },
+  "UEMP27OV.csv": {
+    "hash_expected": "9cf27a5329de17496ce4e1a41ed46ba0cfd2a4ba2dfb4236a6b7a0a8630c88e3",
+    "hash_observed": "9cf27a5329de17496ce4e1a41ed46ba0cfd2a4ba2dfb4236a6b7a0a8630c88e3",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:13:15.005101+00:00",
+    "scope": "file",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UEMP27OV&cosd=1994-01-01&coed=2019-12-01"
+  },
+  "UEMP27OV.zip": {
+    "archive_hash_matched": false,
+    "hash_expected": "e78108b49ed617b3319f39afd53500edd51f628f04544585c095f66191c4e1db",
+    "hash_observed": "e78108b49ed617b3319f39afd53500edd51f628f04544585c095f66191c4e1db",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:12:50.145452+00:00",
+    "scope": "member",
+    "url": "https://alfred.stlouisfed.org/series/downloaddata?seid=UEMP27OV",
+    "zip_hash_expected": "f2719536f1d26efcb8d4519da6fac9773c140c6d266a0966336154200d49922b",
+    "zip_hash_observed": "84f2fa4014cabf456562b36b736f1e459f8c4f2008ba7cecf6f768303538b4fd"
+  },
+  "UNEMPLOY.csv": {
+    "hash_expected": "b58f8970721b46f6086bd542b8ca536e35ce5b801f0828641c538b337e17c5b5",
+    "hash_observed": "b58f8970721b46f6086bd542b8ca536e35ce5b801f0828641c538b337e17c5b5",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:13:02.621136+00:00",
+    "scope": "file",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNEMPLOY&cosd=1994-01-01&coed=2019-12-01"
+  },
+  "UNEMPLOY.zip": {
+    "archive_hash_matched": false,
+    "hash_expected": "b3089d0fe4d08b9013b71379ac0459289fab6a75588f1a1dac11e7139aada0c9",
+    "hash_observed": "b3089d0fe4d08b9013b71379ac0459289fab6a75588f1a1dac11e7139aada0c9",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:12:50.393190+00:00",
+    "scope": "member",
+    "url": "https://alfred.stlouisfed.org/series/downloaddata?seid=UNEMPLOY",
+    "zip_hash_expected": "c6dea1c9e7feea4cc03755f4bf2994e19f6b482d5a1f5e9cc52e810b3a4eb4c4",
+    "zip_hash_observed": "a924910346b6e1fdb52c9ffc413cebfa07cb8ef33ef3ea56130615885dc2a82e"
+  },
+  "account.zip": {
+    "hash_expected": "0fa97c6dc8f64971edf1b023bb2de6076652219343fb12c260e62bdd93dba202",
+    "hash_observed": "0fa97c6dc8f64971edf1b023bb2de6076652219343fb12c260e62bdd93dba202",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:12:28.081123+00:00",
+    "scope": "file",
+    "url": "https://api.worldbank.org/v2/en/indicator/BN.CAB.XOKA.GD.ZS?downloadformat=csv"
+  },
+  "cover.zip": {
+    "hash_expected": "3c0e67678de1ddaf8e1478a21ed43f73ab1ec65eb0f616d8875deb58e8c2f149",
+    "hash_observed": "3c0e67678de1ddaf8e1478a21ed43f73ab1ec65eb0f616d8875deb58e8c2f149",
+    "match": true,
+    "retrieved_utc": "2026-12-15T07:12:28.037274+00:00",
+    "scope": "file",
+    "url": "https://api.worldbank.org/v2/en/indicator/FI.RES.TOTL.MO?downloadformat=csv"
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "coverage": 67,
+  "minimum": 55,
+  "comparisons": {
+    "no_change": {
+      "n": 67,
+      "candidate": "D",
+      "rival": "no_change",
+      "mae_candidate": 1.2030401026960815,
+      "mae_rival": 0.9814189465136641,
+      "diff": 0.2216211561824174,
+      "gain_pct": -22.581707533738935,
+      "rmse_candidate": 3.430711313385179,
+      "rmse_rival": 1.9361576160965601,
+      "win_fraction": 0.5522388059701493,
+      "criteria": {
+        "mae_abs_at_least_0_02": false,
+        "mae_rel_at_least_5pct": false,
+        "ci_upper_below_zero": false,
+        "rmse_not_worse": false,
+        "mae_2021_onward_not_worse": true
+      },
+      "passed": false
+    },
+    "momentum": {
+      "n": 67,
+      "candidate": "D",
+      "rival": "momentum",
+      "mae_candidate": 1.2030401026960815,
+      "mae_rival": 1.3620052402065936,
+      "diff": -0.1589651375105121,
+      "gain_pct": 11.671404251454987,
+      "rmse_candidate": 3.430711313385179,
+      "rmse_rival": 3.747570973801242,
+      "win_fraction": 0.6865671641791045,
+      "criteria": {
+        "mae_abs_at_least_0_02": true,
+        "mae_rel_at_least_5pct": true,
+        "ci_upper_below_zero": true,
+        "rmse_not_worse": true,
+        "mae_2021_onward_not_worse": true
+      },
+      "passed": true
+    },
+    "momentum_gap": {
+      "n": 67,
+      "candidate": "D",
+      "rival": "momentum_gap",
+      "mae_candidate": 1.2030401026960815,
+      "mae_rival": 1.3460428558652366,
+      "diff": -0.14300275316915512,
+      "gain_pct": 10.623937606892387,
+      "rmse_candidate": 3.430711313385179,
+      "rmse_rival": 3.704300793822216,
+      "win_fraction": 0.7164179104477612,
+      "criteria": {
+        "mae_abs_at_least_0_02": true,
+        "mae_rel_at_least_5pct": true,
+        "ci_upper_below_zero": true,
+        "rmse_not_worse": true,
+        "mae_2021_onward_not_worse": true
+      },
+      "passed": true
+    },
+    "direct_AR6": {
+      "n": 67,
+      "candidate": "D",
+      "rival": "direct_AR6",
+      "mae_candidate": 1.2030401026960815,
+      "mae_rival": 1.4007909118771433,
+      "diff": -0.1977508091810618,
+      "gain_pct": 14.117082535612969,
+      "rmse_candidate": 3.430711313385179,
+      "rmse_rival": 3.461263307329027,
+      "win_fraction": 0.6417910447761194,
+      "criteria": {
+        "mae_abs_at_least_0_02": true,
+        "mae_rel_at_least_5pct": true,
+        "ci_upper_below_zero": true,
+        "rmse_not_worse": true,
+        "mae_2021_onward_not_worse": true
+      },
+      "passed": true
+    }
+  },
+  "accepted": false
+}

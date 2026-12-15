@@ -1,0 +1,17 @@
+R version 4.5.0 (2025-04-11) ; national geographic sensitivity
+states training 12689 test 1200 ; initial xp: 0.0281656481868082 
+ period       model    n       MAE      RMSE        signed
+   full        zero 1200 0.9877500 2.3732731 -0.0574166667
+   full    momentum 1200 1.0737703 3.1698861 -0.0279947181
+   full     initial 1200 1.0329194 2.9581367  0.0018395654
+   full    additive 1200 1.0219071 2.9245772  0.0037255782
+   full  concurrent 1200 1.0218828 2.8566419  0.0098508445
+   full interaction 1200 1.0217750 2.9239506  0.0033693848
+divisions training 1886 test 360 ; initial xp: -0.707081461636771 
+ period       model   n        MAE      RMSE        signed
+   full        zero 360 0.90027778 2.1928102 -0.0525000000
+   full    momentum 360 1.12533163 3.5365443 -0.0090244883
+   full     initial 360 1.03744452 3.2287334  0.0220553947
+   full    additive 360 1.03273757 3.2161031  0.0228836958
+   full  concurrent 360 1.01362704 3.1572854  0.0246189820
+   full interaction 360 1.04863436 3.2388147  0.0417917018

@@ -1,0 +1,14 @@
+smoke OK
+us OK
+us_spot_audit OK
+wdi OK
+wdi_irls OK
+international_data OK
+imf_bis OK
+payroll OK
+A OK
+B OK
+C OK
+D OK
+D_second OK
+D_audit OK

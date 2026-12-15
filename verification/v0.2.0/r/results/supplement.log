@@ -1,0 +1,60 @@
+R version 4.5.0 (2025-04-11) ; revised and ALFRED US screens
+
+housing: train 100, test 103, expanding
+            model   n       MAE     RMSE       signed
+             zero 103 10.639159 14.15974 -0.737864078
+           mature 103  8.520472 10.46793  0.377842652
+            stock 103  8.394712 10.43506  0.001051492
+ AR1_starts_proxy 103  8.489879 10.31843  0.550659021
+      joint_proxy 103  8.496436 10.59982 -0.141562174
+
+revised: train 379, test 300, expanding
+       model   n       MAE     RMSE       signed
+        zero 300 0.6276667 1.418579  0.003666667
+ interaction 300 0.5606557 1.502866  0.095886294
+    additive 300 0.5684204 1.656681  0.039715533
+     initial 300 0.5921440 1.710354  0.014965870
+  concurrent 300 0.5717034 1.643796  0.050954266
+         AR6 300 0.6508055 1.871264 -0.029228921
+    momentum 300 0.6495091 1.895813 -0.058177802
+       drift 300 0.6414779 1.424064 -0.020432455
+Omitted origins: 2013-03, 2013-09, 2017-12 
+
+vintage: train 501, test 175, expanding
+       model   n       MAE     RMSE      signed
+        zero 175 0.7502857 1.767468 -0.18342857
+ interaction 175 0.7596995 1.966422  0.08696375
+    additive 175 0.7780247 2.156209 -0.05030289
+     initial 175 0.8155338 2.220272 -0.09349002
+  concurrent 175 0.7717467 2.123709 -0.02939376
+         AR6 175 0.8524446 2.381216 -0.15818583
+    momentum 175 0.8564006 2.436166 -0.20347388
+       drift 175 0.7731745 1.777457 -0.21090430
+Omitted origins: 2013-03, 2013-09, 2017-12 
+
+payroll: train 501, test 175, fixed
+       model   n       MAE     RMSE        signed
+        zero 175 1.3828386 2.421794 -6.753904e-01
+ interaction 175 1.1982246 3.586145  3.209472e-01
+    additive 175 1.2054008 3.793433  1.545376e-01
+     initial 175 1.2051409 3.792763  1.547151e-01
+  concurrent 175 1.2096776 3.800829  1.477246e-01
+         AR6 175 1.1844402 4.217194  6.097085e-05
+    momentum 175 1.1826378 3.911242  6.845357e-04
+       drift 175 0.8462379 2.328215  1.079493e-01
+
+housing_supplement: train 100, test 103, expanding
+     model   n       MAE     RMSE     signed
+      zero 103 10.639159 14.15974 -0.7378641
+ AR_starts 103  8.465128 10.55713  0.3757781
+     joint 103  8.536340 10.61237 -0.1893602
+    mature 103  8.520472 10.46793  0.3778427
+Labor initial : largest residualized product SS share 0.260983898047181 at 1980-05 
+Labor strict : largest residualized product SS share 0.261199025626921 at 1980-05 
+  series  sample      check chi_square df           p  p_holm_six
+ housing initial      RESET   3.039331  2 2.18785e-01 6.56355e-01
+ housing initial shift_1984   0.121684  3 9.89114e-01 1.00000e+00
+ housing initial  curvature  45.639338  3 6.76666e-10 4.06000e-09
+   labor initial      RESET   8.899019  2 1.16843e-02 4.67372e-02
+   labor initial shift_1984  17.781443  5 3.23317e-03 1.61658e-02
+   labor initial  curvature   0.129521  2 9.37292e-01 1.00000e+00

@@ -1,0 +1,556 @@
+{
+  "calendar_n": 359,
+  "calendar_source_note": "BLS archive links except June 1997 and December 1999 from BLS historic calendar; no October 2025 release.",
+  "date_checks": {
+    "CLF16OV": {
+      "comparable": 359,
+      "mismatches": [],
+      "no_numeric": []
+    },
+    "UEMP15OV": {
+      "comparable": 359,
+      "mismatches": [],
+      "no_numeric": []
+    },
+    "UEMP27OV": {
+      "comparable": 359,
+      "mismatches": [],
+      "no_numeric": []
+    },
+    "UNEMPLOY": {
+      "comparable": 359,
+      "mismatches": [
+        {
+          "archive": "2000-05-05",
+          "bls": "2000-04-07",
+          "ref": "2000-03-01"
+        }
+      ],
+      "no_numeric": []
+    }
+  },
+  "direct_checks": {
+    "mismatched_values": 0,
+    "pages": 73,
+    "successful": 73,
+    "values_compared": 292
+  },
+  "index": "https://www.bls.gov/bls/news-release/empsit.htm",
+  "index_sha256": "9d0d07e9d76121e5f88b97afa72692ad8c123202a533d23d89267300578420ec",
+  "overrides_pdf_expected_sha256": "03b2f2f36a7fdafe36bf34895f0fe5ac3bc118821cd4db8f00806e9ff1a059cc",
+  "overrides_pdf_observed_sha256": "03b2f2f36a7fdafe36bf34895f0fe5ac3bc118821cd4db8f00806e9ff1a059cc",
+  "overrides_source": "https://www.bls.gov/bls/histreleasedates.pdf",
+  "releases": [
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-02-07",
+      "reference": "2020-01-01",
+      "sha256": "5d5226765a7e559c50d1276c0a04961189ac5cb0622c3a32e26065481a7f20c4",
+      "url": "https://www.bls.gov/news.release/archives/empsit_02072020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-03-06",
+      "reference": "2020-02-01",
+      "sha256": "8a9cb2f68669de0011ac673a78fa88dda293c6b6b0ba9158f317de3299cfb867",
+      "url": "https://www.bls.gov/news.release/archives/empsit_03062020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-04-03",
+      "reference": "2020-03-01",
+      "sha256": "8e7cfa7c87ffee3b40fde5e0e3640b621ef4fa11ba7d507a36c56c9d911c475e",
+      "url": "https://www.bls.gov/news.release/archives/empsit_04032020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-05-08",
+      "reference": "2020-04-01",
+      "sha256": "3b99dcbb75b9b5fd6d01e96b095fe851e1ed1467faf9018686f89c4c9cd94793",
+      "url": "https://www.bls.gov/news.release/archives/empsit_05082020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-06-05",
+      "reference": "2020-05-01",
+      "sha256": "37110abdda88195d9d9c2cb3bd4c760988d44f781388de93a22d3c315ba66fa4",
+      "url": "https://www.bls.gov/news.release/archives/empsit_06052020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-07-02",
+      "reference": "2020-06-01",
+      "sha256": "0f0c43682873669363086573d5bfff8a1a1924dd6eb2fa807de88ad871ee94be",
+      "url": "https://www.bls.gov/news.release/archives/empsit_07022020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-08-07",
+      "reference": "2020-07-01",
+      "sha256": "c9c3d3ae4f753cf79222030d41182398eeb6d6b3e0575e4cf6f1f4bc77276361",
+      "url": "https://www.bls.gov/news.release/archives/empsit_08072020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-09-04",
+      "reference": "2020-08-01",
+      "sha256": "7a37407cebb115df6ee89a2188a1def8fb3d18736de21bababe03be6fb56dc42",
+      "url": "https://www.bls.gov/news.release/archives/empsit_09042020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-10-02",
+      "reference": "2020-09-01",
+      "sha256": "9d5525417141b3a3619c63699e37db51a2a7e8fff20838554e140f0bc27c1d61",
+      "url": "https://www.bls.gov/news.release/archives/empsit_10022020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-11-06",
+      "reference": "2020-10-01",
+      "sha256": "5c689af898594e5c6b8a38eb96d4ec80cc56f9b36b22d493fb2e7fc11604c7c8",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11062020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2020-12-04",
+      "reference": "2020-11-01",
+      "sha256": "1065a3e4f3342e06d9d14fa64bb4b9c69781335c3ae37797076aadcd5d75142b",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12042020.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-01-08",
+      "reference": "2020-12-01",
+      "sha256": "ed8f85de36cd19a11eac909bc3c8b0264b6a5034af4c0779f3b533c27fc3e498",
+      "url": "https://www.bls.gov/news.release/archives/empsit_01082021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-02-05",
+      "reference": "2021-01-01",
+      "sha256": "c786730d66a045c1cf11cd2a04f540829dc9cd493197bd3b9b71f3a30ee2fd24",
+      "url": "https://www.bls.gov/news.release/archives/empsit_02052021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-03-05",
+      "reference": "2021-02-01",
+      "sha256": "b02ceba2e203db1839b32508691fe4c954cbcf5cf28b2f0a5222fff4b270e655",
+      "url": "https://www.bls.gov/news.release/archives/empsit_03052021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-04-02",
+      "reference": "2021-03-01",
+      "sha256": "258d579ab8c80ff47a84632a217deff32bb42ab3cd7fddba755cdf2724caecb8",
+      "url": "https://www.bls.gov/news.release/archives/empsit_04022021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-05-07",
+      "reference": "2021-04-01",
+      "sha256": "e9181d7cabfc3367c05b2af37002aa48854e5f69de8586c66ad4c577a5481bde",
+      "url": "https://www.bls.gov/news.release/archives/empsit_05072021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-06-04",
+      "reference": "2021-05-01",
+      "sha256": "f8d2f9ab3abb4e6dea888656c1328ae7621c19cc9515db86c4385126c3b1d2ba",
+      "url": "https://www.bls.gov/news.release/archives/empsit_06042021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-07-02",
+      "reference": "2021-06-01",
+      "sha256": "a543a4f0ae79d5ef5d60edd4095e764c503a892ec44c2e511b57ee15177f03b0",
+      "url": "https://www.bls.gov/news.release/archives/empsit_07022021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-08-06",
+      "reference": "2021-07-01",
+      "sha256": "c27a19bcd393da5b58c892c0ba50cf679eff0f0e3eff9f5ac9d296cc67e79688",
+      "url": "https://www.bls.gov/news.release/archives/empsit_08062021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-09-03",
+      "reference": "2021-08-01",
+      "sha256": "1de334b34e2753f9a0a524d85d42ae04930a17036abeb7dbc245a36c00b83e90",
+      "url": "https://www.bls.gov/news.release/archives/empsit_09032021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-10-08",
+      "reference": "2021-09-01",
+      "sha256": "d2f59ec0990c8629d7415d455c7e6a78a278554483593675fa428ca6ddb14158",
+      "url": "https://www.bls.gov/news.release/archives/empsit_10082021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-11-05",
+      "reference": "2021-10-01",
+      "sha256": "8b70a335219c5f644c990fab1fab7a78e0b029da362270561ed701264aa5559f",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11052021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2021-12-03",
+      "reference": "2021-11-01",
+      "sha256": "004490e7f951a4207ce4fcc69cfdda2e82dc23132956163c76412eac6c16ec7c",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12032021.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-01-07",
+      "reference": "2021-12-01",
+      "sha256": "5220a94b2b94151e59c7930890ca6326bb73da6ddb1c9271f385dafd3ae19f72",
+      "url": "https://www.bls.gov/news.release/archives/empsit_01072022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-02-04",
+      "reference": "2022-01-01",
+      "sha256": "79947e1988fa257557b2520c302e6b42562a0b174de78631a4e3188e76920b59",
+      "url": "https://www.bls.gov/news.release/archives/empsit_02042022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-03-04",
+      "reference": "2022-02-01",
+      "sha256": "1f693cc21b652ebd28b85d51f3df3737a78e3d76f166492aff790868ad76bb7f",
+      "url": "https://www.bls.gov/news.release/archives/empsit_03042022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-04-01",
+      "reference": "2022-03-01",
+      "sha256": "2b9573ddb6140dc38d704f6767041cbbe9bdca7b6f3ce24f4fedb06ca89c0e6b",
+      "url": "https://www.bls.gov/news.release/archives/empsit_04012022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-05-06",
+      "reference": "2022-04-01",
+      "sha256": "722355196485ef57e712dd431d91df9e93f2828a252e35dfe8d28529b40cb3ff",
+      "url": "https://www.bls.gov/news.release/archives/empsit_05062022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-06-03",
+      "reference": "2022-05-01",
+      "sha256": "6b65d684993afbb3e48a5743dd01a1070dd44c3866405ba200c1018024ac92ed",
+      "url": "https://www.bls.gov/news.release/archives/empsit_06032022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-07-08",
+      "reference": "2022-06-01",
+      "sha256": "45d22583408e63872f9261de13de6b13f900c65489c4fb14ee0b73ee848ad6ce",
+      "url": "https://www.bls.gov/news.release/archives/empsit_07082022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-08-05",
+      "reference": "2022-07-01",
+      "sha256": "bb62aa5c995b1d16b31b68d8e8ab3012539e3dd3cfdb272247a295112a19e293",
+      "url": "https://www.bls.gov/news.release/archives/empsit_08052022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-09-02",
+      "reference": "2022-08-01",
+      "sha256": "a37da48961876a2f8b39c057fa3dd2305576628f4af42c74d6ffed72bd2ec36f",
+      "url": "https://www.bls.gov/news.release/archives/empsit_09022022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-10-07",
+      "reference": "2022-09-01",
+      "sha256": "0aa317a17535891f3d64ed4404fccdb44e73f8a331a998c446eaeae90677db9c",
+      "url": "https://www.bls.gov/news.release/archives/empsit_10072022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-11-04",
+      "reference": "2022-10-01",
+      "sha256": "2c7d3cdbc6a974b6121440525d812428228723cf24f8a057976fad4fc1cdddb3",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11042022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2022-12-02",
+      "reference": "2022-11-01",
+      "sha256": "dd97a4f146f6edb3d1c820bdf03be34ffe5ed3dc5a4a820645254a8e39ec3b62",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12022022.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-01-06",
+      "reference": "2022-12-01",
+      "sha256": "615cc3f5bd91a7be37c3b2ab0eb926e3148d94d8d5c070d910da754cc3ee8aca",
+      "url": "https://www.bls.gov/news.release/archives/empsit_01062023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-02-03",
+      "reference": "2023-01-01",
+      "sha256": "74fa6a640bf30761bd5123c5f00bdcbae898eb3f8337d246d792218b8f4f6278",
+      "url": "https://www.bls.gov/news.release/archives/empsit_02032023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-03-10",
+      "reference": "2023-02-01",
+      "sha256": "286f7348ee892b9df4911b4df798c1aaad01e82f1956b07769ea97948e2ab40c",
+      "url": "https://www.bls.gov/news.release/archives/empsit_03102023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-04-07",
+      "reference": "2023-03-01",
+      "sha256": "8ea760b519588f30a38fd05ee3af637924a3553e44ad497cb4e5c127f612d152",
+      "url": "https://www.bls.gov/news.release/archives/empsit_04072023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-05-05",
+      "reference": "2023-04-01",
+      "sha256": "d1cfb6ca568c0cd8d6cd2ec762ab231ec300555566dc37d23d51382f10c93759",
+      "url": "https://www.bls.gov/news.release/archives/empsit_05052023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-06-02",
+      "reference": "2023-05-01",
+      "sha256": "dfca3112f87c3ddafa1b903b838011e4b0789c8d8090db6e16baf3e6339e8b99",
+      "url": "https://www.bls.gov/news.release/archives/empsit_06022023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-07-07",
+      "reference": "2023-06-01",
+      "sha256": "f97976ce0f0ad9e1a6a4270149fdb67a3f4b73b422d0c6472d4c6e4e2b94d354",
+      "url": "https://www.bls.gov/news.release/archives/empsit_07072023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-08-04",
+      "reference": "2023-07-01",
+      "sha256": "3f36c37de3015f6a2d49f1ebaee930f27fcef0bd7e28f54059766c014045be8f",
+      "url": "https://www.bls.gov/news.release/archives/empsit_08042023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-09-01",
+      "reference": "2023-08-01",
+      "sha256": "2618c7dfeecb4f31a8147532ed5020275cba443b4c3d039daca76587a54a0aa1",
+      "url": "https://www.bls.gov/news.release/archives/empsit_09012023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-10-06",
+      "reference": "2023-09-01",
+      "sha256": "68810d7e0a038fb97bc60f4ec7b1f822e2acd42d6186517ba9d540e22764fa99",
+      "url": "https://www.bls.gov/news.release/archives/empsit_10062023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-11-03",
+      "reference": "2023-10-01",
+      "sha256": "69edb797904369ece72dfab7e2d0378e432c79a6094db0c482ac0fa21a08775e",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11032023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2023-12-08",
+      "reference": "2023-11-01",
+      "sha256": "c9b06738e8ae1599bcf5787eaa95a6918357f4cd15c2d7468e31af98210a0a7c",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12082023.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-01-05",
+      "reference": "2023-12-01",
+      "sha256": "03f6989c9f2e874f40fa83eec3d3632e8702500367e39448ca43c91f48a9bdac",
+      "url": "https://www.bls.gov/news.release/archives/empsit_01052024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-02-02",
+      "reference": "2024-01-01",
+      "sha256": "404f294d0040b0d7dc54338d4d51fa4589921604087ab66b713884b37a93efb9",
+      "url": "https://www.bls.gov/news.release/archives/empsit_02022024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-03-08",
+      "reference": "2024-02-01",
+      "sha256": "bc0dbef20ea52026c6f87824b98910cadf2fca7ff896e6f878fb775957e7d8e9",
+      "url": "https://www.bls.gov/news.release/archives/empsit_03082024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-04-05",
+      "reference": "2024-03-01",
+      "sha256": "65cd5279f6dbf8dcf9f80595d9cc292a5b1194df2046ca47cc8a093e361ba122",
+      "url": "https://www.bls.gov/news.release/archives/empsit_04052024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-05-03",
+      "reference": "2024-04-01",
+      "sha256": "ca6702b3917834c550dd4e19b9b0dc06ee649074ac582dd94b51378f5959a0be",
+      "url": "https://www.bls.gov/news.release/archives/empsit_05032024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-06-07",
+      "reference": "2024-05-01",
+      "sha256": "7643fb172a0ca045224a41f4f6d8a24f2815cf5589e151a907d889d0ef329cf8",
+      "url": "https://www.bls.gov/news.release/archives/empsit_06072024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-07-05",
+      "reference": "2024-06-01",
+      "sha256": "741127f51b82032563c0344a274e048dbbcab8d136904be6f4e810f76ff69b51",
+      "url": "https://www.bls.gov/news.release/archives/empsit_07052024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-08-02",
+      "reference": "2024-07-01",
+      "sha256": "71a2c3159e0c63112e64032a2cfdedb3286c10b6d8ba0c3932cf17456c6a81f1",
+      "url": "https://www.bls.gov/news.release/archives/empsit_08022024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-09-06",
+      "reference": "2024-08-01",
+      "sha256": "a28f52593fd82c6d73ba18af91ccb45edc33a42a5c1346ef99ab0eb142e66a3b",
+      "url": "https://www.bls.gov/news.release/archives/empsit_09062024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-10-04",
+      "reference": "2024-09-01",
+      "sha256": "811f6d5fb21761f5155f5c0996c0ca43e1b2660517e143aaf223bac343d1fbb3",
+      "url": "https://www.bls.gov/news.release/archives/empsit_10042024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-11-01",
+      "reference": "2024-10-01",
+      "sha256": "e7be95481e46399288ded36f98c0232f065a5d4d906595f2ee504f971f569759",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11012024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2024-12-06",
+      "reference": "2024-11-01",
+      "sha256": "70945d6bede209f52cf6b1e6e8ae39af1afe4f826e4d792b167d94651fb18f19",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12062024.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-01-10",
+      "reference": "2024-12-01",
+      "sha256": "1cbd9f99a1a1261e2618a5344f6bfff06a5c1d440c770a9705c6a35246568858",
+      "url": "https://www.bls.gov/news.release/archives/empsit_01102025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-02-07",
+      "reference": "2025-01-01",
+      "sha256": "08c5a3fe5cf7b6f044a2e8b88d30501fb36b06dffc475579198ddda0ddbcc092",
+      "url": "https://www.bls.gov/news.release/archives/empsit_02072025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-03-07",
+      "reference": "2025-02-01",
+      "sha256": "4e36aa226137bd04c2dce7d6570186b7c4c135fa679a757ae5d4ee5c9cdd393a",
+      "url": "https://www.bls.gov/news.release/archives/empsit_03072025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-04-04",
+      "reference": "2025-03-01",
+      "sha256": "8013d0a806113e475e75d51eae86e58b72a566d7f1360786277886dcf506dbf6",
+      "url": "https://www.bls.gov/news.release/archives/empsit_04042025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-05-02",
+      "reference": "2025-04-01",
+      "sha256": "a4ceb56c71492f88337adf5b436dcff45a5644d0f15d246f2eb20729597bfeba",
+      "url": "https://www.bls.gov/news.release/archives/empsit_05022025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-06-06",
+      "reference": "2025-05-01",
+      "sha256": "c58aef44bdc1d7afd83ba885b63cf91275ac1e18e9c46cbada219d5953fb0710",
+      "url": "https://www.bls.gov/news.release/archives/empsit_06062025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-07-03",
+      "reference": "2025-06-01",
+      "sha256": "4cd115cc6964c51b195b457fb21fdad99857f9e6cb33672e04ec8e9f5e0c124e",
+      "url": "https://www.bls.gov/news.release/archives/empsit_07032025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-08-01",
+      "reference": "2025-07-01",
+      "sha256": "93e1e5a5505dbb2618991b447a1498455e3e8cbe74c5da81ae22a7eba29dfed4",
+      "url": "https://www.bls.gov/news.release/archives/empsit_08012025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-09-05",
+      "reference": "2025-08-01",
+      "sha256": "d0e14f1f9657d85f996f574aa8d33770142c189f8d82991f1d107bd004d4f64f",
+      "url": "https://www.bls.gov/news.release/archives/empsit_09052025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-11-20",
+      "reference": "2025-09-01",
+      "sha256": "9993831b9e83041aaa592b40d0d1384246bbc660eea91b18d7a3a6aeefa6ff6a",
+      "url": "https://www.bls.gov/news.release/archives/empsit_11202025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2025-12-16",
+      "reference": "2025-11-01",
+      "sha256": "028f57a15b95775109547f6e89769eced63c2e6000aa4ee01bec480d4879d31b",
+      "url": "https://www.bls.gov/news.release/archives/empsit_12162025.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2026-01-09",
+      "reference": "2025-12-01",
+      "sha256": "50165466fad055c056ed0b3a9f883af6e1a8061502e50fe4e1883113616dfb39",
+      "url": "https://www.bls.gov/news.release/archives/empsit_01092026.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2026-02-11",
+      "reference": "2026-01-01",
+      "sha256": "566fbdfa4a7a3a1ed5f177d8a50e3a6e7d2be1b5eeff3dc7e217cef7966f303f",
+      "url": "https://www.bls.gov/news.release/archives/empsit_02112026.htm"
+    },
+    {
+      "bls_minus_first_alfred": {},
+      "publication": "2026-03-06",
+      "reference": "2026-02-01",
+      "sha256": "e11b52e7b9b03f5208aefe2e3ca4813a51a1475ced4d3ce7c8721e20f78d1e9d",
+      "url": "https://www.bls.gov/news.release/archives/empsit_03062026.htm"
+    }
+  ]
+}

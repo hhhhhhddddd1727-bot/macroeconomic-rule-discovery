@@ -1,0 +1,59 @@
+"check","n","max_abs","tolerance","failures"
+"Revised US metrics expanding",18,5.10702591327572e-15,1e-09,0
+"Housing metrics with supplement expanding",15,2.30926389122033e-14,1e-09,0
+"Revised US metrics fixed",18,3.99680288865056e-15,1e-09,0
+"Housing metrics with supplement fixed",15,2.14273043752655e-14,1e-09,0
+"ALFRED claims metrics",18,3.10862446895044e-15,1e-09,0
+"Payroll MAE RMSE fixed",16,6.66133814775094e-15,1e-09,0
+"Payroll MAE RMSE recursive",16,5.32907051820075e-15,1e-09,0
+"Payroll MAE RMSE same_vintage_target",16,4.88498130835069e-15,1e-09,0
+"Unemployment to payroll rank correlations",6,4.9960036108132e-16,1e-09,0
+"Geographic metrics and n states",20,1.86517468137026e-14,1e-09,0
+"Geographic metrics and n divisions",20,1.55431223447522e-14,1e-09,0
+"Geographic metrics and n Northeast",20,6.66133814775094e-15,1e-09,0
+"Geographic metrics and n Midwest",20,1.17683640610267e-13,1e-09,0
+"Geographic metrics and n South",20,4.13002965160558e-14,1e-09,0
+"Geographic metrics and n West",20,7.7715611723761e-14,1e-09,0
+"Geographic metrics and n 81",20,8.88178419700125e-15,1e-09,0
+"Geographic metrics and n 82",20,1.19904086659517e-14,1e-09,0
+"Geographic metrics and n 83",20,1.02140518265514e-14,1e-09,0
+"Geographic metrics and n 84",20,1.90958360235527e-14,1e-09,0
+"Geographic metrics and n 85",20,3.99680288865056e-15,1e-09,0
+"Geographic metrics and n 86",20,3.5527136788005e-15,1e-09,0
+"Geographic metrics and n 87",20,8.43769498715119e-15,1e-09,0
+"Geographic metrics and n 88",20,4.44089209850063e-15,1e-09,0
+"Geographic metrics and n 89",20,2.39808173319034e-14,1e-09,0
+"WDI metrics full",8,1.66938196599631e-09,1e-06,0
+"IMF BIS metrics full",10,7.12015513215647e-09,1e-06,0
+"WDI metrics reserved",8,7.11585634860512e-09,1e-06,0
+"IMF BIS metrics reserved",10,3.82598175363569e-09,1e-06,0
+"WDI metrics early",8,8.02414135137042e-10,1e-06,0
+"IMF BIS metrics early",10,7.05498415243255e-09,1e-06,0
+"WDI coefficients",16,2.2124118087552e-07,1e-06,0
+"IMF BIS coefficients",17,1.02999466733422e-08,1e-06,0
+"OLS HAC: 90 coefficient records",450,4.90096851990529e-12,1e-08,0
+"VIF and condition numbers",44,4.70290473231216e-13,1e-08,0
+"ADF and KPSS statistics and orders",90,3.59889895662491e-12,1e-08,0
+"HAC Wald and Holm tests",24,2.0996537841711e-12,1e-08,0
+"Optional revised dates",300,0,1e-09,0
+"Optional revised outcomes",300,1.77635683940025e-15,1e-09,0
+"Optional revised forecasts",1800,1.82076576038526e-14,1e-09,0
+"Optional vintage dates",175,0,1e-09,0
+"Optional vintage outcomes",175,8.88178419700125e-16,1e-09,0
+"Optional vintage forecasts",1050,5.6843418860808e-14,1e-09,0
+"Optional housing dates",103,0,1e-09,0
+"Optional housing outcomes",103,4.2632564145606e-14,1e-09,0
+"Optional housing forecasts",515,1.17239551400417e-13,1e-09,0
+"Optional payroll dates",175,0,1e-09,0
+"Optional payroll outcomes",175,4.44089209850063e-14,1e-09,0
+"Optional payroll forecasts",1400,7.8159700933611e-14,1e-09,0
+"Optional state forecasts",7200,2.39808173319034e-13,1e-08,0
+"Optional state outcomes",1200,1.77635683940025e-15,1e-08,0
+"Optional division forecasts",2160,1.61648472385423e-13,1e-08,0
+"Optional division outcomes",360,1.77635683940025e-15,1e-08,0
+"Optional WDI forecasts",12400,4.34214605604666e-07,1e-06,0
+"Optional WDI outcomes",3100,4.9737991503207e-14,1e-08,0
+"Optional WDI holdout flags",3100,0,1e-08,0
+"Optional IMF_BIS forecasts",2240,1.30206073478689e-07,1e-06,0
+"Optional IMF_BIS outcomes",448,0,1e-08,0
+"Optional IMF_BIS holdout flags",448,0,1e-08,0

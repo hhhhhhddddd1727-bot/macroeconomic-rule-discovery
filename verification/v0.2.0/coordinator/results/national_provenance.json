@@ -1,0 +1,80 @@
+{
+  "CCSA": {
+    "original_html_sha256": "01bbe84e024b816150730cff10b305adc19d6e908ebd10ffd4e6225884514d5c",
+    "published_expected_sha_match": true,
+    "replay_csv_sha256": "5a53728e711b699ba0592e234c6294f0ce880b3edff0e22fdcaaea5f0a4cd1de",
+    "original_numeric_rows": 1000,
+    "replay_numeric_rows": 3126,
+    "common_numeric_rows": 1000,
+    "common_numeric_rows_equal": 1000,
+    "common_different_pre_2026_count": 0,
+    "first_different_pre_2026_dates": [],
+    "old_only": 0,
+    "replay_only": 2126
+  },
+  "COMPU1USA": {
+    "original_html_sha256": "8049ea5c10d4bbdd8ed576c7d040774ffcc3382b2c361ee4a1ed97213bd6c508",
+    "published_expected_sha_match": true,
+    "replay_csv_sha256": "90845c0034bf9fc296927c9dd24f6edd91f90c111b3878dcdd5665d7b4e1b1f2",
+    "original_numeric_rows": 706,
+    "replay_numeric_rows": 706,
+    "common_numeric_rows": 706,
+    "common_numeric_rows_equal": 706,
+    "common_different_pre_2026_count": 0,
+    "first_different_pre_2026_dates": [],
+    "old_only": 0,
+    "replay_only": 0
+  },
+  "HOUST1F": {
+    "original_html_sha256": "4103b1fdb4026eb5b599a5dd9a5588544ccb2f3c4053ebbc3088dc38847c3086",
+    "published_expected_sha_match": true,
+    "replay_csv_sha256": "c02e6ce31cd110073d363733d72f1fe4236a7f05aa2581919672cf150f19c2eb",
+    "original_numeric_rows": 814,
+    "replay_numeric_rows": 814,
+    "common_numeric_rows": 814,
+    "common_numeric_rows_equal": 814,
+    "common_different_pre_2026_count": 0,
+    "first_different_pre_2026_dates": [],
+    "old_only": 0,
+    "replay_only": 0
+  },
+  "ICSA": {
+    "original_html_sha256": "62b311593aaac3a550c1c9748bd18bff87423fa6bfe19a68f0ac3cc381c011aa",
+    "published_expected_sha_match": true,
+    "replay_csv_sha256": "5a53728e711b699ba0592e234c6294f0ce880b3edff0e22fdcaaea5f0a4cd1de",
+    "original_numeric_rows": 1000,
+    "replay_numeric_rows": 3127,
+    "common_numeric_rows": 1000,
+    "common_numeric_rows_equal": 1000,
+    "common_different_pre_2026_count": 0,
+    "first_different_pre_2026_dates": [],
+    "old_only": 0,
+    "replay_only": 2127
+  },
+  "UNDCON1USA": {
+    "original_html_sha256": "b63d8b4f76d0c6daab91d08f8e0311b221d109dc521e46d80378dda8eb2868c8",
+    "published_expected_sha_match": true,
+    "replay_csv_sha256": "c84deddbc2ba6b7e3e9bba070e68fd64117a0e6bc8dadd8693a162bb80d01a7a",
+    "original_numeric_rows": 682,
+    "replay_numeric_rows": 682,
+    "common_numeric_rows": 682,
+    "common_numeric_rows_equal": 682,
+    "common_different_pre_2026_count": 0,
+    "first_different_pre_2026_dates": [],
+    "old_only": 0,
+    "replay_only": 0
+  },
+  "UNRATE": {
+    "original_html_sha256": "361ab576de8d95c2af90f63df87fb658660b950532236bec0bda647e34477f29",
+    "published_expected_sha_match": true,
+    "replay_csv_sha256": "2e01edb288c3e74a52da35706133d763ec6b488b56d5edb51a0ef57fa01e7754",
+    "original_numeric_rows": 946,
+    "replay_numeric_rows": 946,
+    "common_numeric_rows": 946,
+    "common_numeric_rows_equal": 946,
+    "common_different_pre_2026_count": 0,
+    "first_different_pre_2026_dates": [],
+    "old_only": 0,
+    "replay_only": 0
+  }
+}

@@ -1,0 +1,11 @@
+# Confirmed packaging and schema defects in v0.2.0
+
+| Finding | Reproduction | Consequence | Audit treatment |
+|---|---|---|---|
+| WDI evaluator needs absent protocol checksum | After staging original WDI input, running src/extensions/alt/evaluate.py stops with FileNotFoundError: protocol.sha256. | Public command cannot reach estimation even with the correct economic inputs. | Staged the exact original archive's digest in a temporary clone; reproduction succeeded. |
+| WDI numerical audit needs absent implementation-fix checksum | src/extensions/alt/audit.py reads implementation_fix.sha256; it is not tracked. | Independent IRLS audit cannot validate its source-diff check from the release alone. | Staged the original previously retained sidecar; reconstructed predictions matched within 4.35e-7 pp. |
+| A does not create its native input folder | followup/phase2/collect_us.py writes under raw/ but does not create it. The folder is properly ignored by Git. | Its published simple command fails after download on a new checkout unless the raw folder is created. | Create followup/phase2/raw before invoking the collector. This does not alter model outputs. |
+| D forecasts CSV uses a colliding column name | followup/phase2/replay_d.py creates the predictor named gap, then stores the fitted momentum-plus-gap benchmark under the same column name. | The exported gap column is a **forecast**, not the raw 36-month gap. Model estimates use the predictor before it is overwritten. Published values are not numerically wrong, but the file may mislead downstream users. | Interpret the archived column as the comparator forecast and regenerate features through the release-date build for any predictor analysis. Preserve the original CSV. |
+| Initial national metadata change encodings | Original release stats hash six source HTML tables; the collector emits numeric CSVs and merges weekly claims. | The raw-file hashes differ across successful replays even when observations coincide. | These are not identical input byte streams. Original HTML hashes and common numeric records were separately verified. |
+
+Use the sidecars under this directory with the audit runner, not changes to the historical release. Hashes give evidence of matching local bytes; they do not establish outside preregistration or completeness of the immutable provider archive.

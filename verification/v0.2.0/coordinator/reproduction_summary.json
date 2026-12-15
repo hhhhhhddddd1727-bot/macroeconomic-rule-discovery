@@ -1,0 +1,12 @@
+{
+  "audited_commit": "ba8fc4830d88b2b956edf9c77605ab93212e6db0",
+  "audited_pdf_sha256": "73dd9edf663264c00448b14edd267bec78c3a6800f030a288c656ae7921aef48",
+  "python_report_objects": 12,
+  "python_numeric_keys_compared": 2608,
+  "python_numeric_keys_mismatched": 0,
+  "d_scored_origins": 67,
+  "d_mae_pp": 1.2030401026960815,
+  "no_change_mae_pp": 0.9814189465136641,
+  "d_accepted": false,
+  "public_release_modified": false
+}

@@ -1,0 +1,15 @@
+followup: R exit 0
+supplement: R exit 0
+international: R exit 0
+geography: R exit 0
+compare_followup: R exit 0
+compare_original: R exit 0
+verify: R exit 0
+R version 4.5.0 (2025-04-11) ; jsonlite 1.9.1 
+Comparison groups: 121 
+Deterministic fields including any available private comparators: 47504 
+Compared forecast cells (not distinct observations): 30763 
+Discrepancies over numerical tolerances: 0 
+A-D bootstrap pairs: 20 ; largest absolute endpoint difference: 0.005158345 
+Endpoint sign changes: 0 
+D passed 3 of 4 benchmark gates. Overall: FALSE 

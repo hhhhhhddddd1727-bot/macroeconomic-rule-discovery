@@ -1,0 +1,64 @@
+"check","n","max_abs","tolerance","failures"
+"D planning calendar",77,0,1e-09,0
+"D origin as-of dates",77,0,1e-09,0
+"D endpoint months",77,0,1e-09,0
+"D first joint dates",77,0,1e-09,0
+"D eligibility",77,0,1e-09,0
+"D scored months",67,0,1e-09,0
+"D scored endpoints",67,0,1e-09,0
+"D scored release dates",67,0,1e-09,0
+"D actual",67,4.88498130835069e-15,1e-09,0
+"D momentum shares and AR terms",603,2.1316282072803e-14,1e-09,0
+"D six forecast series",402,2.48689957516035e-14,1e-09,0
+"D optional archived training months",271,0,1e-09,0
+"D optional archived training inputs and outcome",2981,5.99520433297585e-15,1e-09,0
+"D OLS model coefficients",17,2.8421709430404e-14,1e-09,0
+"D HAC SE p and limits",16,5.30334109960506e-12,1e-09,0
+"D paper period metrics",54,1.77635683940025e-14,1e-09,0
+"D twenty gate components",20,0,1e-09,0
+"D acceptance",1,0,1e-09,0
+"B origins",114,0,1e-09,0
+"B endpoints",114,0,1e-09,0
+"B actual",114,4.9960036108132e-16,1e-09,0
+"C origins",114,0,1e-09,0
+"C endpoints",114,0,1e-09,0
+"C actual",114,4.9960036108132e-16,1e-09,0
+"B seven forecast series",798,1.19904086659517e-14,1e-09,0
+"C seven forecast series",798,7.32747196252603e-15,1e-09,0
+"A aggregate MAE RMSE",8,6.10622663543836e-16,1e-09,0
+"B aggregate metrics",21,4.88498130835069e-15,1e-09,0
+"C aggregate metrics",21,4.21884749357559e-15,1e-09,0
+"A coefficient and HAC",20,5.77315972805081e-14,1e-09,0
+"B coefficient and HAC",20,3.19300141882195e-13,1e-09,0
+"A paired mean vs gap",1,4.85722573273506e-17,1e-09,0
+"A paired mean vs zero",1,1.14491749414469e-16,1e-09,0
+"A paired mean vs drift",1,1.66533453693773e-16,1e-09,0
+"B paired mean vs B0",1,5.0935818063369e-16,1e-09,0
+"B HAC vs B0",3,6.85215773010839e-16,1e-09,0
+"B paired mean vs zero",1,3.05311331771918e-16,1e-09,0
+"B HAC vs zero",3,6.93889390390723e-16,1e-09,0
+"B paired mean vs drift",1,3.60822483003176e-16,1e-09,0
+"B HAC vs drift",3,4.71844785465692e-16,1e-09,0
+"B paired mean vs D",1,1.15879528195251e-15,1e-09,0
+"B HAC vs D",3,2.39044894989604e-15,1e-09,0
+"B paired mean vs AR6",1,2.41126563160776e-16,1e-09,0
+"B HAC vs AR6",3,3.46944695195361e-16,1e-09,0
+"B paired mean vs gap",1,1.31838984174237e-16,1e-09,0
+"B HAC vs gap",3,3.46944695195361e-16,1e-09,0
+"C paired mean vs EU",1,3.33066907387547e-16,1e-09,0
+"C HAC vs EU",3,8.88178419700125e-16,1e-09,0
+"C paired mean vs mix36",1,5.82867087928207e-16,1e-09,0
+"C HAC vs mix36",3,3.33066907387547e-16,1e-09,0
+"C paired mean vs zero",1,4.16333634234434e-17,1e-09,0
+"C HAC vs zero",3,7.24247051220317e-17,1e-09,0
+"C paired mean vs drift",1,5.27355936696949e-16,1e-09,0
+"C HAC vs drift",3,5.82867087928207e-16,1e-09,0
+"C paired mean vs gap",1,1.00613961606655e-16,1e-09,0
+"C HAC vs gap",3,1.38777878078145e-16,1e-09,0
+"C paired mean vs AR6",1,8.15320033709099e-17,1e-09,0
+"C HAC vs AR6",3,4.16333634234434e-17,1e-09,0
+"D paired mean vs zero",1,2.60902410786912e-15,1e-09,0
+"D paired mean vs drift",1,2.66453525910038e-15,1e-09,0
+"D paired mean vs momentum",1,2.66453525910038e-15,1e-09,0
+"D paired mean vs gap",1,2.22044604925031e-15,1e-09,0
+"D paired mean vs AR6",1,3.94129173741931e-15,1e-09,0

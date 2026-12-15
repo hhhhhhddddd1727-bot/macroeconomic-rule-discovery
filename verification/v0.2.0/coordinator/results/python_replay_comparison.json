@@ -1,0 +1,184 @@
+{
+  "revision": "ba8fc4830d88b2b956edf9c77605ab93212e6db0",
+  "status_note": "Supplied archival providers and original WDI sidecars used. This is execution of the published Python pipeline, not an independent language replication. Structural metadata changes reported separately from numerical mismatches.",
+  "results": {
+    "initial_US_national": {
+      "numeric_records": 213,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.labor_exploratory.subranges.Pre-COVID non-overlap.n",
+        236,
+        236
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [
+        "$.source_sha256.COMPU1USA",
+        "$.source_sha256.HOUST1F",
+        "$.source_sha256.UNDCON1USA",
+        "$.source_sha256.UNRATE"
+      ],
+      "missing_paths": [
+        "$.source_sha256.CCSA",
+        "$.source_sha256.ICSA"
+      ],
+      "extra_paths": [
+        "$.source_sha256.claims"
+      ]
+    },
+    "initial_US_real_time": {
+      "numeric_records": 61,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.subperiods.2022-01\u20132024-12.n",
+        36,
+        36
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "initial_US_state": {
+      "numeric_records": 740,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.primary.wins_vs_additive",
+        7,
+        7
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "initial_US_division": {
+      "numeric_records": 301,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.primary.n_train",
+        1886,
+        1886
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "initial_payroll": {
+      "numeric_records": 435,
+      "max_absolute_error_all_types_and_units": 0.0,
+      "largest_numeric_difference": [
+        0.0,
+        "$.unemployment_transfer_spearman.recent_claims",
+        0.32746081504702196,
+        0.32746081504702196
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "initial_WDI": {
+      "numeric_records": 192,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.training.years[1]",
+        2004,
+        2004
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "initial_IMF_BIS": {
+      "numeric_records": 91,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.training_n",
+        151,
+        151
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "followup_A": {
+      "numeric_records": 55,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.train_n",
+        151,
+        151
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "followup_B": {
+      "numeric_records": 187,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.training_n",
+        151,
+        151
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "followup_C": {
+      "numeric_records": 139,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.training_origins[2]",
+        151,
+        151
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "followup_D_main": {
+      "numeric_records": 90,
+      "max_absolute_error_all_types_and_units": 0.0,
+      "largest_numeric_difference": [
+        0.0,
+        "$.paired.no_change.mae_diff_d_minus_baseline",
+        0.22162115618241765,
+        0.22162115618241765
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    },
+    "followup_D_independent": {
+      "numeric_records": 104,
+      "max_absolute_error_all_types_and_units": 0,
+      "largest_numeric_difference": [
+        0,
+        "$.train_n",
+        271,
+        271
+      ],
+      "numeric_not_close_1e_9": [],
+      "other_value_changes_paths": [],
+      "missing_paths": [],
+      "extra_paths": []
+    }
+  }
+}

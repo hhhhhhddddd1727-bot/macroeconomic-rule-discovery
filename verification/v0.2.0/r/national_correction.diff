@@ -1,0 +1,41 @@
+--- history/national_initial.R.txt
++++ national.R
+@@ -8,11 +8,11 @@
+ }
+ # Rolling OLS uses the same direct horizon in every training row. All fits include
+ # an intercept. In ALFRED, archived evaluation rows enter only after their cutoff.
+-rollfit <- function(hist,target,forms) {
+-  z <- rbind(hist,target)
++rollfit <- function(hist,target,forms,bridge=hist[0,]) {
++  z <- rbind(hist,bridge,target)
+   stopifnot(all(complete.cases(z)), all(hist$end<=target$origin[1]),all(target$end>target$origin))
+   X <- lapply(forms,function(f) model.matrix(f,z))
+-  rows <- nrow(hist)+seq_len(nrow(target))
++  rows <- nrow(hist)+nrow(bridge)+seq_len(nrow(target))
+   A <- as.data.frame(lapply(X,function(x) vapply(rows,function(i) {
+     past <- z$end<=z$origin[i]
+     b <- lm.fit(x[past,,drop=FALSE],z$y[past])$coefficients
+@@ -21,9 +21,9 @@
+   data.frame(zero=0,A)
+ }
+ allmetrics <- list(); inference_results <- list(); matched <- list()
+-assess <- function(name,fit,test,forms,cand,rivals,periods,ks,seed=1352026,primary="expanding") {
++assess <- function(name,fit,test,forms,cand,rivals,periods,ks,seed=1352026,primary="expanding",bridge=fit[0,]) {
+   fixed <- fitall(fit,forms)
+-  x <- list(fixed=forecast(fixed,test),expanding=rollfit(fit,test,forms))
++  x <- list(fixed=forecast(fixed,test),expanding=rollfit(fit,test,forms,bridge))
+   for(method in names(x)) {
+     nm <- paste(name,method,sep="_")
+     allmetrics[[nm]] <<- data.frame(study=name,method=method,by_period(test$y,x[[method]],periods))
+@@ -95,8 +95,10 @@
+ split <- function(d) list(full=rep(TRUE,nrow(d)),pre2020=d$end<"2020-01",
+                           spanning=d$end>="2020-01"&d$origin<"2022-01",from2022=d$origin>="2022-01")
+ f <- subset(labor,end<="2000-01"); test <- subset(labor,origin>="2000-01")
++# Revised expanding histories must include Aug-Dec 1999 origins as their
++# endpoints mature. These rows are unavailable at the first fit, not forever.
+ revised <- assess("revised",f,test,variants,"interaction",c("additive","zero","AR6","concurrent"),
+-                  split(test),c(6,12,24))
++                  split(test),c(6,12,24),bridge=subset(labor,origin<"2000-01" & end>"2000-01"))
+ zs <- c("UNRATE","ICSA","CCSA","PAYEMS")
+ V <- lapply(setNames(zs,zs),function(id) read_periods(if(id=="PAYEMS")
+   datafile("teams","validation","data","PAYEMS_periods.zip") else rawfile("vintage_input",paste0(id,"_periods.zip"))))

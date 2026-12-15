@@ -1,0 +1,9 @@
+"study","method","period","model","n","MAE","RMSE","signed"
+"housing_supplement","expanding","full","zero",103,10.6391585760518,14.1597403589699,-0.737864077669903
+"housing_supplement","expanding","full","AR_starts",103,8.46512813965412,10.5571345866428,0.375778094878241
+"housing_supplement","expanding","full","joint",103,8.53634024273242,10.612374773903,-0.189360242513582
+"housing_supplement","expanding","full","mature",103,8.52047152677272,10.4679269969725,0.377842652046793
+"housing_supplement","fixed","full","zero",103,10.6391585760518,14.1597403589699,-0.737864077669903
+"housing_supplement","fixed","full","AR_starts",103,8.19054927672446,10.4983366768472,-0.215544219965899
+"housing_supplement","fixed","full","joint",103,8.74863917579095,11.0311451265054,-0.41237778448626
+"housing_supplement","fixed","full","mature",103,8.52959462343312,10.4041373826848,0.485777939054773

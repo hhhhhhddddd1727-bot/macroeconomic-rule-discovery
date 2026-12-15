@@ -1,0 +1,23 @@
+{
+  "n": 271,
+  "correlation_nested_shares": 0.9889092586137486,
+  "vif": {
+    "m": 1.2929812146561495,
+    "d_share": 55.478534226484136,
+    "l_share": 56.98120374793949
+  },
+  "train_momentum_range": [
+    -0.7648514011714038,
+    1.5315862291909372
+  ],
+  "test_momentum_range": [
+    -4.837965066274336,
+    11.168659985820605
+  ],
+  "n_test_momentum_outside": 13,
+  "residual_corr_lag1": 0.7391560935175876,
+  "max_train_leverage": 0.10505124279036804,
+  "max_test_leverage": 6.84068105034294,
+  "max_test_leverage_origin": "2020-04-01",
+  "test_leverage_above_training_max": 8
+}

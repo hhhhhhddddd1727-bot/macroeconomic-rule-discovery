@@ -1,0 +1,23 @@
+"series","sample","model","term","VIF","condition"
+"housing","initial","Mature pipeline","mature",1.01513060791527,1.13054343758267
+"housing","initial","Mature pipeline","starts",1.01513060791527,1.13054343758267
+"housing","initial","Total pipeline","stock",2.89058837628957,3.07515972526547
+"housing","initial","Total pipeline","starts",2.89058837628957,3.07515972526547
+"housing","strict","Mature pipeline","mature",1.01544847931644,1.13198654765669
+"housing","strict","Mature pipeline","starts",1.01544847931644,1.13198654765669
+"housing","strict","Total pipeline","stock",2.90923684665583,3.08739988138305
+"housing","strict","Total pipeline","starts",2.90923684665583,3.08739988138305
+"labor","initial","Signed pressure interaction","m",1.51745161243566,2.17962144105264
+"labor","initial","Signed pressure interaction","x",1.72895725941666,2.17962144105264
+"labor","initial","Signed pressure interaction","p",1.43436198528332,2.17962144105264
+"labor","initial","Signed pressure interaction","xp",1.10028086874196,2.17962144105264
+"labor","initial","Additive distinct windows","m",1.46301651480426,2.1758223743992
+"labor","initial","Additive distinct windows","x",1.72865697216298,2.1758223743992
+"labor","initial","Additive distinct windows","p",1.39870987434137,2.1758223743992
+"labor","strict","Signed pressure interaction","m",1.51773372917534,2.18059890024904
+"labor","strict","Signed pressure interaction","x",1.73007150957166,2.18059890024904
+"labor","strict","Signed pressure interaction","p",1.43578128386511,2.18059890024904
+"labor","strict","Signed pressure interaction","xp",1.10062503266481,2.18059890024904
+"labor","strict","Additive distinct windows","m",1.46351668227474,2.17693513640653
+"labor","strict","Additive distinct windows","x",1.7297984234991,2.17693513640653
+"labor","strict","Additive distinct windows","p",1.3996678304811,2.17693513640653

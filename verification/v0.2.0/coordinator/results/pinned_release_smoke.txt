@@ -1,0 +1,20 @@
+Python 3.12.16
+numpy 2.3.5 pandas 2.2.3 scipy 1.17.0
+ba8fc4830d88b2b956edf9c77605ab93212e6db0
+867460a32bca0c0585307fdb295e68c8873c0eaf
+0f74d30212e8c461b88c20a0e4b2eb230b74dd31
+Keep regenerated source snapshots outside the repository
+73dd9edf663264c00448b14edd267bec78c3a6800f030a288c656ae7921aef48  paper/research-paper.pdf
+test_coefficients_and_matching_archives (test_duration_followup.DurationRelease.test_coefficients_and_matching_archives) ... ok
+test_holdout_protocol_hash_and_sample (test_duration_followup.DurationRelease.test_holdout_protocol_hash_and_sample) ... ok
+test_published_vintage_errors (test_duration_followup.DurationRelease.test_published_vintage_errors) ... ok
+test_archived_results_cover_preregistered_windows (test_experiment_invariants.ExperimentInvariants.test_archived_results_cover_preregistered_windows) ... ok
+test_loss_metric_and_block_reproducibility (test_experiment_invariants.ExperimentInvariants.test_loss_metric_and_block_reproducibility) ... ok
+test_no_positive_claim_against_baselines (test_experiment_invariants.ExperimentInvariants.test_no_positive_claim_against_baselines) ... ok
+test_stock_flow_formula_is_conditional (test_experiment_invariants.ExperimentInvariants.test_stock_flow_formula_is_conditional) ... ok
+test_unseen_geographies_disjoint (test_experiment_invariants.ExperimentInvariants.test_unseen_geographies_disjoint) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.087s
+
+OK
