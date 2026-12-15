@@ -1,6 +1,6 @@
 # A Benchmark Test of Four Simple Macroeconomic Forecasting Rules
 
-**Research release v0.1.0. No result constitutes an established new rule or policy prescription.**
+**Research release v0.1.1. No result constitutes an established new rule or policy prescription.**
 
 We test unemployment-insurance claims pressure, age-adjusted housing construction inventory, a reserve-cover squeeze, and private credit-service crowding against interpretable alternatives. See the [paper](paper/research-paper.pdf), [editable manuscript](paper/manuscript/manuscript.md), and [hypothesis registry](experiments/hypotheses.csv).
 
@@ -41,4 +41,4 @@ On Windows, pass the local DejaVu font path via --fontdir and put Pandoc on PATH
 
 [Data registry](data/sources.csv) · [provider terms](data/README.md) · [literature search](paper/manuscript/search_log.md) · [independent AI review](peer_review/PEER_REVIEW.md) · [results](results/metrics/) · [CI workflow](.github/workflows/verify.yml)
 
-ALFRED results account for observed data availability and can differ from revised-data comparisons. BLS state LAUS estimates use claims; divisions do not use claims directly, but geographic revisions share information and economic shocks. International historical series do not reconstruct first-release data. The number of observations is not the number of independent business cycles. No candidate met the acceptance conditions, and no main result was rewritten to fit a used holdout. Project credit: Macroeconomic Rule Discovery research project. The manuscript discloses the AI-assisted work; this study has not undergone human peer review. See [publication rights](paper/RIGHTS.md).
+ALFRED results account for observed data availability and can differ from revised-data comparisons. BLS state LAUS estimates use claims; divisions do not use claims directly, but geographic revisions share information and economic shocks. International historical series do not reconstruct first-release data. The number of observations is not the number of independent business cycles. No candidate met the acceptance conditions, and no main result was rewritten to fit a used holdout. **Project creator and lead: Alex Chen.** The paper is credited to the Macroeconomic Rule Discovery research project. The manuscript discloses the AI-assisted work; this study has not undergone human peer review. See [publication rights](paper/RIGHTS.md).

@@ -78,7 +78,7 @@ def meta(n):
  if v['t']=='MetaBlocks':return ' '.join(inline(b['c']) for b in j)
  raise ValueError(n)
 story=[HRFlowable(width='100%',thickness=4,color=navy,spaceAfter=16),
-       p(meta('title'),'title'),p(meta('subtitle'),'subtitle'),p(meta('author')+' &nbsp;|&nbsp; '+meta('date'),'meta')]
+       p(meta('title'),'title'),p(meta('subtitle'),'subtitle'),p(meta('projectlead')+' &nbsp;|&nbsp; '+meta('date'),'meta')]
 abs_tbl=Table([[p('<b>ABSTRACT</b><br/>'+meta('abstract'),'abstract')]],colWidths=[W])
 abs_tbl.setStyle(TableStyle([('BACKGROUND',(0,0),(-1,-1),pale),('LINEBEFORE',(0,0),(0,-1),3,navy),
  ('LEFTPADDING',(0,0),(-1,-1),14),('RIGHTPADDING',(0,0),(-1,-1),14),('TOPPADDING',(0,0),(-1,-1),11),('BOTTOMPADDING',(0,0),(-1,-1),11)]))
@@ -121,7 +121,7 @@ def layout(canv,doc):
  canv.saveState();w,h=letter
  canv.setStrokeColor(line);canv.line(63,48,w-63,48)
  canv.setFont('Sans',7.3);canv.setFillColor(muted)
- canv.drawString(63,33,'MACROECONOMIC RULE DISCOVERY   /   RESEARCH RELEASE V0.1.0')
+ canv.drawString(63,33,'MACROECONOMIC RULE DISCOVERY   /   RESEARCH RELEASE V0.1.1')
  canv.drawRightString(w-63,33,str(doc.page))
  canv.restoreState()
 target=args.output.resolve();target.parent.mkdir(parents=True,exist_ok=True)
