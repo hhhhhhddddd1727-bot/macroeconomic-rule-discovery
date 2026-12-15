@@ -1,0 +1,70 @@
+{
+  "2020": {
+    "n": 12,
+    "first": "2020-01-01",
+    "last": "2020-12-01",
+    "pairs": {
+      "no_change": {
+        "gain_pct": -46.56612489716328,
+        "d_minus_base_mae": 1.7175708331542134,
+        "block_interval95": null
+      },
+      "momentum": {
+        "gain_pct": 11.323463065765694,
+        "d_minus_base_mae": -0.6903172198921199,
+        "block_interval95": null
+      },
+      "gap": {
+        "gain_pct": 9.587591631007186,
+        "d_minus_base_mae": -0.5732705781347535,
+        "block_interval95": null
+      },
+      "AR6": {
+        "gain_pct": 13.75313541444575,
+        "d_minus_base_mae": -0.8620581594570922,
+        "block_interval95": null
+      }
+    },
+    "interval_note": "No interval for only one block."
+  },
+  "2021_onward": {
+    "n": 55,
+    "first": "2021-01-01",
+    "last": "2025-08-01",
+    "pairs": {
+      "no_change": {
+        "gain_pct": 26.809058891767656,
+        "d_minus_base_mae": -0.10476786424779236,
+        "block_interval95": [
+          -0.3436422266259998,
+          0.06298055727775624
+        ]
+      },
+      "momentum": {
+        "gain_pct": 13.077841894777853,
+        "d_minus_base_mae": -0.04303377408179771,
+        "block_interval95": [
+          -0.09320455453325957,
+          -0.004906009176501909
+        ]
+      },
+      "gap": {
+        "gain_pct": 14.657909526924485,
+        "d_minus_base_mae": -0.0491261368130243,
+        "block_interval95": [
+          -0.10192810850539082,
+          -0.00955213306588836
+        ]
+      },
+      "AR6": {
+        "gain_pct": 15.586016373182588,
+        "d_minus_base_mae": -0.05281102366629131,
+        "block_interval95": [
+          -0.09147580582768734,
+          -0.01658817030166479
+        ]
+      }
+    },
+    "interval_note": "Descriptive 12-observation block interval."
+  }
+}

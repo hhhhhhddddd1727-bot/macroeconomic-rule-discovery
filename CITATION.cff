@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite this research release."
-title: "A Benchmark Test of Four Simple Macroeconomic Forecasting Rules"
+title: "Simple Macroeconomic Forecasting Rules: A Benchmark Study"
 type: software
 authors:
   - name: "Macroeconomic Rule Discovery research project"
-version: "0.1.1"
+version: "0.2.0"

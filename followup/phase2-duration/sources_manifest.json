@@ -1,0 +1,54 @@
+[
+  {
+    "code": "UNEMPLOY",
+    "description": "Unemployed persons",
+    "provider": "U.S. Bureau of Labor Statistics, Current Population Survey via FRED",
+    "units": "thousands, seasonally adjusted",
+    "frequency": "monthly",
+    "start": "1994-01-01",
+    "end": "2019-12-01",
+    "rows": 312,
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNEMPLOY&cosd=1994-01-01&coed=2019-12-01",
+    "retrieved_utc": "2026-12-15T06:25:38.916903+00:00",
+    "sha256": "b58f8970721b46f6086bd542b8ca536e35ce5b801f0828641c538b337e17c5b5"
+  },
+  {
+    "code": "CLF16OV",
+    "description": "Civilian labor force",
+    "provider": "U.S. Bureau of Labor Statistics, Current Population Survey via FRED",
+    "units": "thousands, seasonally adjusted",
+    "frequency": "monthly",
+    "start": "1994-01-01",
+    "end": "2019-12-01",
+    "rows": 312,
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLF16OV&cosd=1994-01-01&coed=2019-12-01",
+    "retrieved_utc": "2026-12-15T06:25:52.127273+00:00",
+    "sha256": "c265873eed404372d15fdf6b2d7e9121898f2baca45c767f450633c90de4e1f7"
+  },
+  {
+    "code": "UEMP15OV",
+    "description": "Unemployed, 15 weeks and over",
+    "provider": "U.S. Bureau of Labor Statistics, Current Population Survey via FRED",
+    "units": "thousands, seasonally adjusted",
+    "frequency": "monthly",
+    "start": "1994-01-01",
+    "end": "2019-12-01",
+    "rows": 312,
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UEMP15OV&cosd=1994-01-01&coed=2019-12-01",
+    "retrieved_utc": "2026-12-15T06:26:05.062385+00:00",
+    "sha256": "a79e34cf4f2bd870f2ff9146210404519638d12f5a8207114c488be7c51af28f"
+  },
+  {
+    "code": "UEMP27OV",
+    "description": "Unemployed, 27 weeks and over",
+    "provider": "U.S. Bureau of Labor Statistics, Current Population Survey via FRED",
+    "units": "thousands, seasonally adjusted",
+    "frequency": "monthly",
+    "start": "1994-01-01",
+    "end": "2019-12-01",
+    "rows": 312,
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UEMP27OV&cosd=1994-01-01&coed=2019-12-01",
+    "retrieved_utc": "2026-12-15T06:26:18.978806+00:00",
+    "sha256": "9cf27a5329de17496ce4e1a41ed46ba0cfd2a4ba2dfb4236a6b7a0a8630c88e3"
+  }
+]

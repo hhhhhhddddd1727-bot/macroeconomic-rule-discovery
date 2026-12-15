@@ -1,8 +1,8 @@
-# A Benchmark Test of Four Simple Macroeconomic Forecasting Rules
+# Simple Macroeconomic Forecasting Rules: A Benchmark Study
 
-**Research release v0.1.1. No result constitutes an established new rule or policy prescription.**
+**Research release v0.2.0. No result constitutes an established new rule or policy prescription.**
 
-We test unemployment-insurance claims pressure, age-adjusted housing construction inventory, a reserve-cover squeeze, and private credit-service crowding against interpretable alternatives. See the [paper](paper/research-paper.pdf), [editable manuscript](paper/manuscript/manuscript.md), and [hypothesis registry](experiments/hypotheses.csv).
+We test unemployment-insurance claims pressure, age-adjusted housing construction inventory, a reserve-cover squeeze, and private credit-service crowding against interpretable alternatives. See the [paper](paper/research-paper.pdf), [editable manuscript](paper/manuscript/manuscript.md), and [hypothesis registry](experiments/hypotheses.csv). The paper is typeset as a formal LaTeX article; its [editable LaTeX source](paper/manuscript/main.tex) is also available.
 
 | Test | Main validation comparison | Decision |
 | --- | --- | --- |
@@ -16,19 +16,34 @@ We test unemployment-insurance claims pressure, age-adjusted housing constructio
 
 The labor candidate forecasts the six-month change in unemployment as a constant plus recent unemployment momentum, intake growth, prior claims-load growth, and their interaction. The exact windows, equations, comparison models, estimates, and uncertainty are in the paper. Prior research already studies all four economic mechanisms. The contribution is benchmarking specific forecast forms, not proving priority or causation.
 
+## New: unemployment duration and participation
+
+The follow-up used official BLS labor-force and unemployment-duration data, with a separate historical evaluation using ALFRED release-date vintages. All errors below are mean absolute errors in percentage points.
+
+| Follow-up test | Candidate | Comparator | Decision |
+| --- | ---: | ---: | --- |
+| A. Temporary-layoff composition, 114 development origins | 0.345 | 0.323, matched aggregate | Rejected; predicted sign failed |
+| B. Duration carryover, 114 development origins | 0.284 | 0.285, excluding extra ratio | Rejected; 0.41% gain and wrong sign |
+| C. Three-state labor-force flows, 114 development origins | 0.293 | 0.282, direct AR(6) | Improved on the restricted two-state forecast, not AR(6) |
+| D. Current duration shares, 67 release-date origins | 1.203 | 0.981, no change | Failed the predeclared overall gate |
+
+D beat three fitted controls by 10.6–14.1% on MAE. Its 2021-onward advantage against no change was concentrated in the 2021 rebound; no change beat D again over 2022–August 2025. The paired full-test interval against no change was −0.256 to +0.902 percentage points. No new rule qualified.
+
+[Follow-up methods and reproduction](followup/README.md) · [Frozen vintage protocol](followup/phase2/D_VALIDATION_FROZEN.md) · [Full precision forecast statistics](followup/phase2-vintage-d/results.json) · [Coefficient estimates and HAC intervals](followup/phase2-vintage-d/training_inference.json)
+
 ## Reproduce the U.S. experiments
 
-Requires Python 3.12, Pandoc and DejaVu TrueType fonts. Retrieve official sources into the Git-ignored data/raw directory. Later downloads can differ from the dated snapshots; check data hashes and units before comparing results. No credentials or original downloads are tracked.
+Requires Python 3.12. Rebuilding the formal PDF also requires Pandoc and a LaTeX distribution with Latin Modern. Retrieve official sources into the Git-ignored data/raw directory. Later downloads can differ from the dated snapshots; check data hashes and units before comparing results. No credentials or original downloads are tracked.
 
     python -m pip install -r requirements.txt
     python src/collect_data.py --scope all
     python src/run_experiments.py --scope all
     python peer_review/audit.py build/reproduction
     python src/make_figures.py --derived build/reproduction
-    python src/build_paper.py --output build/reproduction-paper.pdf
+    bash src/build_formal_paper.sh
     python -m unittest discover -s tests -v
 
-On Windows, pass the local DejaVu font path via --fontdir and put Pandoc on PATH. The run script falls back to copying when directory symlinks are unavailable. Start with a fresh build folder if using different input snapshots.
+On Windows, use a Bash environment for the paper build and put Pandoc and pdfLaTeX on PATH. The run script falls back to copying when directory symlinks are unavailable. Start with a fresh build folder if using different input snapshots.
 
 ## Extensions
 

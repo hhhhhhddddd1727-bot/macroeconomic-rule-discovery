@@ -1,0 +1,569 @@
+[
+  {
+    "origin": "2020-01",
+    "forecast_information_cutoff": "2020-02-15",
+    "endpoint": "2020-07",
+    "target_information_date": "2020-08-07",
+    "excluded": []
+  },
+  {
+    "origin": "2020-02",
+    "forecast_information_cutoff": "2020-03-15",
+    "endpoint": "2020-08",
+    "target_information_date": "2020-09-04",
+    "excluded": []
+  },
+  {
+    "origin": "2020-03",
+    "forecast_information_cutoff": "2020-04-15",
+    "endpoint": "2020-09",
+    "target_information_date": "2020-10-02",
+    "excluded": []
+  },
+  {
+    "origin": "2020-04",
+    "forecast_information_cutoff": "2020-05-15",
+    "endpoint": "2020-10",
+    "target_information_date": "2020-11-06",
+    "excluded": []
+  },
+  {
+    "origin": "2020-05",
+    "forecast_information_cutoff": "2020-06-15",
+    "endpoint": "2020-11",
+    "target_information_date": "2020-12-04",
+    "excluded": []
+  },
+  {
+    "origin": "2020-06",
+    "forecast_information_cutoff": "2020-07-15",
+    "endpoint": "2020-12",
+    "target_information_date": "2021-01-08",
+    "excluded": []
+  },
+  {
+    "origin": "2020-07",
+    "forecast_information_cutoff": "2020-08-15",
+    "endpoint": "2021-01",
+    "target_information_date": "2021-02-05",
+    "excluded": []
+  },
+  {
+    "origin": "2020-08",
+    "forecast_information_cutoff": "2020-09-15",
+    "endpoint": "2021-02",
+    "target_information_date": "2021-03-05",
+    "excluded": []
+  },
+  {
+    "origin": "2020-09",
+    "forecast_information_cutoff": "2020-10-15",
+    "endpoint": "2021-03",
+    "target_information_date": "2021-04-02",
+    "excluded": []
+  },
+  {
+    "origin": "2020-10",
+    "forecast_information_cutoff": "2020-11-15",
+    "endpoint": "2021-04",
+    "target_information_date": "2021-05-07",
+    "excluded": []
+  },
+  {
+    "origin": "2020-11",
+    "forecast_information_cutoff": "2020-12-15",
+    "endpoint": "2021-05",
+    "target_information_date": "2021-06-04",
+    "excluded": []
+  },
+  {
+    "origin": "2020-12",
+    "forecast_information_cutoff": "2021-01-15",
+    "endpoint": "2021-06",
+    "target_information_date": "2021-07-02",
+    "excluded": []
+  },
+  {
+    "origin": "2021-01",
+    "forecast_information_cutoff": "2021-02-15",
+    "endpoint": "2021-07",
+    "target_information_date": "2021-08-06",
+    "excluded": []
+  },
+  {
+    "origin": "2021-02",
+    "forecast_information_cutoff": "2021-03-15",
+    "endpoint": "2021-08",
+    "target_information_date": "2021-09-03",
+    "excluded": []
+  },
+  {
+    "origin": "2021-03",
+    "forecast_information_cutoff": "2021-04-15",
+    "endpoint": "2021-09",
+    "target_information_date": "2021-10-08",
+    "excluded": []
+  },
+  {
+    "origin": "2021-04",
+    "forecast_information_cutoff": "2021-05-15",
+    "endpoint": "2021-10",
+    "target_information_date": "2021-11-05",
+    "excluded": []
+  },
+  {
+    "origin": "2021-05",
+    "forecast_information_cutoff": "2021-06-15",
+    "endpoint": "2021-11",
+    "target_information_date": "2021-12-03",
+    "excluded": []
+  },
+  {
+    "origin": "2021-06",
+    "forecast_information_cutoff": "2021-07-15",
+    "endpoint": "2021-12",
+    "target_information_date": "2022-01-07",
+    "excluded": []
+  },
+  {
+    "origin": "2021-07",
+    "forecast_information_cutoff": "2021-08-15",
+    "endpoint": "2022-01",
+    "target_information_date": "2022-02-04",
+    "excluded": []
+  },
+  {
+    "origin": "2021-08",
+    "forecast_information_cutoff": "2021-09-15",
+    "endpoint": "2022-02",
+    "target_information_date": "2022-03-04",
+    "excluded": []
+  },
+  {
+    "origin": "2021-09",
+    "forecast_information_cutoff": "2021-10-15",
+    "endpoint": "2022-03",
+    "target_information_date": "2022-04-01",
+    "excluded": []
+  },
+  {
+    "origin": "2021-10",
+    "forecast_information_cutoff": "2021-11-15",
+    "endpoint": "2022-04",
+    "target_information_date": "2022-05-06",
+    "excluded": []
+  },
+  {
+    "origin": "2021-11",
+    "forecast_information_cutoff": "2021-12-15",
+    "endpoint": "2022-05",
+    "target_information_date": "2022-06-03",
+    "excluded": []
+  },
+  {
+    "origin": "2021-12",
+    "forecast_information_cutoff": "2022-01-15",
+    "endpoint": "2022-06",
+    "target_information_date": "2022-07-08",
+    "excluded": []
+  },
+  {
+    "origin": "2022-01",
+    "forecast_information_cutoff": "2022-02-15",
+    "endpoint": "2022-07",
+    "target_information_date": "2022-08-05",
+    "excluded": []
+  },
+  {
+    "origin": "2022-02",
+    "forecast_information_cutoff": "2022-03-15",
+    "endpoint": "2022-08",
+    "target_information_date": "2022-09-02",
+    "excluded": []
+  },
+  {
+    "origin": "2022-03",
+    "forecast_information_cutoff": "2022-04-15",
+    "endpoint": "2022-09",
+    "target_information_date": "2022-10-07",
+    "excluded": []
+  },
+  {
+    "origin": "2022-04",
+    "forecast_information_cutoff": "2022-05-15",
+    "endpoint": "2022-10",
+    "target_information_date": "2022-11-04",
+    "excluded": []
+  },
+  {
+    "origin": "2022-05",
+    "forecast_information_cutoff": "2022-06-15",
+    "endpoint": "2022-11",
+    "target_information_date": "2022-12-02",
+    "excluded": []
+  },
+  {
+    "origin": "2022-06",
+    "forecast_information_cutoff": "2022-07-15",
+    "endpoint": "2022-12",
+    "target_information_date": "2023-01-06",
+    "excluded": []
+  },
+  {
+    "origin": "2022-07",
+    "forecast_information_cutoff": "2022-08-15",
+    "endpoint": "2023-01",
+    "target_information_date": "2023-02-03",
+    "excluded": []
+  },
+  {
+    "origin": "2022-08",
+    "forecast_information_cutoff": "2022-09-15",
+    "endpoint": "2023-02",
+    "target_information_date": "2023-03-10",
+    "excluded": []
+  },
+  {
+    "origin": "2022-09",
+    "forecast_information_cutoff": "2022-10-15",
+    "endpoint": "2023-03",
+    "target_information_date": "2023-04-07",
+    "excluded": []
+  },
+  {
+    "origin": "2022-10",
+    "forecast_information_cutoff": "2022-11-15",
+    "endpoint": "2023-04",
+    "target_information_date": "2023-05-05",
+    "excluded": []
+  },
+  {
+    "origin": "2022-11",
+    "forecast_information_cutoff": "2022-12-15",
+    "endpoint": "2023-05",
+    "target_information_date": "2023-06-02",
+    "excluded": []
+  },
+  {
+    "origin": "2022-12",
+    "forecast_information_cutoff": "2023-01-15",
+    "endpoint": "2023-06",
+    "target_information_date": "2023-07-07",
+    "excluded": []
+  },
+  {
+    "origin": "2023-01",
+    "forecast_information_cutoff": "2023-02-15",
+    "endpoint": "2023-07",
+    "target_information_date": "2023-08-04",
+    "excluded": []
+  },
+  {
+    "origin": "2023-02",
+    "forecast_information_cutoff": "2023-03-15",
+    "endpoint": "2023-08",
+    "target_information_date": "2023-09-01",
+    "excluded": []
+  },
+  {
+    "origin": "2023-03",
+    "forecast_information_cutoff": "2023-04-15",
+    "endpoint": "2023-09",
+    "target_information_date": "2023-10-06",
+    "excluded": []
+  },
+  {
+    "origin": "2023-04",
+    "forecast_information_cutoff": "2023-05-15",
+    "endpoint": "2023-10",
+    "target_information_date": "2023-11-03",
+    "excluded": []
+  },
+  {
+    "origin": "2023-05",
+    "forecast_information_cutoff": "2023-06-15",
+    "endpoint": "2023-11",
+    "target_information_date": "2023-12-08",
+    "excluded": []
+  },
+  {
+    "origin": "2023-06",
+    "forecast_information_cutoff": "2023-07-15",
+    "endpoint": "2023-12",
+    "target_information_date": "2024-01-05",
+    "excluded": []
+  },
+  {
+    "origin": "2023-07",
+    "forecast_information_cutoff": "2023-08-15",
+    "endpoint": "2024-01",
+    "target_information_date": "2024-02-02",
+    "excluded": []
+  },
+  {
+    "origin": "2023-08",
+    "forecast_information_cutoff": "2023-09-15",
+    "endpoint": "2024-02",
+    "target_information_date": "2024-03-08",
+    "excluded": []
+  },
+  {
+    "origin": "2023-09",
+    "forecast_information_cutoff": "2023-10-15",
+    "endpoint": "2024-03",
+    "target_information_date": "2024-04-05",
+    "excluded": []
+  },
+  {
+    "origin": "2023-10",
+    "forecast_information_cutoff": "2023-11-15",
+    "endpoint": "2024-04",
+    "target_information_date": "2024-05-03",
+    "excluded": []
+  },
+  {
+    "origin": "2023-11",
+    "forecast_information_cutoff": "2023-12-15",
+    "endpoint": "2024-05",
+    "target_information_date": "2024-06-07",
+    "excluded": []
+  },
+  {
+    "origin": "2023-12",
+    "forecast_information_cutoff": "2024-01-15",
+    "endpoint": "2024-06",
+    "target_information_date": "2024-07-05",
+    "excluded": []
+  },
+  {
+    "origin": "2024-01",
+    "forecast_information_cutoff": "2024-02-15",
+    "endpoint": "2024-07",
+    "target_information_date": "2024-08-02",
+    "excluded": []
+  },
+  {
+    "origin": "2024-02",
+    "forecast_information_cutoff": "2024-03-15",
+    "endpoint": "2024-08",
+    "target_information_date": "2024-09-06",
+    "excluded": []
+  },
+  {
+    "origin": "2024-03",
+    "forecast_information_cutoff": "2024-04-15",
+    "endpoint": "2024-09",
+    "target_information_date": "2024-10-04",
+    "excluded": []
+  },
+  {
+    "origin": "2024-04",
+    "forecast_information_cutoff": "2024-05-15",
+    "endpoint": "2024-10",
+    "target_information_date": "2024-11-01",
+    "excluded": []
+  },
+  {
+    "origin": "2024-05",
+    "forecast_information_cutoff": "2024-06-15",
+    "endpoint": "2024-11",
+    "target_information_date": "2024-12-06",
+    "excluded": []
+  },
+  {
+    "origin": "2024-06",
+    "forecast_information_cutoff": "2024-07-15",
+    "endpoint": "2024-12",
+    "target_information_date": "2025-01-10",
+    "excluded": []
+  },
+  {
+    "origin": "2024-07",
+    "forecast_information_cutoff": "2024-08-15",
+    "endpoint": "2025-01",
+    "target_information_date": "2025-02-07",
+    "excluded": []
+  },
+  {
+    "origin": "2024-08",
+    "forecast_information_cutoff": "2024-09-15",
+    "endpoint": "2025-02",
+    "target_information_date": "2025-03-07",
+    "excluded": []
+  },
+  {
+    "origin": "2024-09",
+    "forecast_information_cutoff": "2024-10-15",
+    "endpoint": "2025-03",
+    "target_information_date": "2025-04-04",
+    "excluded": []
+  },
+  {
+    "origin": "2024-10",
+    "forecast_information_cutoff": "2024-11-15",
+    "endpoint": "2025-04",
+    "target_information_date": "2025-05-02",
+    "excluded": []
+  },
+  {
+    "origin": "2024-11",
+    "forecast_information_cutoff": "2024-12-15",
+    "endpoint": "2025-05",
+    "target_information_date": "2025-06-06",
+    "excluded": []
+  },
+  {
+    "origin": "2024-12",
+    "forecast_information_cutoff": "2025-01-15",
+    "endpoint": "2025-06",
+    "target_information_date": "2025-07-03",
+    "excluded": []
+  },
+  {
+    "origin": "2025-01",
+    "forecast_information_cutoff": "2025-02-15",
+    "endpoint": "2025-07",
+    "target_information_date": "2025-08-01",
+    "excluded": []
+  },
+  {
+    "origin": "2025-02",
+    "forecast_information_cutoff": "2025-03-15",
+    "endpoint": "2025-08",
+    "target_information_date": "2025-09-05",
+    "excluded": []
+  },
+  {
+    "origin": "2025-03",
+    "forecast_information_cutoff": "2025-04-15",
+    "endpoint": "2025-09",
+    "target_information_date": "2025-11-20",
+    "excluded": []
+  },
+  {
+    "origin": "2025-04",
+    "forecast_information_cutoff": "2025-05-15",
+    "endpoint": "2025-10",
+    "target_information_date": null,
+    "excluded": [
+      "No numerical U/F target at 2025-10"
+    ]
+  },
+  {
+    "origin": "2025-05",
+    "forecast_information_cutoff": "2025-06-15",
+    "endpoint": "2025-11",
+    "target_information_date": "2025-12-16",
+    "excluded": []
+  },
+  {
+    "origin": "2025-06",
+    "forecast_information_cutoff": "2025-07-15",
+    "endpoint": "2025-12",
+    "target_information_date": "2026-01-09",
+    "excluded": []
+  },
+  {
+    "origin": "2025-07",
+    "forecast_information_cutoff": "2025-08-15",
+    "endpoint": "2026-01",
+    "target_information_date": "2026-02-11",
+    "excluded": []
+  },
+  {
+    "origin": "2025-08",
+    "forecast_information_cutoff": "2025-09-15",
+    "endpoint": "2026-02",
+    "target_information_date": "2026-03-06",
+    "excluded": []
+  },
+  {
+    "origin": "2025-09",
+    "forecast_information_cutoff": "2025-10-15",
+    "endpoint": "2026-03",
+    "target_information_date": "2026-04-03",
+    "excluded": [
+      "UEMP15OV unavailable at origin cutoff",
+      "UEMP27OV unavailable at origin cutoff",
+      "No numerical U/F pair for required lookback 2025-09 at 2025-10-15"
+    ]
+  },
+  {
+    "origin": "2025-10",
+    "forecast_information_cutoff": "2025-11-15",
+    "endpoint": "2026-04",
+    "target_information_date": "2026-05-08",
+    "excluded": [
+      "UEMP15OV unavailable at origin cutoff",
+      "UEMP27OV unavailable at origin cutoff",
+      "No numerical U/F pair for required lookback 2025-10 at 2025-11-15",
+      "No numerical U/F pair for required lookback 2025-09 at 2025-11-15"
+    ]
+  },
+  {
+    "origin": "2025-11",
+    "forecast_information_cutoff": "2025-12-15",
+    "endpoint": "2026-05",
+    "target_information_date": "2026-06-05",
+    "excluded": [
+      "UEMP15OV unavailable at origin cutoff",
+      "UEMP27OV unavailable at origin cutoff",
+      "No numerical U/F pair for required lookback 2025-11 at 2025-12-15",
+      "No numerical U/F pair for required lookback 2025-10 at 2025-12-15"
+    ]
+  },
+  {
+    "origin": "2025-12",
+    "forecast_information_cutoff": "2026-01-15",
+    "endpoint": "2026-06",
+    "target_information_date": "2026-07-02",
+    "excluded": [
+      "No numerical U/F pair for required lookback 2025-10 at 2026-01-15"
+    ]
+  },
+  {
+    "origin": "2026-01",
+    "forecast_information_cutoff": "2026-02-15",
+    "endpoint": "2026-07",
+    "target_information_date": "2026-08-07",
+    "excluded": [
+      "No numerical U/F pair for required lookback 2025-10 at 2026-02-15"
+    ]
+  },
+  {
+    "origin": "2026-02",
+    "forecast_information_cutoff": "2026-03-15",
+    "endpoint": "2026-08",
+    "target_information_date": "2026-09-04",
+    "excluded": [
+      "No numerical U/F pair for required lookback 2025-10 at 2026-03-15"
+    ]
+  },
+  {
+    "origin": "2026-03",
+    "forecast_information_cutoff": "2026-04-15",
+    "endpoint": "2026-09",
+    "target_information_date": "2026-10-02",
+    "excluded": [
+      "No numerical U/F pair for required lookback 2025-10 at 2026-04-15"
+    ]
+  },
+  {
+    "origin": "2026-04",
+    "forecast_information_cutoff": "2026-05-15",
+    "endpoint": "2026-10",
+    "target_information_date": "2026-11-06",
+    "excluded": [
+      "No numerical U/F pair for required lookback 2025-10 at 2026-05-15"
+    ]
+  },
+  {
+    "origin": "2026-05",
+    "forecast_information_cutoff": "2026-06-15",
+    "endpoint": "2026-11",
+    "target_information_date": "2026-12-04",
+    "excluded": [
+      "No numerical U/F pair for required lookback 2025-10 at 2026-06-15"
+    ]
+  }
+]

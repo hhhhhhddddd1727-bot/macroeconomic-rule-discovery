@@ -1,11 +1,12 @@
 ---
-title: "A Benchmark Test of Four Simple Macroeconomic Forecasting Rules"
-subtitle: "A multi-sample search across labor markets, housing, and external adjustment"
-author: "Macroeconomic Rule Discovery research project"
-projectlead: "Project creator and lead: Alex Chen"
-date: "December 15, 2026"
+title: "Simple Macroeconomic Forecasting Rules: A Benchmark Study"
+subtitle: "Evidence from real-time unemployment and international forecast tests"
+author:
+  - "Macroeconomic Rule Discovery research project"
+  - "Project creator and lead: Alex Chen"
+date: "December 15, 2026 | Version 0.2.0"
 abstract: |
-  We test four economically motivated ways to improve simple macroeconomic forecasts: an interaction between unemployment-insurance intake and lagged claims load, an age proxy for the housing construction backlog, an interaction between current-account deficits and reserve coverage, and an interaction between credit imbalances and debt-service burdens. We compare each candidate against close nested or matched alternatives and simple baselines, with chronologically separated forecasting, an ALFRED real-time replay, and holdouts by geography. Small improvements relative to some matched alternatives do not survive stronger comparisons, and none of the candidates meets the study's acceptance standard. The result is a reproducible negative finding, not a new macroeconomic law.
+  We test four economically motivated ways to improve simple macroeconomic forecasts: an interaction between unemployment-insurance intake and lagged claims load, an age proxy for the housing construction backlog, an interaction between current-account deficits and reserve coverage, and an interaction between credit imbalances and debt-service burdens. We compare each candidate against close nested or matched alternatives and simple baselines, with chronologically separated forecasting, an ALFRED real-time replay, and holdouts by geography. Small improvements relative to some matched alternatives do not survive stronger comparisons, and none of the candidates meets the study's acceptance standard. In a labor-market follow-up, an unemployment duration-share specification beats three fitted benchmarks on 67 release-date forecasts but underperforms no change. The apparent 2021-onward gain is concentrated in the 2021 rebound. The result is a reproducible negative finding, not a new macroeconomic law.
 geometry: margin=0.92in
 fontsize: 10pt
 colorlinks: true
@@ -152,6 +153,78 @@ For nonfarm payroll loss at a six-month horizon, the separate frozen ALFRED repl
 
 The national interaction's advantage flips sign across six nonoverlapping semiannual offsets (three positive and three negative). Post-hoc real-time loss decomposition found April 2020 alone improved matched additive absolute loss by about 5.88 pp, while July 2020 alone deteriorated by about 6.40 pp, against cumulative net gain of 3.21 pp. We use this to describe fragility, not to exclude those months from the primary score.
 
+# Labor-market follow-up: duration and participation {#sec:duration}
+
+The national claims interaction improved slightly on its matched additive model but did not beat no change in the real-time replay. We therefore examined whether the composition of unemployment and observed labor-force transitions provided a more useful measure of persistence. Forecasting with stocks and flows is established (Barnichon and Nekarda, 2013); temporary layoffs and loss of recall are also established mechanisms (Gertler, Huckfeldt, and Trigari, 2026). Valletta (2013) used three-month synthetic-cohort duration comparisons. Our contribution here is a controlled forecasting comparison, not a new behavioral law.
+
+## Development experiments
+
+Let \(U_t\) and \(F_t\) denote unemployed persons and the civilian labor force. Define
+\[
+ u_t=100 U_t/F_t,\qquad y_t=u_{t+6}-u_t,\qquad
+ m_t=u_t-u_{t-3},\qquad g_t=u_t-\frac{1}{36}\sum_{j=0}^{35}u_{t-j}.
+\]
+The outcome is measured in percentage points. All series are monthly. The internal screens used 151 U.S. training origins (December 1996 to June 2009) and 114 development origins (January 2010 to June 2019), with outcomes ending in December 2019. They use revised data and are not real-time evaluations.
+
+**A. Temporary-layoff composition.** We added the three-month change in temporarily laid-off unemployed persons as a percentage of the labor force to the \(m_t,g_t\) regression. The coefficient was +1.444 (HAC standard error 1.124, \(p=0.199\)), opposite to the predicted negative sign. MAE was 0.3448 against 0.3235 for the matched aggregate model. Candidate-minus-benchmark MAE was +0.0213 pp (95% block interval \([+0.0049,+0.0385]\)).
+
+**B. Duration carryover.** Let \(D_t\) and \(L_t\) be the counts unemployed for at least 15 and at least 27 weeks. We added \(G_t=\log(L_t/D_{t-3})-\log(D_t/U_{t-3})\) conditional on \(m_t\) and \(\log(D_t/U_{t-3})\). The coefficient was -0.158 (HAC standard error 1.196, \(p=0.895\)); the predicted sign was positive. MAE was 0.2837 against 0.2849 for the model without \(G_t\), only a 0.41% improvement. The difference was -0.00116 pp (95% block interval \([-0.00325,+0.00085]\)). These are ratios of unlinked counts, not measured individual survival probabilities.
+
+**C. Participation flows.** A constant gross-flow forecast that tracked employment, unemployment, and nonparticipation reduced MAE to 0.2927 pp from 1.1451 for a restricted two-state comparator. The paired difference was -0.8524 pp (95% block interval \([-0.9554,-0.7537]\)). That comparator was strongly biased and is not a replication of Barnichon and Nekarda's two-state model. The three-state forecast lost to direct AR(6), whose MAE was 0.2819 pp (paired difference interval \([-0.0250,+0.0498]\)). These results did not justify promoting A, B, or C to a new holdout.
+
+## Vintage evaluation of the current-share benchmark
+
+**D. Current duration shares.** A contemporaneous-share comparator from the development exercise was chosen for a separate evaluation because its development MAE was 0.2743 pp versus 0.2819 for AR(6). This selection followed the development scores. Before running the later D comparison, the protocol fixed the regression, training snapshot, cutoff, benchmarks and pass criteria. With shares expressed as fractions, the fixed forecast is
+
+\[
+ \widehat{y}_{t}=-0.02529+0.93301m_t
+       +2.54617\left(\frac{D_t}{U_t}\right)
+       -4.10527\left(\frac{L_t}{U_t}\right).
+\]
+
+The 27+-week group is nested within the 15+-week group. Equivalently, the last two terms weight the 15--26 and 27+ groups by +2.54617 and -1.55910 relative to the shorter-duration group. These are conditional regression weights, not causal or structural parameters. Independently seasonally adjusted CPS series need not sum to their published totals. We use reported counts rather than constructing unpublished cells.
+
+We fit all models on 271 origins using the ALFRED snapshot available January 15, 2020, through the last training endpoint in December 2019. Evaluation was planned for 77 origins from January 2020 through May 2026. Predictors were reconstructed as of the fifteenth of the following month; the target used the first archived date when both endpoint counts were available, minus the forecast-date rate for the base month. Sixty-seven common origins were scorable, ending in August 2025. An unavailable October 2025 target removed the April 2025 origin; release delays and a common 36-month history requirement removed nine later origins. The last scored endpoint was February 2026. No missing value was imputed, and coefficients were not refit during evaluation.
+
+| Benchmark                           | Full MAE | Full RMSE | 2020 MAE | 2021 onward MAE |
+|:------------------------------------|---------:|----------:|---------:|----------------:|
+| No change | 0.981 | 1.936 | 3.688 | 0.391 |
+| Historical drift | 0.985 | 1.930 | 3.671 | 0.399 |
+| Three-month momentum | 1.362 | 3.748 | 6.096 | 0.329 |
+| Momentum and 36-month gap | 1.346 | 3.704 | 5.979 | 0.335 |
+| Direct AR(6) | 1.401 | 3.461 | 6.268 | 0.339 |
+| **D: current shares and momentum** | **1.203** | **3.431** | **5.406** | **0.286** |
+
+: Release-date unemployment forecast errors in percentage points. The full sample has 67 origins; 12 are in 2020 and 55 are in 2021 onward.
+
+| Comparator | D minus comparator MAE | 95% paired interval | Relative MAE gain |
+|:--|--:|--:|--:|
+| No change | +0.2216 | [−0.2557, +0.9020] | −22.58% |
+| Historical drift | +0.2181 | [−0.2482, +0.8993] | −22.14% |
+| Momentum | −0.1590 | [−0.3771, −0.0149] | +11.67% |
+| Momentum and gap | −0.1430 | [−0.3230, −0.0190] | +10.62% |
+| Direct AR(6) | −0.1978 | [−0.4989, −0.0128] | +14.12% |
+
+: Paired forecast comparisons on the 67 common origins. Negative absolute differences and positive relative gains favor D. Historical drift is descriptive, not an acceptance gate.
+
+We report mean absolute error (MAE), root mean squared error (RMSE), and signed error; the repository includes all values and test code. For a paired comparison we resampled the candidate-minus-benchmark absolute-loss differences using 5,000 circular bootstrap draws of 12 consecutive observed origins. The intervals approximate dependence from overlapping horizons; they are not simultaneous intervals across models or evidence of independent business cycles. D was required to improve MAE by at least 5% and 0.02 pp, have a paired upper bound below zero, have no worse full-window RMSE, and have no worse 2021-onward MAE against each of four controls: no change, momentum, momentum plus gap, and AR(6). D passed against the three fitted controls but not against no change, and therefore failed overall.
+
+The 26.8% lower MAE than no change on the 55 post-2020 origins is descriptive: the paired interval includes zero. A secondary split locates the advantage in the rebound. For 2021 origins, duration shares achieved 0.535 pp MAE versus 1.175 for no change; in the 43 origins during 2022 to August 2025, no change won, 0.172 versus 0.217 pp. We do not use that secondary split to alter the original acceptance decision. The archive comparison includes historical events that were already publicly known. No genuine prospective validation or exact Canadian transfer has been performed.
+
+## Regression uncertainty and independent replication
+
+For the development fits we use Bartlett Newey--West covariance with six lags and normal-reference 95% intervals. A and B use signed economic hypotheses as development screens; neither attained the required sign. For the frozen D training fit, the following table provides a post-fit diagnostic from the same training sample. The coefficients were not used as an extra test for acceptance. An independent implementation and a separate numerical audit reproduced the vintage equation, 402 model forecasts, 54 reported period metrics, paired intervals and the acceptance decisions. This verification checks the implementation, not whether the models will generalize. The phase-two study was AI assisted and has not undergone human peer review.
+
+
+| Regressor | Estimate | HAC SE | 95% interval | Approx. p |
+|:--|--:|--:|--:|--:|
+| Intercept | -0.0253 | 0.2852 | [-0.5843, 0.5337] | 0.929 |
+| Three-month momentum | 0.9330 | 0.2562 | [0.4308, 1.4352] | <0.001 |
+| 15+ weeks share | 2.5462 | 2.0202 | [-1.4134, 6.5057] | 0.208 |
+| 27+ weeks share | -4.1053 | 2.1424 | [-8.3043, 0.0938] | 0.055 |
+
+: Coefficient diagnostics on the fixed 271-observation D training set.
+
 # Review, implications, and limitations
 
 Independent AI review rechecked the literature boundary, locked design files, data date alignment, and exact benchmark comparison. Findings include the December 2017 archive gap, possible coupling in state LAUS, overlap between feature windows, and the matched-origin sensitivity. It was an internal, independently tasked AI review, not external human peer review. Detailed logs and any remaining dissent should travel with the paper.
@@ -160,32 +233,37 @@ The tests favor a conservative implication: separate a meaningful mechanism from
 
 # Conclusion
 
-No candidate passes the scientific acceptance standard. The paper contributes explicitly specified, interpretable forecasts, comparisons that isolate the proposed innovation, and reproducible evidence about where those comparisons fail. Publication would be a negative-results and methods contribution, not the announcement of a Taylor-scale discovery.
+No candidate passes the scientific acceptance standard. The paper contributes explicitly specified, interpretable forecasts, comparisons that isolate the proposed innovation, and reproducible evidence about where those comparisons fail. The study is a negative-results and methods contribution, not the announcement of a Taylor-scale discovery.
 
 # References
 
-- Barnichon, R., and C. J. Nekarda. 2013. [The Ins and Outs of Forecasting Unemployment](https://www.federalreserve.gov/pubs/feds/2013/201319/201319abs.html). Federal Reserve Board FEDS 2013-19.
-- Corson, W., and W. Nicholson. 1988. [An Examination of Declining UI Claims During the 1980s](https://oui.doleta.gov/dmstree/op/op88/op_03-88.pdf). U.S. Department of Labor, Research Report OP 03-88. See printed p. 73.
-- Garimella, K., Ò. Jordà, and S. R. Singh. 2025. [A New Labor Market Stress Indicator](https://www.frbsf.org/wp-content/uploads/wp2025-31.pdf). Federal Reserve Bank of San Francisco Working Paper 2025-31.
-- Drehmann, M., and M. Juselius. 2014. [Evaluating early warning indicators of banking crises: Satisfying policy requirements](https://www.bis.org/publications/working-paper-421-evaluating-early-warning-indicators-banking-crises-satisfying-policy-requirements). International Journal of Forecasting 30(3), 759–780.
-- Gavin, W. T., and K. L. Kliesen. 2002. [Unemployment Insurance Claims and Economic Activity](https://fraser.stlouisfed.org/files/docs/publications/frbslreview/rev_stls_2002_v84_no3.pdf#page=22). Federal Reserve Bank of St. Louis Review 84(3).
-- Lee, T.-H. 1992. [Stock-Flow Relationships in US Housing Construction](https://faculty.ucr.edu/~taelee/paper/1992_Oxford_Bulletin_of_Economics_and_Statistics.pdf). Oxford Bulletin of Economics and Statistics 54.
-- Macaluso, C. 2026. [What Unemployment Insurance Claims Can and Cannot Tell Us](https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-24). Federal Reserve Bank of Richmond.
-- Milesi-Ferretti, G. M., and A. Razin. 1998. [Current Account Reversals and Currency Crises: Empirical Regularities](https://www.imf.org/external/pubs/ft/wp/wp9889.pdf). IMF Working Paper 98/89.
-- Saunders, T., and P. Tulip. 2019. [A Model of the Australian Housing Market, Appendix B: Completions](https://www.rba.gov.au/publications/rdp/2019/2019-01/appendix-b.html). Reserve Bank of Australia RDP 2019-01.
-- Taylor, J. B. 1993. [Discretion versus policy rules in practice](https://web.stanford.edu/~johntayl/Papers/Discretion.PDF). Carnegie-Rochester Conference Series on Public Policy 39, 195–214.
-- U.S. Bureau of Labor Statistics. [Local Area Unemployment Statistics: Calculation](https://www.bls.gov/opub/hom/lau/calculation.htm); [LAUS questions, including census divisions](https://www.bls.gov/lau/laufaq.htm#Q19).
-- U.S. Census Bureau. [Survey of Construction: Definitions](https://www.census.gov/construction/soc/definitions.html); [Starts to completions durations](https://www.census.gov/construction/nrc/data/time.html).
-- IMF. [World Economic Outlook database](https://www.imf.org/en/Publications/WEO/weo-database), October 2026. Real GDP growth, `NGDP_RPCH`.
-- BIS. [Credit-to-GDP gaps](https://data.bis.org/topics/CREDIT_GAPS); [Debt service ratios](https://data.bis.org/topics/DSR).
-- World Bank. World Development Indicators: [Current account balance](https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS); [total reserves in months of imports](https://data.worldbank.org/indicator/FI.RES.TOTL.MO).
+1. Barnichon, R., and C. J. Nekarda. 2013. [The Ins and Outs of Forecasting Unemployment](https://www.federalreserve.gov/pubs/feds/2013/201319/201319abs.html). Federal Reserve Board FEDS 2013-19.
+1. Corson, W., and W. Nicholson. 1988. [An Examination of Declining UI Claims During the 1980s](https://oui.doleta.gov/dmstree/op/op88/op_03-88.pdf). U.S. Department of Labor, Research Report OP 03-88. See printed p. 73.
+1. Garimella, K., Ò. Jordà, and S. R. Singh. 2025. [A New Labor Market Stress Indicator](https://www.frbsf.org/wp-content/uploads/wp2025-31.pdf). Federal Reserve Bank of San Francisco Working Paper 2025-31.
+1. Drehmann, M., and M. Juselius. 2014. [Evaluating early warning indicators of banking crises: Satisfying policy requirements](https://www.bis.org/publications/working-paper-421-evaluating-early-warning-indicators-banking-crises-satisfying-policy-requirements). International Journal of Forecasting 30(3), 759–780.
+1. Gavin, W. T., and K. L. Kliesen. 2002. [Unemployment Insurance Claims and Economic Activity](https://fraser.stlouisfed.org/files/docs/publications/frbslreview/rev_stls_2002_v84_no3.pdf#page=22). Federal Reserve Bank of St. Louis Review 84(3).
+1. Lee, T.-H. 1992. [Stock-Flow Relationships in US Housing Construction](https://faculty.ucr.edu/~taelee/paper/1992_Oxford_Bulletin_of_Economics_and_Statistics.pdf). Oxford Bulletin of Economics and Statistics 54.
+1. Macaluso, C. 2026. [What Unemployment Insurance Claims Can and Cannot Tell Us](https://www.richmondfed.org/publications/research/economic_brief/2026/eb_26-24). Federal Reserve Bank of Richmond.
+1. Milesi-Ferretti, G. M., and A. Razin. 1998. [Current Account Reversals and Currency Crises: Empirical Regularities](https://www.imf.org/external/pubs/ft/wp/wp9889.pdf). IMF Working Paper 98/89.
+1. Saunders, T., and P. Tulip. 2019. [A Model of the Australian Housing Market, Appendix B: Completions](https://www.rba.gov.au/publications/rdp/2019/2019-01/appendix-b.html). Reserve Bank of Australia RDP 2019-01.
+1. Taylor, J. B. 1993. [Discretion versus policy rules in practice](https://web.stanford.edu/~johntayl/Papers/Discretion.PDF). Carnegie-Rochester Conference Series on Public Policy 39, 195–214.
+1. U.S. Bureau of Labor Statistics. [Local Area Unemployment Statistics: Calculation](https://www.bls.gov/opub/hom/lau/calculation.htm); [LAUS questions, including census divisions](https://www.bls.gov/lau/laufaq.htm#Q19).
+1. U.S. Census Bureau. [Survey of Construction: Definitions](https://www.census.gov/construction/soc/definitions.html); [Starts to completions durations](https://www.census.gov/construction/nrc/data/time.html).
+1. IMF. [World Economic Outlook database](https://www.imf.org/en/Publications/WEO/weo-database), October 2026. Real GDP growth, `NGDP_RPCH`.
+1. BIS. [Credit-to-GDP gaps](https://data.bis.org/topics/CREDIT_GAPS); [Debt service ratios](https://data.bis.org/topics/DSR).
+1. World Bank. World Development Indicators: [Current account balance](https://data.worldbank.org/indicator/BN.CAB.XOKA.GD.ZS); [total reserves in months of imports](https://data.worldbank.org/indicator/FI.RES.TOTL.MO).
+
+1. Gertler, M., C. Huckfeldt, and A. Trigari. 2026. [Temporary Layoffs, Loss-of-Recall, and Cyclical Unemployment Dynamics](https://doi.org/10.1257/aer.20220749). American Economic Review 116(3), 862–896.
+1. Valletta, R. G. 2013. [House Lock and Structural Unemployment](https://www.frbsf.org/wp-content/uploads/wp12-25bk.pdf). Federal Reserve Bank of San Francisco Working Paper 2012-25.
+1. U.S. Bureau of Labor Statistics. [Table A-12: Unemployed Persons by Duration of Unemployment](https://www.bls.gov/news.release/empsit.t12.htm); [CPS Labor Force Status Flows](https://www.bls.gov/cps/cps_flows.htm).
+1. Federal Reserve Bank of St. Louis. [ArchivaL Federal Reserve Economic Data (ALFRED)](https://alfred.stlouisfed.org/), series UNEMPLOY, CLF16OV, UEMP15OV and UEMP27OV.
 
 # Technical appendix
 
 ## Sample exclusions and forecast scoring
 
-Data retrieval records source and checksums. Complete observations are required; missing target or predictor dates are not bridged. Each protocol specifies which time and geographical observations are in estimation and validation. Full precision estimates, metrics, and all candidate codes accompany the repository. Earlier and later model versions are not overwritten to create a more favorable test. The state exercise used 12,689 discovery rows and 1,200 held-out rows in ten states; estimated losses are correlated over time and across states. No independent country was invented or imputed to fill a missing WDI series.
+Data retrieval records source and checksums. Complete observations are required; missing target or predictor dates are not bridged. Each protocol specifies which time and geographical observations are in estimation and validation. Full precision estimates, metrics, and all candidate codes accompany the repository. Earlier and later model versions are not overwritten to create a more favorable test. The state exercise used 12,689 discovery rows and 1,200 held-out rows in ten states; estimated losses are correlated over time and across states. No country observation was imputed to fill a missing WDI series.
 
 ## Implementation and disclosure
 
-Six independent GPT-6.3 Astra agents, each at **Max** reasoning effort, worked on literature, data, theory and diagnostics, independent candidate generation and modeling, validation, and adversarial review. The coordinator combined the analyses, ran the U.S. comparisons, verified the files and drafted the paper. This disclosure describes the tools used, not authorship. Alex Chen conceived and led the project; the paper is credited to the project. This release has not undergone human peer review.
+Six independent GPT-6.3 Astra agents, each at **Max** reasoning effort, worked on literature, data, theory and diagnostics, independent candidate generation and modeling, validation, and adversarial review. The coordinator combined the analyses, ran the U.S. comparisons, verified the files and drafted the paper. This disclosure describes the tools used, not authorship. Alex Chen conceived and led the project; the paper is credited to the project. The labor-market follow-up used the same role separation across six independently tasked GPT-6.3 Astra Max subagents. This release has not undergone human peer review.

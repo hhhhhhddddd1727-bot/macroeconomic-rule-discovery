@@ -1,0 +1,30 @@
+{
+  "protocol": "Post-result diagnostic, full development results remain untouched. No later dates or external sample used.",
+  "n_full_training": 151,
+  "n_earlier_training": 121,
+  "earlier_origin_end": "2006-12-01",
+  "full_training_temp_coefficient": {
+    "coef": 1.4444684766299087,
+    "se": 1.1243181357548522,
+    "p": 0.19887942605642606,
+    "ci": [
+      -0.7591545766147563,
+      3.6480915298745735
+    ]
+  },
+  "earlier_training_temp_coefficient": {
+    "coef": 0.6214140435397547,
+    "se": 0.4735632140919276,
+    "p": 0.18944953203643744,
+    "ci": [
+      -0.3067528004834288,
+      1.5495808875629382
+    ]
+  },
+  "vif": {
+    "gap": 2.8827626929491945,
+    "mom": 3.452697847203705,
+    "temp_mom": 1.4294247548419081
+  },
+  "max_qr_fit_difference": 4.440892098500626e-16
+}

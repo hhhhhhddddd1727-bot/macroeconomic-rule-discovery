@@ -1,0 +1,40 @@
+{
+  "flows": {
+    "provider": "U.S. Bureau of Labor Statistics, Current Population Survey via FRED, Federal Reserve Bank of St. Louis",
+    "provenance": "Extracted from CPS data-team FRED snapshot; local input restricted by reference date and series before parsing numeric observations.",
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LNS17000000,LNS17100000,LNS17200000,LNS17300000,LNS17400000,LNS17500000,LNS17600000,LNS17700000,LNS17800000,LNS17900000,LNS18000000,LNS18100000",
+    "replication_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LNS17000000,LNS17400000,LNS17800000,LNS17100000,LNS17500000,LNS17900000,LNS17200000,LNS17600000,LNS18000000&cosd=2007-01-01&coed=2019-06-01",
+    "first": "2007-01-01",
+    "last": "2019-06-01",
+    "series": [
+      "LNS17000000",
+      "LNS17400000",
+      "LNS17800000",
+      "LNS17100000",
+      "LNS17500000",
+      "LNS17900000",
+      "LNS17200000",
+      "LNS17600000",
+      "LNS18000000"
+    ],
+    "rows": 150,
+    "sha256": "58106a5e03e5076666318cb8ce8bd0db3bdf850fe5de1eac220c9b2ec3b08ac9",
+    "extracted_utc": "2026-12-15T06:27:50.151719+00:00"
+  },
+  "stocks": {
+    "provider": "U.S. Bureau of Labor Statistics, Current Population Survey via FRED, Federal Reserve Bank of St. Louis",
+    "provenance": "Extracted from CPS data-team FRED snapshot; local input restricted by reference date and series before parsing numeric observations.",
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LNS18200000,LNS18300000,LNS18400000,CE16OV,UNEMPLOY,LNS15000000,CLF16OV,UNRATE",
+    "replication_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNEMPLOY,CLF16OV,LNS15000000&cosd=1994-01-01&coed=2019-12-01",
+    "first": "1994-01-01",
+    "last": "2019-12-01",
+    "series": [
+      "UNEMPLOY",
+      "CLF16OV",
+      "LNS15000000"
+    ],
+    "rows": 312,
+    "sha256": "ebc3e064fc8327941d0f2e1df43ca4ced326e9ec4e00104b23d7a842fca44441",
+    "extracted_utc": "2026-12-15T06:27:50.152533+00:00"
+  }
+}

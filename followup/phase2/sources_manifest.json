@@ -1,0 +1,41 @@
+[
+  {
+    "series": "UNEMPLOY",
+    "original_provider": "BLS CPS; retrieved from FRED",
+    "frequency": "monthly",
+    "units": "thousands, seasonally adjusted",
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNEMPLOY&cosd=1994-01-01&coed=2019-12-01",
+    "metadata": "https://fred.stlouisfed.org/series/UNEMPLOY",
+    "retrieved_utc": "2026-12-15T06:23:53.344485+00:00",
+    "source_sha256": "b58f8970721b46f6086bd542b8ca536e35ce5b801f0828641c538b337e17c5b5",
+    "first": "1994-01-01",
+    "last": "2019-12-01",
+    "n": 312
+  },
+  {
+    "series": "CLF16OV",
+    "original_provider": "BLS CPS; retrieved from FRED",
+    "frequency": "monthly",
+    "units": "thousands, seasonally adjusted",
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CLF16OV&cosd=1994-01-01&coed=2019-12-01",
+    "metadata": "https://fred.stlouisfed.org/series/CLF16OV",
+    "retrieved_utc": "2026-12-15T06:24:06.653231+00:00",
+    "source_sha256": "c265873eed404372d15fdf6b2d7e9121898f2baca45c767f450633c90de4e1f7",
+    "first": "1994-01-01",
+    "last": "2019-12-01",
+    "n": 312
+  },
+  {
+    "series": "LNS13023653",
+    "original_provider": "BLS CPS; retrieved from FRED",
+    "frequency": "monthly",
+    "units": "thousands, seasonally adjusted",
+    "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=LNS13023653&cosd=1994-01-01&coed=2019-12-01",
+    "metadata": "https://fred.stlouisfed.org/series/LNS13023653",
+    "retrieved_utc": "2026-12-15T06:24:18.946057+00:00",
+    "source_sha256": "7cafd151d13a41d60d90e616ae5133f1ef296503bee9596ebc078c895695e25e",
+    "first": "1994-01-01",
+    "last": "2019-12-01",
+    "n": 312
+  }
+]
