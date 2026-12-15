@@ -1,0 +1,7 @@
+**/raw/
+**/inputs/
+**/periods/
+**/snapshot/
+**/training.json
+**/forecast_calendar.json
+**/__pycache__/
