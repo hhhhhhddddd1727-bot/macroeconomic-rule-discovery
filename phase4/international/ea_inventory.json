@@ -1,0 +1,361 @@
+{
+  "url": "https://www.ecb.europa.eu/pub/pdf/annex/Dataset_EA-MPD.xlsx",
+  "vintage": "2025-11-04",
+  "bytes": 377116,
+  "sha256": "f417fb861a305e3cbb871a7571c4899ba6bca003d9e087024d2f3f0744426cef",
+  "sheets": [
+    "Press Release Window",
+    "Press Conference Window",
+    "Monetary Event Window"
+  ],
+  "groups": {
+    "OIS_short": [
+      "OIS_1M",
+      "OIS_3M",
+      "OIS_6M",
+      "OIS_1Y"
+    ],
+    "OIS_curve": [
+      "OIS_2Y",
+      "OIS_5Y",
+      "OIS_10Y"
+    ],
+    "OIS_wide": [
+      "OIS_1Y",
+      "OIS_2Y",
+      "OIS_5Y",
+      "OIS_10Y"
+    ],
+    "Bund_curve": [
+      "DE2Y",
+      "DE5Y",
+      "DE10Y"
+    ],
+    "OIS_plus_equity": [
+      "OIS_2Y",
+      "OIS_5Y",
+      "OIS_10Y",
+      "STOXX50"
+    ],
+    "paired_curves": [
+      "OIS_2Y",
+      "OIS_5Y",
+      "OIS_10Y",
+      "DE2Y",
+      "DE5Y",
+      "DE10Y"
+    ],
+    "both_plus_equity": [
+      "OIS_2Y",
+      "OIS_5Y",
+      "OIS_10Y",
+      "DE2Y",
+      "DE5Y",
+      "DE10Y",
+      "STOXX50"
+    ]
+  },
+  "periods": {
+    "full": {
+      "n_date_rows": 315,
+      "first": "1999-01-07",
+      "last": "2025-10-30",
+      "n_1430_Frankfurt_is_0830_NewYork_dates": 304,
+      "n_PC_no_finite_selected": 43,
+      "n_finite_PR_PC": {
+        "DE10Y": 272,
+        "DE2Y": 272,
+        "DE5Y": 272,
+        "EURUSD": 272,
+        "OIS_10Y": 129,
+        "OIS_1M": 272,
+        "OIS_1Y": 272,
+        "OIS_2Y": 263,
+        "OIS_3M": 272,
+        "OIS_5Y": 128,
+        "OIS_6M": 272,
+        "OIS_SW": 271,
+        "STOXX50": 272,
+        "SX7E": 272
+      },
+      "n_joint_PR_PC": {
+        "OIS_short": 272,
+        "OIS_curve": 128,
+        "OIS_wide": 128,
+        "Bund_curve": 272,
+        "OIS_plus_equity": 128,
+        "paired_curves": 128,
+        "both_plus_equity": 128
+      },
+      "n_joint_PR_PC_total": {
+        "OIS_short": 272,
+        "OIS_curve": 128,
+        "OIS_wide": 128,
+        "Bund_curve": 272,
+        "OIS_plus_equity": 128,
+        "paired_curves": 128,
+        "both_plus_equity": 128
+      },
+      "n_PR_PC_Joint_OIS_curve_1430_is_0830": 123,
+      "n_PR_PC_Joint_OIS_curve_thursday": 122
+    },
+    "separate": {
+      "n_date_rows": 288,
+      "first": "1999-01-07",
+      "last": "2022-06-09",
+      "n_1430_Frankfurt_is_0830_NewYork_dates": 279,
+      "n_PC_no_finite_selected": 43,
+      "n_finite_PR_PC": {
+        "DE10Y": 245,
+        "DE2Y": 245,
+        "DE5Y": 245,
+        "EURUSD": 245,
+        "OIS_10Y": 102,
+        "OIS_1M": 245,
+        "OIS_1Y": 245,
+        "OIS_2Y": 236,
+        "OIS_3M": 245,
+        "OIS_5Y": 101,
+        "OIS_6M": 245,
+        "OIS_SW": 244,
+        "STOXX50": 245,
+        "SX7E": 245
+      },
+      "n_joint_PR_PC": {
+        "OIS_short": 245,
+        "OIS_curve": 101,
+        "OIS_wide": 101,
+        "Bund_curve": 245,
+        "OIS_plus_equity": 101,
+        "paired_curves": 101,
+        "both_plus_equity": 101
+      },
+      "n_joint_PR_PC_total": {
+        "OIS_short": 245,
+        "OIS_curve": 101,
+        "OIS_wide": 101,
+        "Bund_curve": 245,
+        "OIS_plus_equity": 101,
+        "paired_curves": 101,
+        "both_plus_equity": 101
+      },
+      "n_PR_PC_Joint_OIS_curve_1430_is_0830": 98,
+      "n_PR_PC_Joint_OIS_curve_thursday": 95
+    },
+    "separate_since_2011_04": {
+      "n_date_rows": 105,
+      "first": "2011-04-07",
+      "last": "2022-06-09",
+      "n_1430_Frankfurt_is_0830_NewYork_dates": 102,
+      "n_PC_no_finite_selected": 0,
+      "n_finite_PR_PC": {
+        "DE10Y": 105,
+        "DE2Y": 105,
+        "DE5Y": 105,
+        "EURUSD": 105,
+        "OIS_10Y": 102,
+        "OIS_1M": 105,
+        "OIS_1Y": 105,
+        "OIS_2Y": 105,
+        "OIS_3M": 105,
+        "OIS_5Y": 101,
+        "OIS_6M": 105,
+        "OIS_SW": 105,
+        "STOXX50": 105,
+        "SX7E": 105
+      },
+      "n_joint_PR_PC": {
+        "OIS_short": 105,
+        "OIS_curve": 101,
+        "OIS_wide": 101,
+        "Bund_curve": 105,
+        "OIS_plus_equity": 101,
+        "paired_curves": 101,
+        "both_plus_equity": 101
+      },
+      "n_joint_PR_PC_total": {
+        "OIS_short": 105,
+        "OIS_curve": 101,
+        "OIS_wide": 101,
+        "Bund_curve": 105,
+        "OIS_plus_equity": 101,
+        "paired_curves": 101,
+        "both_plus_equity": 101
+      },
+      "n_PR_PC_Joint_OIS_curve_1430_is_0830": 98,
+      "n_PR_PC_Joint_OIS_curve_thursday": 95
+    },
+    "separate_since_2019": {
+      "n_date_rows": 28,
+      "first": "2019-01-24",
+      "last": "2022-06-09",
+      "n_1430_Frankfurt_is_0830_NewYork_dates": 26,
+      "n_PC_no_finite_selected": 0,
+      "n_finite_PR_PC": {
+        "DE10Y": 28,
+        "DE2Y": 28,
+        "DE5Y": 28,
+        "EURUSD": 28,
+        "OIS_10Y": 28,
+        "OIS_1M": 28,
+        "OIS_1Y": 28,
+        "OIS_2Y": 28,
+        "OIS_3M": 28,
+        "OIS_5Y": 28,
+        "OIS_6M": 28,
+        "OIS_SW": 28,
+        "STOXX50": 28,
+        "SX7E": 28
+      },
+      "n_joint_PR_PC": {
+        "OIS_short": 28,
+        "OIS_curve": 28,
+        "OIS_wide": 28,
+        "Bund_curve": 28,
+        "OIS_plus_equity": 28,
+        "paired_curves": 28,
+        "both_plus_equity": 28
+      },
+      "n_joint_PR_PC_total": {
+        "OIS_short": 28,
+        "OIS_curve": 28,
+        "OIS_wide": 28,
+        "Bund_curve": 28,
+        "OIS_plus_equity": 28,
+        "paired_curves": 28,
+        "both_plus_equity": 28
+      },
+      "n_PR_PC_Joint_OIS_curve_1430_is_0830": 26,
+      "n_PR_PC_Joint_OIS_curve_thursday": 27
+    },
+    "shared": {
+      "n_date_rows": 27,
+      "first": "2022-07-21",
+      "last": "2025-10-30",
+      "n_1430_Frankfurt_is_0830_NewYork_dates": 25,
+      "n_PC_no_finite_selected": 0,
+      "n_finite_PR_PC": {
+        "DE10Y": 27,
+        "DE2Y": 27,
+        "DE5Y": 27,
+        "EURUSD": 27,
+        "OIS_10Y": 27,
+        "OIS_1M": 27,
+        "OIS_1Y": 27,
+        "OIS_2Y": 27,
+        "OIS_3M": 27,
+        "OIS_5Y": 27,
+        "OIS_6M": 27,
+        "OIS_SW": 27,
+        "STOXX50": 27,
+        "SX7E": 27
+      },
+      "n_joint_PR_PC": {
+        "OIS_short": 27,
+        "OIS_curve": 27,
+        "OIS_wide": 27,
+        "Bund_curve": 27,
+        "OIS_plus_equity": 27,
+        "paired_curves": 27,
+        "both_plus_equity": 27
+      },
+      "n_joint_PR_PC_total": {
+        "OIS_short": 27,
+        "OIS_curve": 27,
+        "OIS_wide": 27,
+        "Bund_curve": 27,
+        "OIS_plus_equity": 27,
+        "paired_curves": 27,
+        "both_plus_equity": 27
+      },
+      "n_PR_PC_Joint_OIS_curve_1430_is_0830": 25,
+      "n_PR_PC_Joint_OIS_curve_thursday": 27
+    },
+    "tuteja_2002_2019": {
+      "n_date_rows": 197,
+      "first": "2002-01-03",
+      "last": "2019-12-12",
+      "n_1430_Frankfurt_is_0830_NewYork_dates": 192,
+      "n_PC_no_finite_selected": 6,
+      "n_finite_PR_PC": {
+        "DE10Y": 191,
+        "DE2Y": 191,
+        "DE5Y": 191,
+        "EURUSD": 191,
+        "OIS_10Y": 82,
+        "OIS_1M": 191,
+        "OIS_1Y": 191,
+        "OIS_2Y": 191,
+        "OIS_3M": 191,
+        "OIS_5Y": 81,
+        "OIS_6M": 191,
+        "OIS_SW": 191,
+        "STOXX50": 191,
+        "SX7E": 191
+      },
+      "n_joint_PR_PC": {
+        "OIS_short": 191,
+        "OIS_curve": 81,
+        "OIS_wide": 81,
+        "Bund_curve": 191,
+        "OIS_plus_equity": 81,
+        "paired_curves": 81,
+        "both_plus_equity": 81
+      },
+      "n_joint_PR_PC_total": {
+        "OIS_short": 191,
+        "OIS_curve": 81,
+        "OIS_wide": 81,
+        "Bund_curve": 191,
+        "OIS_plus_equity": 81,
+        "paired_curves": 81,
+        "both_plus_equity": 81
+      },
+      "n_PR_PC_Joint_OIS_curve_1430_is_0830": 80,
+      "n_PR_PC_Joint_OIS_curve_thursday": 75
+    },
+    "hubert_portier_2001_11_2023_06": {
+      "n_date_rows": 227,
+      "first": "2001-11-08",
+      "last": "2023-06-15",
+      "n_1430_Frankfurt_is_0830_NewYork_dates": 219,
+      "n_PC_no_finite_selected": 6,
+      "n_finite_PR_PC": {
+        "DE10Y": 221,
+        "DE2Y": 221,
+        "DE5Y": 221,
+        "EURUSD": 221,
+        "OIS_10Y": 110,
+        "OIS_1M": 221,
+        "OIS_1Y": 221,
+        "OIS_2Y": 221,
+        "OIS_3M": 221,
+        "OIS_5Y": 109,
+        "OIS_6M": 221,
+        "OIS_SW": 221,
+        "STOXX50": 221,
+        "SX7E": 221
+      },
+      "n_joint_PR_PC": {
+        "OIS_short": 221,
+        "OIS_curve": 109,
+        "OIS_wide": 109,
+        "Bund_curve": 221,
+        "OIS_plus_equity": 109,
+        "paired_curves": 109,
+        "both_plus_equity": 109
+      },
+      "n_joint_PR_PC_total": {
+        "OIS_short": 221,
+        "OIS_curve": 109,
+        "OIS_wide": 109,
+        "Bund_curve": 221,
+        "OIS_plus_equity": 109,
+        "paired_curves": 109,
+        "both_plus_equity": 109
+      },
+      "n_PR_PC_Joint_OIS_curve_1430_is_0830": 105,
+      "n_PR_PC_Joint_OIS_curve_thursday": 103
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "files": {
+    "USMPD.xlsx": "5feac163a18b67d403b65007df31ee17d4e99c5d05d823f828908bb74b265bae",
+    "monetary-policy-surprises.zip": "0380660997fc82ac090cf7d694fc9613237ffef5f9156a5155c72330d492489e"
+  },
+  "first_pc_sensitivity_first_date": "2011-04-27",
+  "first_pc_sensitivity_matching_two_decimals": 26,
+  "last_yield_date": "2026-12-04",
+  "live_max_abs_difference_pp": {
+    "ME": 4.440892098500626e-16,
+    "MIN": 9.82287168271867e-17,
+    "PC": 1.6653345369377348e-16,
+    "STMT": 2.220446049250313e-16
+  },
+  "pre_liftoff_MIN_through_Feb_2022_alternate_sd_bp": 0.9368369567700917,
+  "supplied_factor_counts": {
+    "ME": 281,
+    "MIN": 176,
+    "PC": 97,
+    "STMT": 281
+  },
+  "table_cells_matching_two_decimals": 25,
+  "table_mismatches": [
+    {
+      "agrees_to_printed_precision": false,
+      "difference": -0.0063705979151083,
+      "end": "2022-01",
+      "n": 87,
+      "published": 0.92,
+      "replicated": 0.9136294020848917,
+      "sample": "Pre-liftoff",
+      "start": "2011-04",
+      "statistic": "MIN",
+      "units": "basis_points"
+    }
+  ],
+  "table_numeric_cells": 26,
+  "url_prefix": "https://www.frbsf.org/wp-content/uploads/",
+  "zip_members": {
+    "README.md": "0a5c5452c523e6f729aa67bdb926d42783ca308254ece1815e2064750940fa49",
+    "gss.R": "b74553bac9e7b5752ae8182793b1de592e11cb3748ba0c3d7497a06cdcd5e64c",
+    "mps.R": "f7e0a44931ed7ca1bc50671c6b72b54d0de2364577a798305ad5e9525cdf0e81",
+    "mps.csv": "4f86feda24456a2822ba7dcb4452ee163f1f28da878e3a9a98a5f2cc25774f81",
+    "mps_minutes.csv": "d98c875409f4c08004568914be233b7ba92e4661cee48b4e9e320bf3e49fcd26",
+    "y1.csv": "c5c844779fffca0c405ee6416c692d9fc3cb27a1cc8ea2c06c361e412f2ab137"
+  }
+}

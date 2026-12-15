@@ -1,0 +1,138 @@
+{
+  "absolute_tolerance": 1e-10,
+  "deterministic": {
+    "historical": {
+      "exact_checks": 10,
+      "numeric_checks": 33,
+      "max_absolute_difference": 4.796163466380676e-14,
+      "max_field": "K22"
+    },
+    "transfer": {
+      "exact_checks": 10,
+      "numeric_checks": 33,
+      "max_absolute_difference": 5.773159728050814e-15,
+      "max_field": "loy_min"
+    },
+    "eurodollar_description": {
+      "exact_checks": 7,
+      "numeric_checks": 29,
+      "max_absolute_difference": 3.9968028886505635e-15,
+      "max_field": "sdS4"
+    },
+    "auxiliary_historical": {
+      "exact_checks": 1,
+      "numeric_checks": 8,
+      "max_absolute_difference": 1.9539925233402755e-14,
+      "max_field": "combined_SD_bp"
+    },
+    "auxiliary_transfer": {
+      "exact_checks": 1,
+      "numeric_checks": 8,
+      "max_absolute_difference": 1.4210854715202004e-14,
+      "max_field": "combined_SD_bp"
+    },
+    "table1_month": {
+      "exact_checks": 52,
+      "numeric_checks": 26,
+      "max_absolute_difference": 4.980016399258602e-12,
+      "max_field": "('Since PC', 'PC')_computed"
+    },
+    "table1_event": {
+      "exact_checks": 52,
+      "numeric_checks": 26,
+      "max_absolute_difference": 4.980016399258602e-12,
+      "max_field": "('Since PC', 'PC')_computed"
+    }
+  },
+  "independent_rng_no_equality_gate": [
+    {
+      "panel": "historical",
+      "L": 3,
+      "r_seed": 52003,
+      "python_seed": 41003,
+      "R": [
+        -5.9950592885332,
+        11.5153409090901
+      ],
+      "Python": [
+        -5.923443675888832,
+        11.81872529644567
+      ],
+      "absolute_differences": [
+        0.07161561264436855,
+        0.30338438735557105
+      ],
+      "R_includes_zero": true,
+      "Python_includes_zero": true,
+      "R_panel_qualifies": false,
+      "Python_panel_qualifies": false
+    },
+    {
+      "panel": "historical",
+      "L": 5,
+      "r_seed": 52005,
+      "python_seed": 41005,
+      "R": [
+        -5.4176136363633,
+        11.3708621541549
+      ],
+      "Python": [
+        -5.404792490115625,
+        11.33299160078966
+      ],
+      "absolute_differences": [
+        0.012821146247675053,
+        0.0378705533652397
+      ],
+      "R_includes_zero": true,
+      "Python_includes_zero": true,
+      "R_panel_qualifies": false,
+      "Python_panel_qualifies": false
+    },
+    {
+      "panel": "transfer",
+      "L": 3,
+      "r_seed": 52003,
+      "python_seed": 41003,
+      "R": [
+        -2.85117187500031,
+        4.59687500000197
+      ],
+      "Python": [
+        -2.866666666666267,
+        4.601067708335986
+      ],
+      "absolute_differences": [
+        0.01549479166595713,
+        0.004192708334016082
+      ],
+      "R_includes_zero": true,
+      "Python_includes_zero": true,
+      "R_panel_qualifies": false,
+      "Python_panel_qualifies": false
+    },
+    {
+      "panel": "transfer",
+      "L": 5,
+      "r_seed": 52005,
+      "python_seed": 41005,
+      "R": [
+        -3.00937499999938,
+        4.43906250000187
+      ],
+      "Python": [
+        -2.9583333333332567,
+        4.394791666668417
+      ],
+      "absolute_differences": [
+        0.05104166666612331,
+        0.04427083333345294
+      ],
+      "R_includes_zero": true,
+      "Python_includes_zero": true,
+      "R_panel_qualifies": false,
+      "Python_panel_qualifies": false
+    }
+  ],
+  "deterministic_failures": []
+}

@@ -1,0 +1,11 @@
+Lean (version 4.25.2, x86_64-unknown-linux-gnu, commit b86e2e5824bcdbfa0e8d02dd97b4c48792a385d1, Release)
+96a0a795a4e5d5d3e0dbc6ee9d017698cfb2dcd46d6e522110331dbee1050f83  WindowAlgebra.lean
+Command: lean -DwarningAsError=true -j2 WindowAlgebra.lean
+'PhaseFour.shared_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseFour.net_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseFour.one_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseFour.two_directions' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseFour.delayed_statement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseFour.maturity_specific' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PhaseFour.sharp_direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiler exit code: 0

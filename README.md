@@ -1,6 +1,12 @@
 # Simple Macroeconomic Forecasting Rules: A Benchmark Study
 
-**Latest research release: v0.3.0. No result constitutes an established new rule or policy prescription.**
+**Latest research release: v0.4.0. No result constitutes a new causal policy rule.**
+
+[Phase IV: What does a Federal Reserve press conference reverse?](phase4/README.md) · [GitHub release](https://github.com/hhhhhhddddd1727-bot/macroeconomic-rule-discovery/releases/tag/v0.4.0)
+
+Phase IV replicates published FOMC statement and press-conference correlations before testing why reversals occur. A shared-endpoint-resistant cross-maturity contrast is inconclusive in both historical samples. The release includes a sharp error sensitivity, independent R verification, Lean algebra, and a design for gathering genuinely new evidence.
+
+## Phase III (v0.3.0)
 
 [Phase III paper and reproducibility package](phase3/README.md) · [GitHub release](https://github.com/hhhhhhddddd1727-bot/macroeconomic-rule-discovery/releases/tag/v0.3.0)
 

@@ -1,0 +1,62 @@
+{
+  "Byun_Figure_2_raster_readback": {
+    "Bernanke_Yellen": {
+      "approx_plotted_slope": 0.1442,
+      "two_pixel_vertical_slope_sensitivity": 0.0034
+    },
+    "Powell": {
+      "approx_plotted_slope": 0.0153,
+      "two_pixel_vertical_slope_sensitivity": 0.002
+    }
+  },
+  "USMPD_analogue_only": {
+    "2019_through_April_2025_subset": {
+      "first": "2019-01-30",
+      "intercept_bp": -1.944345,
+      "last": "2025-03-19",
+      "n": 50,
+      "own_HC3_t90": [
+        -0.397392,
+        0.28354
+      ],
+      "slope": -0.056926
+    },
+    "2022-06-15_ED4_bp": {
+      "press": -22.5,
+      "statement": 6.5
+    },
+    "Bernanke_Yellen": {
+      "first": "2011-04-27",
+      "intercept_bp": 0.304803,
+      "last": "2017-12-13",
+      "n": 28,
+      "own_HC3_t90": [
+        -0.166551,
+        0.463704
+      ],
+      "slope": 0.148577
+    },
+    "Powell": {
+      "first": "2018-03-21",
+      "intercept_bp": -1.898371,
+      "last": "2025-03-19",
+      "n": 54,
+      "own_HC3_t90": [
+        -0.393541,
+        0.282218
+      ],
+      "slope": -0.055661
+    },
+    "matched_before_Sunday_exclusion": 83
+  },
+  "accessible_zip_members": [
+    "accessible_figures.html",
+    "index.html"
+  ],
+  "classification": "Figure readback and different-window public comparison, not an exact replication",
+  "sha256": {
+    "2026029pap.pdf": "b7b10fd4e8fe690a87a19c321bfa4e11bd56355ece21352bce89645110c55d7c",
+    "USMPD.xlsx": "5feac163a18b67d403b65007df31ee17d4e99c5d05d823f828908bb74b265bae",
+    "feds2026029.zip": "41e37edb2adc0280afa1437c098c40b468519835c62fc1579dfcd216e4c3f4c9"
+  }
+}

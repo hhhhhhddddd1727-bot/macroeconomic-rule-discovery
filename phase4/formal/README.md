@@ -1,0 +1,3 @@
+# Lean verification scope
+
+Run `lake env lean -DwarningAsError=true WindowAlgebra.lean` from this directory with the pinned Lean and Mathlib versions installed. For the archived run we reused the Phase II audit's cached Mathlib, invoked Lean 4.25.2 with warnings as errors, and printed each declaration's axioms. Compiler exit 0 for all seven. The declarations have no admitted proof or project-added axiom. They check centered cross-product algebra, including the exact shared-error residual, same-direction restriction and delayed-adjustment counterexample. Linearity of the common-sample average and Cauchy–Schwarz connect them to the paper. The file does not certify the empirical model, statistical intervals or any causal interpretation.

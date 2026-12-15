@@ -3,3 +3,6 @@
 phase3/** text=auto eol=lf
 phase3/**/*.pdf binary
 phase3/**/*.png binary
+phase4/** text=auto eol=lf
+phase4/**/*.pdf binary
+phase4/**/*.png binary

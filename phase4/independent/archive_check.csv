@@ -1,0 +1,5 @@
+"series","paper_obs","paper_scale_obs","archive_obs","archive_scale_obs","max_absolute_error_pp"
+"STMT",265,263,281,278,1.11022302462516e-16
+"PC",81,80,97,95,1.11022302462516e-16
+"ME",265,263,281,278,4.44089209850063e-16
+"MIN",160,160,176,176,2.08166817117217e-17
